@@ -1,385 +1,419 @@
+// ════════════════════════════════════════════════════════════
+// B2 FIRST — READING PART 6 (Gapped text)
+// Formato Cambridge: artículo de ~550 palabras del que se han quitado
+// 6 frases (huecos 31–36). Hay 7 frases (A–G): sobra una.
+// reading_text: marcadores [31]…[36] donde iba cada frase
+// sentences:    { letter, text }   ·   answers: { "31": "C", … }
+// explanations: una por hueco + "extra" (por qué sobra la frase trampa)
+// ════════════════════════════════════════════════════════════
+
 export const EXERCISES_B2_READING_P6 = [
-  // EXERCISE 1 — The Forgotten Craft of Bookbinding
+
+  // ─────────────────────────────────────────────
+  // 1
+  // ─────────────────────────────────────────────
   {
     title: "The Forgotten Craft of Bookbinding",
-    text_preview: "Bookbinding is one of the oldest crafts in the world, yet today most people have never seen it done...",
+    text_preview: "Walk into almost any bookshop today and you will find thousands of books, all produced by machines in enormous printing works.",
     reading_text: `<h2>The Forgotten Craft of Bookbinding</h2>
-    <p>Bookbinding is one of the oldest crafts in the world, yet today most people have never seen it done by hand. For centuries, skilled craftspeople stitched and glued pages together to create objects that were both functional and beautiful. [A] The process required years of training and a thorough knowledge of materials, from leather and linen thread to animal-based glues that have stood the test of time.</p>
-    <p>The industrial revolution changed everything. [B] Suddenly, books could be produced in their thousands at a fraction of the cost. The handmade book became a luxury rather than a necessity, and the craft retreated to the margins of the publishing world.</p>
-    <p>Today, however, there are signs of a revival. Small workshops have opened in cities across Europe and North America, attracting customers who value the permanence and individuality of a hand-bound book. [C] Many of these customers bring damaged family Bibles, photo albums or personal diaries to be restored — objects that carry too much sentimental value to be discarded.</p>
-    <p>James Holroyd runs one such workshop in Edinburgh. He trained as a bookbinder in his twenties after a career in graphic design and has never looked back. [D] "There is something deeply satisfying about working with your hands," he says. "Each book is different. Each repair tells a story."</p>
-    <p>Despite the renewed interest, Holroyd worries about the future. Training programmes are scarce and the skills required take years to acquire. "If we lose this craft entirely," he says, "we lose the ability to preserve the books that already exist. That would be a genuine cultural loss."</p>`,
-    paragraphs: [
-      { id: "p6_e1_pA", letter: "A", text: "In an age of mass production and digital media, this level of dedication to a single object feels almost radical." },
-      { id: "p6_e1_pB", letter: "B", text: "Machines could bind a book faster and more cheaply than any human craftsperson, and publishers wasted no time in adopting the new technology." },
-      { id: "p6_e1_pC", letter: "C", text: "He discovered the craft by chance when a friend asked him to repair an old atlas, and he immediately recognised it as his calling." },
-      { id: "p6_e1_pD", letter: "D", text: "For these clients, the value of the object lies not in its monetary worth but in its personal significance." },
-      { id: "p6_e1_pE", letter: "E", text: "Most modern publishers prefer digital formats because they eliminate transport costs and physical storage issues completely." }, // DISTRACTOR 1
-      { id: "p6_e1_pF", letter: "F", text: "Graphic designers, on the other hand, rarely have the opportunity to interact with physical printing materials nowadays." }  // DISTRACTOR 2
+    <p>Walk into almost any bookshop today and you will find thousands of books, all produced by machines in enormous printing works. [31] Yet a small number of craftspeople still make books entirely by hand, using techniques that have hardly changed in five hundred years.</p>
+    <p>Emma Hartley is one of them. She runs a tiny workshop above a bakery in York, where she repairs old books and creates new ones for collectors. The room smells of glue and old paper, and every surface is covered with tools, some of which once belonged to her grandfather. "People often assume the job is mostly about beautiful leather and gold lettering," she says. [32] "In fact, the most important part is something you can't even see: the sewing."</p>
+    <p>A hand-made book begins with folded sheets of paper called signatures. Each signature is carefully pierced along the fold and then stitched to the others with strong linen thread. [33] Emma admits that the first time she tried it, as a student, the result fell apart within a week. "Too loose, and the pages slide around. Too tight, and the paper tears. There's no machine that can tell you when it feels right."</p>
+    <p>Once the pages are sewn together, the binder glues strips of cloth to the spine and attaches the covers, which are made of thick board. Only then is the book covered in leather or fabric. [34] Emma uses a brass tool heated over a small flame to press gold leaf into the leather, one letter at a time. A single mistake can ruin hours of work, so she practises each title on a scrap of leather first.</p>
+    <p>Not surprisingly, hand-made books are expensive. A single volume can take Emma up to forty hours to complete, and her prices reflect that. [35] Many of her customers are ordinary families who want a damaged book, such as an old family Bible or a grandparent's diary, to last for another hundred years. "Those are my favourite jobs," she says. "You're looking after someone's memories."</p>
+    <p>Despite the time involved, Emma has no shortage of work. In recent years there has been a growing interest in traditional crafts, and the weekend courses she runs are always fully booked. [36] By the end of the second day, however, each of them goes home with a small notebook they have sewn and bound themselves. "Once people have made one," Emma says, "they never look at a book in quite the same way again."</p>`,
+    sentences: [
+      { letter: "A", text: "It sounds simple, but getting the tension of the thread exactly right takes years of practice." },
+      { letter: "B", text: "Most of the students have never done anything practical with their hands before." },
+      { letter: "C", text: "Few of the people who buy them ever stop to wonder how they were put together." },
+      { letter: "D", text: "However, she insists that her clients are not only wealthy collectors." },
+      { letter: "E", text: "Machines, on the other hand, can now produce a finished paperback in less than a minute." },
+      { letter: "F", text: "Those things matter, of course, but they come right at the end of the process." },
+      { letter: "G", text: "The final stage is decorating the cover and the spine with the title." }
     ],
-    answers: {
-      A: "A", // El hueco A se responde con el párrafo con letra "A"
-      B: "B", // El hueco B con la "B"
-      C: "D", // El hueco C con la "D"
-      D: "C"  // El hueco D con la "C" (Las letras E y F sobran)
-    },
+    answers: { "31": "C", "32": "F", "33": "A", "34": "G", "35": "D", "36": "B" },
     explanations: {
-      A: "The sentence about 'dedication to a single object' follows naturally from the description of the years of training and careful material knowledge required.",
-      B: "The sentence about machines explains why the industrial revolution changed everything — they were faster and cheaper.",
-      C: "The sentence about clients bringing sentimental objects follows the mention of customers and leads into the explanation of personal value.",
-      D: "The sentence about discovering the craft by chance fits after introducing Holroyd, explaining how he came to bookbinding."
+      "31": "'Them' refers to the thousands of books in the previous sentence, and 'Yet' in the next sentence contrasts machine-made books with books made by hand.",
+      "32": "'Those things' refers to the 'beautiful leather and gold lettering' Emma has just mentioned, and 'In fact' introduces what really matters: the sewing.",
+      "33": "'It sounds simple' comments on the stitching just described, and the next sentence ('the first time she tried it... fell apart') shows how difficult the tension is.",
+      "34": "'The final stage' follows 'Only then is the book covered', and 'the title' is explained by the next sentence about pressing gold leaf 'one letter at a time'.",
+      "35": "'However' contrasts with the high prices, and the next sentence gives the examples of clients who are not wealthy collectors: 'ordinary families'.",
+      "36": "'The students' are the people on her weekend courses, and 'however' in the next sentence contrasts their lack of practical experience with what they achieve.",
+      "extra": "Sentence E contrasts machines with something else ('on the other hand'), but no gap follows a description of hand-made books that it could be contrasted with."
     }
   },
 
-  // EXERCISE 2 — Rewilding Britain
+  // ─────────────────────────────────────────────
+  // 2
+  // ─────────────────────────────────────────────
   {
     title: "Rewilding Britain",
-    text_preview: "The word 'rewilding' has entered mainstream conversation in Britain over the past decade...",
+    text_preview: "For centuries, the aim of farming in Britain was to control nature as tightly as possible.",
     reading_text: `<h2>Rewilding Britain</h2>
-    <p>The word 'rewilding' has entered mainstream conversation in Britain over the past decade, yet its meaning remains contested. In its broadest sense, rewilding refers to the large-scale restoration of ecosystems, allowing natural processes to resume with minimal human intervention. [A] In practice, this often means removing fences, reintroducing lost species and stepping back to let nature take its course.</p>
-    <p>One of the most celebrated rewilding projects in Britain is the Knepp Estate in West Sussex, where landowners Isabella Tree and Charlie Burrell converted their unprofitable arable farm into a free-roaming landscape. [B] Within a few years, rare species including turtle doves, nightingales and purple emperor butterflies had returned to the land without being deliberately introduced.</p>
-    <p>Not everyone is convinced. Farmers in particular have raised concerns about the spread of invasive species and the loss of productive agricultural land. [C] Some ecologists also warn against a one-size-fits-all approach, arguing that rewilding strategies must be tailored to local conditions and biodiversity needs.</p>
-    <p>The reintroduction of predators is perhaps the most controversial aspect of rewilding. Proposals to return wolves and lynx to parts of Scotland have divided opinion sharply. [D] Supporters argue that predators are essential for regulating deer populations and restoring natural balance, while opponents — particularly sheep farmers — fear the consequences for their livelihoods.</p>
-    <p>Despite the debates, momentum is growing. The UK government has committed to protecting 30% of land for nature by 2030, and a new generation of landowners is beginning to see ecological restoration as both a moral responsibility and a viable business model.</p>`,
-    paragraphs: [
-      { id: "p6_e2_pA", letter: "A", text: "They introduced long-horn cattle, Exmoor ponies and Tamworth pigs to graze freely, mimicking the role of large herbivores that once roamed Britain." },
-      { id: "p6_e2_pB", letter: "B", text: "For some, this is an inspiring vision of what Britain's countryside could look like; for others, it represents a fundamental misunderstanding of how people and wildlife must coexist." },
-      { id: "p6_e2_pC", letter: "C", text: "For these critics, rewilding is a romantic ideal that risks sacrificing food security in the pursuit of an idealised natural landscape." },
-      { id: "p6_e2_pD", letter: "D", text: "The concept challenges deeply held assumptions about what 'natural' means and who has the right to decide how land should be used." },
-      { id: "p6_e2_pE", letter: "E", text: "Local governments refuse to provide financial compensation to agricultural workers who lose crops due to unpredictable weather changes." }, // DISTRACTOR 1
-      { id: "p6_e2_pF", letter: "F", text: "Deforestation in tropical rainforests presents a much more urgent global crisis than the restoration of European fields." }      // DISTRACTOR 2
+    <p>For centuries, the aim of farming in Britain was to control nature as tightly as possible: hedges were cut back, wetlands were drained and every field was made to produce as much food as it could. [31] Rewilding, as this approach is known, means stepping back and allowing natural processes to take over again, with as little human interference as possible.</p>
+    <p>One of the best-known examples is the Knepp estate in West Sussex. Its owners, Charlie Burrell and Isabella Tree, had been losing money on their farm for years, despite investing in the latest machinery and chemicals. The heavy clay soil was simply too difficult to farm profitably. [32] They sold their machinery, stopped using fertilisers and let the fields grow wild.</p>
+    <p>Instead of tractors, the land is now managed by animals. Old breeds of cattle and pigs, along with ponies and deer, are allowed to roam freely across the estate all year round, much as wild herds would have done thousands of years ago. [33] The pigs, for example, dig up the soil with their noses, creating patches of bare ground where new plants can take root, while the cattle push through thick bushes and open up paths for other creatures. Over time, these small disturbances create a patchwork of grassland, scrub and woodland that suits a huge variety of wildlife.</p>
+    <p>The results have surprised even the experts. Birds that had almost disappeared from the area, such as nightingales and turtle doves, have returned in large numbers, and rare butterflies have been recorded for the first time in decades. [34] In 2020, white storks raised chicks on the estate, the first to do so in the wild in Britain for over six hundred years.</p>
+    <p>Not everyone is enthusiastic, though. [35] They argue that, at a time when the world's population is still growing, it makes no sense to take good farmland out of production. Others worry that animals roaming freely will spread disease or damage neighbouring farms. There are also concerns about what will happen to the people who used to make a living from the land.</p>
+    <p>Supporters reply that rewilding and farming do not have to compete. Knepp still earns money by selling meat from its free-roaming animals and by welcoming thousands of visitors who come to see the wildlife and stay in the campsite. [36] For them, the real question is not whether Britain can afford to rewild some of its land, but whether it can afford not to.</p>`,
+    sentences: [
+      { letter: "A", text: "The most spectacular arrival, however, has been a much larger bird." },
+      { letter: "B", text: "Today, however, a growing number of landowners are trying something very different." },
+      { letter: "C", text: "Wolves and bears, however, are unlikely to be seen there any time soon." },
+      { letter: "D", text: "Its owners say the business is now more secure than it ever was when they were farming." },
+      { letter: "E", text: "Each species changes the landscape in its own way." },
+      { letter: "F", text: "Some farmers see rewilding as a waste of valuable land." },
+      { letter: "G", text: "In 2001, they decided they could no longer carry on in the same way." }
     ],
-    answers: {
-      A: "D",
-      B: "A",
-      C: "C",
-      D: "B"
-    },
+    answers: { "31": "B", "32": "G", "33": "E", "34": "A", "35": "F", "36": "D" },
     explanations: {
-      A: "The sentence about challenging assumptions about 'natural' fits after the definition of rewilding, extending the conceptual discussion.",
-      B: "The sentence about cattle and ponies follows the introduction of Knepp Estate, describing what Tree and Burrell actually did.",
-      C: "The sentence about 'romantic ideal' and food security follows the farmers' concerns, summarising the critical viewpoint.",
-      D: "The sentence about inspiring vision vs misunderstanding fits after the predator debate, capturing the divided opinion."
+      "31": "'However' contrasts with centuries of controlling nature, and 'something very different' is then named in the next sentence: 'Rewilding, as this approach is known'.",
+      "32": "After explaining that the farm was losing money, this sentence gives the moment of decision, and 'They sold their machinery' describes what they did next.",
+      "33": "'Each species' refers to the cattle, pigs, ponies and deer just listed, and the next sentence gives examples: 'The pigs, for example...'.",
+      "34": "After nightingales, turtle doves and butterflies, 'a much larger bird' introduces the storks in the next sentence.",
+      "35": "'They argue' in the next sentence needs a group of people to refer to: 'Some farmers'. It also explains 'Not everyone is enthusiastic'.",
+      "36": "It continues the point that Knepp still earns money, and 'For them' in the next sentence refers to the owners.",
+      "extra": "Sentence C mentions wolves and bears, but no gap is followed or preceded by a discussion of large predators, and 'however' has nothing to contrast with."
     }
   },
 
-  // EXERCISE 3 — The Soundtrack of Commerce
+  // ─────────────────────────────────────────────
+  // 3
+  // ─────────────────────────────────────────────
   {
     title: "The Soundtrack of Commerce",
-    text_preview: "Have you ever wondered why supermarkets often play slow, relaxing music while you browse the aisles...",
+    text_preview: "Next time you go shopping, try to notice the music playing in the background.",
     reading_text: `<h2>The Soundtrack of Commerce</h2>
-    <p>Have you ever wondered why supermarkets often play slow, relaxing music while you browse the aisles? It is not an accidental choice made by a store manager who happens to enjoy jazz or classical melodies. Instead, it is a highly calculated marketing strategy designed to influence your subconscious spending habits. [A] This practice, known today as 'sensory marketing', uses environmental cues to alter consumer behavior without their conscious awareness.</p>
-    <p>During the 1980s, a groundbreaking study led by marketing professor Ronald Milliman examined the direct effects of background music tempo on supermarket shoppers. He discovered that when fast-paced music was broadcast, customers hurried through the store, buying relatively few items. Conversely, when slow music was introduced, shoppers decelerated their pace significantly, spending more time looking at shelves. [B] Because they lingered longer, their total expenditure increased by an astonishing 38% compared to high-tempo days.</p>
-    <p>The auditory strategy changes depending on the specific zone or product line. In the expensive wine section, for instance, researchers have found that playing classical music encourages customers to purchase premium, higher-priced bottles. [C] French traditional tunes make shoppers buy French labels, whereas German folk songs cause an immediate surge in the sale of German wines. It seems our cultural associations are easily triggered by basic melodies.</p>
-    <p>However, the modern digital landscape has introduced new challenges for brick-and-mortar retail soundscapes. With the exponential rise of online grocery delivery, physical stores must create a sensory experience that cannot be replicated on a smartphone screen. [D] If the music is too loud or annoying, customers will simply leave; if it is tailored correctly, it transforms grocery shopping from a boring chore into an enjoyable leisure activity.</p>
-    <p>Ultimately, background music acts as an invisible hand guiding our wallets. While consumers like to believe that their purchasing decisions are entirely rational, the data tells a different story. The next time you find yourself humming a slow song near the bakery, take a look inside your shopping basket; you might just be buying exactly what the soundtrack wanted you to.</p>`,
-    paragraphs: [
-      { id: "p6_e3_pA", letter: "A", text: "Interestingly, the specific genre of music can also manipulate the nationality of products chosen by consumers." },
-      { id: "p6_e3_pB", letter: "B", text: "For these digital competitors, the only auditory experience offered is the simple click of a payment confirmation button." },
-      { id: "p6_e3_pC", letter: "C", text: "Retailers have known for decades that every sensory detail—from lighting to ambient temperature—plays a crucial role in sales." },
-      { id: "p6_e3_pD", letter: "D", text: "This extra time spent wandering around the aisles naturally resulted in more impulse purchases of snacks and luxury goods." },
-      { id: "p6_e3_pE", letter: "E", text: "Most consumers report that they actively dislike hearing any form of music while evaluating prices or reading ingredients." }, // DISTRACTOR 1
-      { id: "p6_e3_pF", letter: "F", text: "Delivery applications have started experimenting with high-tempo sound effects to make drivers deliver orders much faster." } // DISTRACTOR 2
+    <p>Next time you go shopping, try to notice the music playing in the background. [31] Retailers spend large amounts of time and money choosing it, because they know it can have a powerful effect on how long we stay in a shop and how much we spend there.</p>
+    <p>One of the first people to study this scientifically was an American researcher who, in the early 1980s, changed the music in a large supermarket over a period of several weeks. [32] When the music was slow, shoppers walked more slowly through the aisles and, as a result, put more items in their baskets. When it was fast, they hurried round and left sooner, often spending noticeably less. He concluded that it was the speed of the music, rather than the songs themselves, that made the difference.</p>
+    <p>Restaurants have found a similar pattern. Fast music encourages diners to chew more quickly, finish their meals and leave, which is useful when there is a queue at the door. [33] An expensive restaurant, on the other hand, is more likely to choose slow, relaxing music to keep customers at their tables, ordering another coffee or a dessert they had not planned to have. Some restaurants even change their playlists during the day, depending on how busy they expect to be.</p>
+    <p>Music can even influence what we buy, not just how much. In a well-known experiment in a British supermarket, researchers placed French and German wines of similar price and quality side by side on the same shelf. [34] On days when French accordion music was played, the French wines sold far better, while traditional German music had exactly the opposite effect. The difference was far too large to be explained by chance.</p>
+    <p>Perhaps the most surprising finding came when the researchers interviewed shoppers as they left the store. [35] Fewer still believed that it had influenced their choice of wine in any way. Most were convinced they had simply picked the bottle they preferred.</p>
+    <p>Some people find this kind of hidden influence worrying. [36] Others argue that it is no different from a shop using attractive lighting or pleasant smells, and that shoppers are always free to walk out without buying anything. Either way, it seems that the songs we hardly notice may be doing more of our shopping than we think.</p>`,
+    sentences: [
+      { letter: "A", text: "Classical music, for example, makes customers feel that the products are of higher quality." },
+      { letter: "B", text: "This is why many fast-food chains play lively, upbeat songs." },
+      { letter: "C", text: "They feel that customers should be told when music is being used to persuade them." },
+      { letter: "D", text: "On some days he played slow songs, on others fast ones." },
+      { letter: "E", text: "Only a small number could remember what kind of music had been playing." },
+      { letter: "F", text: "Most of us hardly hear it at all, but that does not mean it is unimportant." },
+      { letter: "G", text: "Then they changed the music played in that part of the shop from one day to the next." }
     ],
-    answers: {
-      A: "C", // El hueco [A] se resuelve con el párrafo C
-      B: "D", // El hueco [B] se resuelve con el párrafo D
-      C: "A", // El hueco [C] se resuelve con el párrafo A
-      D: "B"  // El hueco [D] se resuelve con el párrafo B (E y F son los distractores)
-    },
+    answers: { "31": "F", "32": "D", "33": "B", "34": "G", "35": "E", "36": "C" },
     explanations: {
-      A: "The sentence about retailers knowing 'every sensory detail' fits perfectly after introducing the calculated marketing strategy, broadening the concept to sensory marketing.",
-      B: "The text discusses how slow music makes shoppers spend more time looking at shelves, so the sentence about 'This extra time' leading to 'impulse purchases' completes the logical consequence.",
-      C: "The sentence introducing how 'the specific genre of music can also manipulate the nationality' is the perfect introduction before giving the specific examples of French and German tunes.",
-      D: "The sentence mentioning 'digital competitors' and their lack of sensory experience follows naturally from the contrast with the 'rise of online grocery delivery'."
+      "31": "'It' refers to the background music, and 'not unimportant' leads into the next sentence: retailers spend a lot of money choosing it.",
+      "32": "'He' is the American researcher, and 'slow songs... fast ones' prepares the results that follow: 'When the music was slow... When it was fast...'.",
+      "33": "'This is why' follows the idea that fast music makes people leave quickly, and 'on the other hand' in the next sentence contrasts fast-food chains with expensive restaurants.",
+      "34": "'They' are the researchers who placed the wines on the shelf, and changing the music 'from one day to the next' explains 'On days when French accordion music was played'.",
+      "35": "'Fewer still' in the next sentence needs a small number to compare with: only a few could even remember the music.",
+      "36": "'They' refers to the people who find the influence worrying, and 'Others argue' in the next sentence gives the opposite view.",
+      "extra": "Sentence A starts with 'for example', but none of the gaps follows a general statement about music and product quality that it could illustrate."
     }
   },
 
-  // EXERCISE 4 — The Enigma of the Mary Celeste
+  // ─────────────────────────────────────────────
+  // 4
+  // ─────────────────────────────────────────────
   {
     title: "The Enigma of the Mary Celeste",
-    text_preview: "In December 1872, a British merchant ship called the Dei Gratia spotted a vessel drifting aimlessly in the Atlantic Ocean...",
+    text_preview: "On 4 December 1872, the crew of a British ship spotted another vessel drifting in the Atlantic Ocean.",
     reading_text: `<h2>The Enigma of the Mary Celeste</h2>
-    <p>In December 1872, a British merchant ship called the <i>Dei Gratia</i> spotted a vessel drifting aimlessly in the Atlantic Ocean. Knowing that the route between New York and Gibraltar was usually busy, the captain decided to investigate. As they drew closer, they recognized the ship as the <i>Mary Celeste</i>, which had departed New York a month earlier. [A] When the boarding crew stepped onto the deck, they found the ship entirely deserted, yet structurally sound and completely intact.</p>
-    <p>The condition of the abandoned vessel baffled the sailors. The cargo of industrial alcohol was undisturbed, there were plenty of food and water provisions to last for six months, and the crew's personal belongings remained untouched in their quarters. [B] The only real clue was a missing lifeboat, alongside the ship's logbook, which had its last entry recorded ten days prior. It appeared as though the captain, his family, and the seven crew members had vanished into thin air.</p>
-    <p>Over the past century, numerous theories have been proposed to explain the sudden abandonment. Early sensationalist newspaper reports suggested a violent mutiny, where the crew murdered the captain before escaping. [C] However, court investigations found no signs of violence or struggle on board, and the captain's sword remained peacefully under his bed. Other, more bizarre theories involved giant squid attacks or sea monster encounters, reflecting the maritime fears of the era.</p>
-    <p>Today, historians and scientists favor a more rational explanation involving the volatile cargo. The ship was carrying over 1,700 barrels of industrial alcohol, some of which had leaked into the hold during the turbulent journey. [D] Fearing an imminent and catastrophic explosion, Captain Briggs likely ordered a temporary evacuation into the lifeboat, intending to follow behind the main ship until the air cleared. Tragically, the rope connecting them must have snapped during a sudden storm, leaving the small lifeboat stranded while the heavy ship sailed away on its own.</p>
-    <p>The true fate of the passengers remains one of maritime history's greatest unsolved mysteries. No member of the crew was ever seen or heard from again, and no wreckage of the lifeboat was ever recovered. The ghost ship remains a haunting reminder of the unpredictable perils that await those who venture into the deep open sea.</p>`,
-    paragraphs: [
-      { id: "p6_e4_pA", letter: "A", text: "These fumes could have built up below deck, creating a terrifying pressure cooker effect that hissed through the woodwork." },
-      { id: "p6_e4_pB", letter: "B", text: "Such violent rumors were common at the time, designed to sell more copies to a public obsessed with pirate stories." },
-      { id: "p6_e4_pC", letter: "C", text: "What they discovered on board would spark one of the most famous maritime mysteries of all time." },
-      { id: "p6_e4_pD", letter: "D", text: "This lack of internal theft ruled out the possibility of a pirate attack, as valuable goods would have been stolen immediately." },
-      { id: "p6_e4_pE", letter: "E", text: "The commercial value of the vessel plummeted immediately after the local authorities refused to clear its customs documentation." }, // DISTRACTOR 1
-      { id: "p6_e4_pF", letter: "F", text: "Navigational instruments like compasses and sextants were completely destroyed by the intense radiation found near the island." } // DISTRACTOR 2
+    <p>On 4 December 1872, the crew of a British ship spotted another vessel drifting in the Atlantic Ocean, somewhere between the Azores and the coast of Portugal. It was the Mary Celeste, an American cargo ship that had left New York almost a month earlier. [31] When a small group of sailors rowed across and climbed on board, they discovered that there was nobody there. The ship was completely silent apart from the sound of the wind in the ropes.</p>
+    <p>The ship had set off carrying ten people: the captain, Benjamin Briggs, his wife, their two-year-old daughter and a crew of seven experienced sailors. [32] Their clothes and personal belongings were still in their cabins, and there was enough food and fresh water on board to last for six months. Nothing appeared to have been stolen, which made the idea of an attack by pirates seem unlikely.</p>
+    <p>At first, the mystery seemed to have a simple explanation. The ship's only lifeboat was missing, which suggested that everyone had left in a hurry. [33] The weather had not been especially bad, and although there was some water below deck, the Mary Celeste was in good enough condition for the British sailors to take her all the way to Gibraltar. Some people even suspected those sailors of foul play, although an official inquiry found no evidence against them.</p>
+    <p>Over the following years, the story grew more and more dramatic. In 1884, a young writer called Arthur Conan Doyle, who would later become famous for his Sherlock Holmes stories, published a short story based on the case. In it, he added details such as half-eaten meals and cups of tea still warm on the table. [34] Many people still repeat them today, although they have no basis in fact.</p>
+    <p>Historians have since suggested several theories. One of the most convincing concerns the ship's cargo of 1,701 barrels of industrial alcohol. [35] If Captain Briggs had smelled strong fumes coming from the hold, he might have feared an explosion and ordered everyone into the lifeboat until the danger had passed, planning to return once it was safe.</p>
+    <p>If that was what happened, something must have gone badly wrong. [36] The tiny boat, carrying ten people and very few supplies, would have been no match for the Atlantic waves in winter. Whatever the truth, the sea has kept its secret for more than 150 years.</p>`,
+    sentences: [
+      { letter: "A", text: "When the barrels were unloaded, nine of them were found to be empty." },
+      { letter: "B", text: "Sea monsters and pirates were also blamed by newspapers at the time." },
+      { letter: "C", text: "Not one of them was ever seen again." },
+      { letter: "D", text: "Perhaps the rope tying the lifeboat to the ship broke, leaving them unable to get back." },
+      { letter: "E", text: "Its sails were partly set, but it was moving in a strange, uncontrolled way." },
+      { letter: "F", text: "These invented details were soon being reported as if they were true." },
+      { letter: "G", text: "What nobody could understand was why anyone would abandon a perfectly seaworthy ship." }
     ],
-    answers: {
-      A: "C", // El hueco A se resuelve con el párrafo C
-      B: "D", // El hueco B se resuelve con el párrafo D
-      C: "B", // El hueco C se resuelve con el párrafo B
-      D: "A"  // El hueco D se resuelve con el párrafo A (E y F sobran)
-    },
+    answers: { "31": "E", "32": "C", "33": "G", "34": "F", "35": "A", "36": "D" },
     explanations: {
-      A: "The sentence about discovering something that 'would spark one of the most famous maritime mysteries' perfectly bridges the approach of the ship to the actual description of the empty deck.",
-      B: "The text lists all the untouched belongings, so the sentence about 'This lack of internal theft' ruling out pirates is a cohesive follow-up.",
-      C: "The text mentions 'violent mutiny' and 'murdered the captain', so the sentence identifying these as 'violent rumors... designed to sell more copies' matches perfectly.",
-      D: "The paragraph introduces the leaked 'industrial alcohol', so the sentence about 'These fumes' building up below deck explains the physical mechanism that scared the captain."
+      "31": "'Its sails' refers to the Mary Celeste, and the strange movement explains why the sailors went over to investigate.",
+      "32": "'Them' refers to the ten people just listed, and 'Their clothes and personal belongings' in the next sentence continues the idea that they had disappeared.",
+      "33": "It questions the 'simple explanation' of the missing lifeboat, and the next sentence supports it: the weather was not bad and the ship was in good condition.",
+      "34": "'These invented details' are the half-eaten meals and warm cups of tea, and 'them' in the next sentence refers back to the details.",
+      "35": "Empty barrels of alcohol explain why the captain might have 'smelled strong fumes' in the next sentence.",
+      "36": "It describes what 'went badly wrong', and 'The tiny boat' in the next sentence continues the idea of being stuck in the lifeboat.",
+      "extra": "Sentence B says these were 'also blamed', but no gap follows a sentence about anything else being blamed, and the theories paragraph is about historians, not newspapers."
     }
   },
 
-  // EXERCISE 5 — The Urban Farming Revolution
+  // ─────────────────────────────────────────────
+  // 5
+  // ─────────────────────────────────────────────
   {
     title: "The Urban Farming Revolution",
-    text_preview: "For generations, farming was an activity restricted to wide open spaces and distant rural areas...",
+    text_preview: "By 2050, around two-thirds of the world's population is expected to live in cities.",
     reading_text: `<h2>The Urban Farming Revolution</h2>
-    <p>For generations, farming was an activity restricted to wide open spaces and distant rural areas. Cities were consumers of food, while the countryside was the sole producer. However, a modern agricultural movement is flipping this relationship upside down. Known as 'urban farming', this trend sees communities transforming empty rooftops, abandoned concrete plots, and shipping containers into productive green spaces. [A] It represents a fundamental shift in how city dwellers think about their food supply.</p>
-    <p>One of the driving factors behind this revolution is environmental concern. Traditional agriculture requires transporting food over thousands of kilometers, generating massive carbon emissions. By growing vegetables directly inside the city, urban farms eliminate the need for long-distance logistics. [B] This reduction in food miles ensures that consumers receive fresh produce within hours of harvest, significantly cutting down on global transport pollution.</p>
-    <p>Technology has allowed these city farms to maximize their limited space through innovative methods like vertical farming. Instead of planting crops in horizontal fields, vegetables are stacked in vertical rows under automated LED lighting systems. [C] These facilities use hydroculture, meaning plants grow in nutrient-rich water solutions without any soil. This highly controlled environment allows crops to grow all year round, independent of external weather hazards or seasonal changes.</p>
-    <p>Despite its undeniable popularity, urban farming faces heavy skepticism from traditional agricultural conglomerates. Critics point out that the high electricity costs required to power continuous indoor LED lighting can cancel out the environmental benefits of reduced transport. [D] Some city farmers are tackling this limitation by installing solar panels or using excess heat from nearby subway systems to power their automated setups.</p>
-    <p>The social impacts, however, are where urban farming truly shines. Community gardens act as green oases in concrete landscapes, providing spaces where neighbors can interact, share knowledge, and develop a stronger connection to nature. It turns passive consumers into active food producers, proving that with a little creativity and care, cities can feed themselves while rebuilding their communities.</p>`,
-    paragraphs: [
-      { id: "p6_e5_pA", letter: "A", text: "Furthermore, these indoor spaces protect vegetables from pests, eliminating the need for toxic chemical pesticides." },
-      { id: "p6_e5_pB", letter: "B", text: "For this reason, finding sustainable and affordable energy sources remains the biggest obstacle for the movement's expansion." },
-      { id: "p6_e5_pC", letter: "C", text: "Instead of being imported from foreign countries, a salad can now be grown and eaten in the very same neighborhood." },
-      { id: "p6_e5_pD", letter: "D", text: "What started as a niche hobby for environmental activists has rapidly expanded into a multi-million dollar global industry." },
-      { id: "p6_e5_pE", letter: "E", text: "Traditional soil farming is still considered the only legal way to obtain government organic certifications in Europe." }, // DISTRACTOR 1
-      { id: "p6_e5_pF", letter: "F", text: "Supermarkets refuse to buy local vegetables because city customers prefer to purchase rare tropical fruits instead." } // DISTRACTOR 2
+    <p>By 2050, around two-thirds of the world's population is expected to live in cities. [31] Feeding all these people will be one of the great challenges of the century, and some experts believe that part of the answer may be found on the roofs and in the basements of the cities themselves. The idea is not entirely new: during the Second World War, millions of people in Britain grew vegetables in parks and back gardens.</p>
+    <p>Urban farms come in many shapes and sizes. Some are simple community gardens where local residents grow vegetables and fruit in raised beds, often on land that was once used as a car park. [32] Inside, plants are stacked on shelves many levels high and grown without soil, their roots sitting in water full of nutrients, under rows of pink LED lights. Some of these farms produce as much lettuce in a year as several hectares of ordinary farmland.</p>
+    <p>The advantages are clear. Because the food is grown close to where it is eaten, it does not need to be transported long distances by lorry or plane. [33] Vertical farms also use far less water than traditional fields, since the water is collected and reused again and again, and they need no pesticides because insects cannot get in.</p>
+    <p>Yet urban farming has its critics. [34] Lighting and heating an indoor farm uses a great deal of electricity, which can cancel out the environmental benefits if that electricity does not come from renewable sources. Several high-tech farms have already closed because their energy bills became impossible to pay. Building a vertical farm is also extremely expensive, so investors expect high prices for the food it produces.</p>
+    <p>There are also limits to what can be grown. Lettuce, herbs and strawberries do very well indoors, because they grow quickly, take up little space and can be sold at a good price. [35] Wheat, rice and potatoes, which provide most of the world's calories, would need far too much room to be grown in this way, and would never make a profit.</p>
+    <p>For now, then, urban farms are unlikely to replace traditional agriculture. [36] They give city children the chance to see where their food comes from, they bring neighbours together and they turn grey, unused spaces into places full of life and colour. In a world where more and more people have never seen a vegetable growing, that may be worth a great deal.</p>`,
+    sentences: [
+      { letter: "A", text: "Others are high-tech 'vertical farms' set up in empty warehouses." },
+      { letter: "B", text: "Staple crops are a different matter." },
+      { letter: "C", text: "Most of the food they eat, however, is still grown hundreds or even thousands of kilometres away." },
+      { letter: "D", text: "Some restaurants now grow their own herbs in small gardens on their roofs." },
+      { letter: "E", text: "Their supporters argue, however, that their value cannot be measured only in tonnes of food." },
+      { letter: "F", text: "The biggest problem, they say, is energy." },
+      { letter: "G", text: "This means it arrives fresher and with a smaller carbon footprint." }
     ],
-    answers: {
-      A: "D",
-      B: "C",
-      C: "A",
-      D: "B"
-    },
+    answers: { "31": "C", "32": "A", "33": "G", "34": "F", "35": "B", "36": "E" },
     explanations: {
-      A: "The text introduces urban farming and its spaces, so the sentence about how it started as 'a niche hobby' and expanded into a 'global industry' fits perfectly before discussing its fundamental shift.",
-      B: "The paragraph focuses on eliminating 'long-distance logistics', so the sentence stating that 'a salad can now be grown and eaten in the very same neighborhood' provides a perfect cohesive example.",
-      C: "The text explains the high-tech LED indoor systems, so the addition of 'Furthermore, these indoor spaces protect vegetables from pests' adds a logical extra benefit of vertical farming.",
-      D: "The critics raise the problem of 'high electricity costs', so the follow-up sentence beginning with 'For this reason, finding sustainable... energy sources remains the biggest obstacle' matches the problem directly."
+      "31": "'They' refers to the people living in cities, and the distance their food travels explains why feeding them is a challenge.",
+      "32": "'Others' contrasts with 'Some are simple community gardens', and 'Inside' in the next sentence needs a building: the warehouses.",
+      "33": "'This means' follows from the food not needing to travel far, and 'also' in the next sentence adds another advantage.",
+      "34": "'They' are the critics just mentioned, and 'energy' is explained by the next sentence about lighting and heating.",
+      "35": "After the crops that grow well indoors, 'a different matter' introduces the staple crops named in the next sentence: wheat, rice and potatoes.",
+      "36": "'However' contrasts with 'unlikely to replace traditional agriculture', and the next sentence lists the other kinds of value urban farms have.",
+      "extra": "Sentence D is about restaurants growing herbs, but no gap is preceded by a sentence that it continues, and 'Inside' after gap 32 needs a building, not a roof garden."
     }
   },
 
-  // EXERCISE 6 — Into the Eye of the Storm
+  // ─────────────────────────────────────────────
+  // 6
+  // ─────────────────────────────────────────────
   {
     title: "Into the Eye of the Storm",
-    text_preview: "While most people run away from severe weather warnings, a specialized group of meteorologists and thrill-seekers does the exact opposite...",
+    text_preview: "Most pilots spend their careers doing everything they can to avoid bad weather.",
     reading_text: `<h2>Into the Eye of the Storm</h2>
-    <p>While most people run away from severe weather warnings, a specialized group of meteorologists and thrill-seekers does the exact opposite. Known as 'storm chasers', these individuals spend their summers driving thousands of kilometers across the Great Plains of the United States. [A] Their goal is to get as close as safely possible to severe thunderstorms and tornadoes to gather vital atmospheric data.</p>
-    <p>For decades, storm chasing was a low-tech pursuit relying on basic maps and visual sightings. However, the integration of modern digital technology has completely revolutionized the field. Today, chasing vehicles look like moving laboratories, equipped with satellite dishes, mobile Doppler radar systems, and automated weather stations. [B] This allows them to predict the exact path of a tornado with unprecedented accuracy, saving thousands of lives through early warning systems.</p>
-    <p>Despite the high-tech equipment, the job remains incredibly hazardous. Nature is inherently unpredictable, and a sudden shift in wind direction can turn a safe tracking position into a lethal trap. Roads can become flooded or blocked by fallen trees, cutting off any escape routes. [C] Because of these perils, professional chasers follow strict safety protocols and undergo years of rigorous navigation training before heading into the field.</p>
-    <p>In recent years, the movement has attracted a new wave of amateur enthusiasts and tourists looking for an extreme adrenaline rush. Commercial tour companies now offer seats in reinforced vans, promising clients a front-row view of nature's fury. [D] Critics argue that these amateur convoys create dangerous traffic jams on narrow rural roads, blocking emergency vehicles and professional scientists who are trying to conduct critical research.</p>
-    <p>Ultimately, storm chasing is a delicate balance between scientific necessity and extreme risk. The data collected inside these tempestuous systems provides invaluable insights into climate patterns and severe weather formation. As long as our atmosphere continues to produce these violent marvels, there will always be brave minds willing to drive straight toward them.</p>`,
-    paragraphs: [
-      { id: "p6_e6_pA", letter: "A", text: "This advanced gear feeds real-time wind speed and humidity levels directly into supercomputers located at national research centers." },
-      { id: "p6_e6_pB", letter: "B", text: "For these paying customers, the experience is a thrilling vacation, but for local communities, it represents a terrifying threat to their homes." },
-      { id: "p6_e6_pC", letter: "C", text: "This vast, flat geographical region provides the perfect thermodynamic conditions for the birth of violent supercell storms." },
-      { id: "p6_e6_pD", letter: "D", text: "Furthermore, giant hailstones capable of shattering windshields can rain down unexpectedly from the clouds, causing severe injuries." },
-      { id: "p6_e6_pE", letter: "E", text: "Most car insurance corporations refuse to cover any vehicle damages that occur inside national parks during the summer months." }, // DISTRACTOR 1
-      { id: "p6_e6_pF", letter: "F", text: "Satellite imagery has become so cheap that local meteorologists no longer need to use ground-based radar equipment." } // DISTRACTOR 2
+    <p>Most pilots spend their careers doing everything they can to avoid bad weather. They change routes, delay departures and warn passengers to keep their seatbelts fastened at the first sign of turbulence. [31] They are the so-called 'hurricane hunters', and their job is to fly directly into the most powerful storms on Earth. The crews, many of whom are part-time volunteers, fly specially strengthened planes packed with scientific equipment.</p>
+    <p>The flights are every bit as uncomfortable as they sound. As the plane approaches the centre of the storm, it is thrown around by violent winds and torrential rain, sometimes dropping hundreds of metres in a few seconds. [32] Then, quite suddenly, the turbulence stops and the aircraft enters the eye of the hurricane, a calm circle where the sky may even be clear and blue. Crews describe the moment as like stepping into a vast stadium surrounded by towering walls of cloud.</p>
+    <p>Inside the eye, the crew get to work. They drop special instruments attached to small parachutes, which fall slowly through the storm towards the sea. [33] This information is sent back to the plane by radio every second and then passed on to weather forecasters on the ground. A single flight can last more than ten hours and pass through the eye several times.</p>
+    <p>Why is all this necessary when satellites can photograph storms from space? [34] They cannot, for example, measure the air pressure at the centre of a hurricane, which is one of the best indicators of how strong it is and how it is likely to develop over the next few days. Planes, by contrast, can collect measurements from inside the storm itself.</p>
+    <p>The data collected by the hurricane hunters has helped to make forecasts far more accurate. [35] This gives people more time to prepare their homes and allows the authorities to evacuate only the areas that are really in danger, rather than whole coastlines. Fewer unnecessary evacuations also mean that people are more likely to take warnings seriously.</p>
+    <p>Not surprisingly, people often ask the crews whether they are afraid. [36] What they fear far more, they say, is a storm reaching the coast without warning because nobody was able to study it in time.</p>`,
+    sentences: [
+      { letter: "A", text: "The answer is that satellites can only show part of the picture." },
+      { letter: "B", text: "For one small group of crews in the United States, however, the worse the weather, the better." },
+      { letter: "C", text: "Most reply that they trust their aircraft and their training completely." },
+      { letter: "D", text: "As they fall, these measure the temperature, pressure, humidity and wind speed." },
+      { letter: "E", text: "Only a few people in the world have been trained to do this job." },
+      { letter: "F", text: "Anything that has not been tied down can fly across the cabin." },
+      { letter: "G", text: "Forecasters can now predict where a storm will reach land far more precisely than in the past." }
     ],
-    answers: {
-      A: "C",
-      B: "A",
-      C: "D",
-      D: "B"
-    },
+    answers: { "31": "B", "32": "F", "33": "D", "34": "A", "35": "G", "36": "C" },
     explanations: {
-      A: "The text mentions driving across 'the Great Plains', so the sentence identifying 'This vast, flat geographical region' follows naturally as a spatial description.",
-      B: "The previous sentences detail moving laboratories and high-tech equipment, so 'This advanced gear feeds real-time wind speed' maintains perfect technological cohesion.",
-      C: "The text lists environmental dangers like flooding and fallen trees, making the addition of 'Furthermore, giant hailstones' a logical extension of physical hazards.",
-      D: "The paragraph introduces 'commercial tour companies' and 'clients', so the sentence describing 'these paying customers' creates an immediate lexical link."
+      "31": "'However' contrasts these crews with ordinary pilots who avoid bad weather, and 'They are the so-called hurricane hunters' in the next sentence names them.",
+      "32": "It adds another detail of the violent part of the flight, which contrasts with 'Then, quite suddenly, the turbulence stops'.",
+      "33": "'They' and 'these' refer to the instruments on parachutes, and 'This information' in the next sentence refers to the measurements.",
+      "34": "It answers the question in the previous sentence, and 'They cannot, for example...' gives an example of what satellites cannot show.",
+      "35": "It gives an example of more accurate forecasts, and 'This gives people more time to prepare' follows from knowing where the storm will hit.",
+      "36": "It answers the question 'whether they are afraid', and 'What they fear far more' in the next sentence contrasts with their confidence.",
+      "extra": "Sentence E refers to 'this job', but the only gap before the job is described (31) is followed by 'They are the so-called hurricane hunters', which needs a group of crews to refer to."
     }
   },
 
-  // EXERCISE 7 — The Wolves of Yellowstone
+  // ─────────────────────────────────────────────
+  // 7
+  // ─────────────────────────────────────────────
   {
     title: "The Wolves of Yellowstone",
-    text_preview: "In 1995, wildlife biologists embarked on one of the most controversial environmental experiments in history...",
+    text_preview: "In the early twentieth century, the grey wolf was seen as a dangerous pest in the United States.",
     reading_text: `<h2>The Wolves of Yellowstone</h2>
-    <p>In 1995, wildlife biologists embarked on one of the most controversial environmental experiments in history: reintroducing grey wolves to Yellowstone National Park. Eradicated from the park in the 1920s due to human hunting, the absence of this apex predator had caused severe ecological imbalances. [A] This overpopulation resulted in massive overgrazing, destroying riverbanks and preventing young trees from growing.</p>
-    <p>The return of the wolves triggered a phenomenon known as a 'trophic cascade', altering the entire ecosystem from top to bottom. As wolves began hunting the elk, the deer populations naturally declined and changed their grazing habits. They stopped gathering in open valleys where they were vulnerable to attack, allowing trees like willows and aspens to return. [B] These birds found shelter and nesting sites in the newly grown branches, which had been absent for seventy years.</p>
-    <p>The recovery of the forests had an unexpected impact on the park's river systems. With the return of trees along the water's edge, their deep roots stabilized the mud, reducing erosion dramatically. [C] This created deep pools and stable banks, which allowed fish populations to thrive and attracted amphibians like frogs and salamanders back to the area.</p>
-    <p>Moreover, the wolves altered the dynamics of other animal populations. By leaving behind carcass remains from their hunts, they provided an abundant food source for scavengers like eagles, ravens, and grizzly bears. [D] Ranchers living on the borders of the park feared that the wolves would escape the boundaries and slaughter their livestock, causing heavy financial losses. While some conflicts still occur, compensation programs have helped mitigate these concerns.</p>
-    <p>Today, the Yellowstone project is celebrated worldwide as a triumph of conservation biology. It proved that ecosystems are deeply interconnected networks where every organism plays a crucial role. By simply returning one missing piece, nature managed to heal itself, transforming a degraded landscape back into a vibrant, balanced wilderness.</p>`,
-    paragraphs: [
-      { id: "p6_e7_pA", letter: "A", text: "Consequently, the rapid regeneration of these specific tree species led to an immediate boom in the local songbird population." },
-      { id: "p6_e7_pB", letter: "B", text: "However, the project faced intense resistance from local farming communities from the very beginning." },
-      { id: "p6_e7_pC", letter: "C", text: "Without any natural predators to control their numbers, the elk population had expanded dramatically, unchecked." },
-      { id: "p6_e7_pD", letter: "D", text: "As a direct result of this stabilization, the rivers changed their behavior, winding less and flowing in a straighter path." },
-      { id: "p6_e7_pE", letter: "E", text: "Grizzly bears are traditionally considered much more aggressive hunters than grey wolves when resources become scarce." }, // DISTRACTOR 1
-      { id: "p6_e7_pF", letter: "F", text: "National park attendance dropped by nearly forty percent following the publication of these controversial environmental studies." } // DISTRACTOR 2
+    <p>In the early twentieth century, the grey wolf was seen as a dangerous pest in the United States. Farmers feared for their animals, and hunters were paid by the government to kill as many wolves as they could, even inside Yellowstone, America's oldest national park. [31] For the next seventy years, the park was without its top predator. Few people at the time imagined that this would end up changing the landscape itself.</p>
+    <p>Without wolves to hunt them, elk multiplied rapidly. Large herds spent the winter in the river valleys, where they ate the young willow and aspen trees before they had a chance to grow. [32] As the trees disappeared, so did the songbirds that nested in them and the beavers that depended on them for food and building material. Ecologists noticed that even the rivers were changing, becoming wider and shallower as their banks were washed away.</p>
+    <p>In 1995, after years of argument, scientists brought fourteen wolves from Canada and released them in the park. More followed a year later, and the animals soon began to form packs and raise cubs. [33] Ranchers living near the park were furious, fearing that the wolves would leave Yellowstone and attack their cattle and sheep. Their fears were not entirely unfounded: over the following years, a small number of farm animals were killed.</p>
+    <p>What happened next has become one of the most famous stories in ecology. The wolves killed some elk, of course, but their most important effect was on the way the elk behaved. [34] In areas where the trees were no longer being eaten, willows and aspens began to grow again, some of them reaching several metres in height within a few years.</p>
+    <p>The changes spread through the whole ecosystem. [35] Their dams slowed the flow of the rivers and created new ponds, which in turn provided homes for fish, frogs, otters and birds. Scientists began to describe the process as a 'trophic cascade', in which a change at the top of the food chain affects every level below it.</p>
+    <p>Some researchers now believe that this story has been simplified. [36] Even so, few people doubt that bringing back the wolves has made Yellowstone a richer and more varied place than it was before. Today, visitors come from all over the world in the hope of catching a glimpse of a wolf pack.</p>`,
+    sentences: [
+      { letter: "A", text: "With more trees along the rivers, beavers returned." },
+      { letter: "B", text: "The last two wolves in the park were shot in 1926." },
+      { letter: "C", text: "Today, wolves can be found in several other national parks as well." },
+      { letter: "D", text: "Not everyone welcomed the new arrivals, however." },
+      { letter: "E", text: "They point out that a series of dry years and a rise in the number of bears and human hunters also reduced the elk population." },
+      { letter: "F", text: "Over time, the banks of many rivers became almost bare." },
+      { letter: "G", text: "Afraid of being caught in the open, they began to avoid narrow valleys, where they could easily be trapped." }
     ],
-    answers: {
-      A: "C",
-      B: "A",
-      C: "D",
-      D: "B"
-    },
+    answers: { "31": "B", "32": "F", "33": "D", "34": "G", "35": "A", "36": "E" },
     explanations: {
-      A: "The text discusses the 'absence of this apex predator', so the sentence starting with 'Without any natural predators... the elk population had expanded' provides the perfect subject for the subsequent mention of 'This overpopulation'.",
-      B: "The text states that willows and aspens returned, so the sentence explaining that the 'regeneration of these specific tree species led to an immediate boom in... songbirds' naturally connects with the next sentence ('These birds found shelter').",
-      C: "The paragraph focuses on stabilized mud and reduced erosion along river edges, so the sentence 'the rivers changed their behavior' matches the physical changes to the water systems.",
-      D: "The transition marker 'Moreover' lists ecological benefits, but the text suddenly switches to ranchers fearing livestock losses. The sentence introducing 'intense resistance from local farming communities' provides the necessary logical bridge."
+      "31": "It gives the moment when wolves disappeared from the park, and 'For the next seventy years' takes us from 1926 to the 1990s.",
+      "32": "It describes the result of the elk eating the young trees, and 'As the trees disappeared' in the next sentence continues the idea.",
+      "33": "'The new arrivals' are the wolves just released, and 'Ranchers... were furious' gives an example of people who did not welcome them.",
+      "34": "'They' are the elk, and avoiding certain valleys explains the next sentence: 'In areas where the trees were no longer being eaten...'.",
+      "35": "It gives an example of the changes spreading, and 'Their dams' in the next sentence needs the beavers.",
+      "36": "'They' are the researchers who believe the story is simplified, and 'Even so' in the next sentence answers their objection.",
+      "extra": "Sentence C talks about other national parks, but the text is only about Yellowstone, and 'as well' has nothing to add to in any gap."
     }
   },
 
-  // EXERCISE 8 — Secrets of the Parisian Catacombs
+  // ─────────────────────────────────────────────
+  // 8
+  // ─────────────────────────────────────────────
   {
     title: "Secrets of the Parisian Catacombs",
-    text_preview: "Beneath the bustling streets, cafes, and historic monuments of Paris lies a silent, dark underworld...",
+    text_preview: "Beneath the busy streets of Paris lies a hidden world of tunnels stretching for hundreds of kilometres.",
     reading_text: `<h2>Secrets of the Parisian Catacombs</h2>
-    <p>Beneath the bustling streets, cafes, and historic monuments of Paris lies a silent, dark underworld. Extending for over three hundred kilometers, the Parisian catacombs are a vast network of ancient stone quarries that date back to the Roman era. [A] Today, however, they are famous for a much more macabre reason: they hold the skeletal remains of over six million people.</p>
-    <p>The conversion of the stone quarries into an underground ossuary occurred during the late 18th century. At that time, Paris was suffering from a severe public health crisis caused by overcrowded city graveyards. The ground had become so saturated with bodies that nearby water wells were polluted, and the stench was unbearable. [B] To solve the crisis, the city council decided to exhume the bones from the city center and transport them into the abandoned subterranean quarries.</p>
-    <p>Moving millions of skeletons was a monumental task that took over two years to complete. The extractions took place exclusively at night, with covered wagons transporting the bones across the city accompanied by chanting priests. Initially, the bones were simply piled into the tunnels randomly. [C] They arranged skulls and femurs into neat, symmetrical walls, transforming a chaotic pile of remains into a solemn, artistic monument to mortality.</p>
-    <p>While only a small, one-kilometer section of the catacombs is officially open to the public as a museum, the rest of the network remains strictly illegal to enter. Despite the bans, a secret subculture of urban explorers, known as 'cataphiles', actively infiltrates the forbidden tunnels. [D] Equipped with headlamps, maps, and rubber boots, they spend weekends mapping uncharted rooms, painting murals, and even organizing underground film screenings away from the eyes of the police.</p>
-    <p>Preserving this subterranean labyrinth is an ongoing engineering challenge. Because the tunnels run directly beneath residential neighborhoods, the city must constantly reinforce the ancient stone pillars to prevent sudden sinkholes on the surface. The catacombs remain a fascinating, dual symbol of Paris—a dark, hidden foundation that mirrors the beautiful 'City of Light' above.</p>`,
-    paragraphs: [
-      { id: "p6_e8_pA", letter: "A", text: "For centuries, these tunnels provided the limestone blocks used to construct the city's grandest cathedrals and palaces." },
-      { id: "p6_e8_pB", letter: "B", text: "However, in 1810, a visionary inspector named Louis-Étienne Héricart de Thury decided to organize the space." },
-      { id: "p6_e8_pC", letter: "C", text: "These secretive individuals use hidden entrances found in old subway stations or sewer grates to gain access." },
-      { id: "p6_e8_pD", letter: "D", text: "The situation reached a breaking point when a basement wall collapsed under the weight of a massive mass grave." },
-      { id: "p6_e8_pE", letter: "E", text: "Roman engineers preferred to build open-air structures because underground engineering was completely banned by the Emperor." }, // DISTRACTOR 1
-      { id: "p6_e8_pF", letter: "F", text: "Tourism revenues generated by the subterranean museum are used to fund public transport extensions across the suburbs." }  // DISTRACTOR 2
+    <p>Beneath the busy streets of Paris lies a hidden world of tunnels stretching for hundreds of kilometres. [31] For centuries, the limestone used to build much of the city was dug out from underground, leaving huge empty spaces beneath homes, shops and churches. Occasionally the ground gave way, and whole streets collapsed into the holes below. After one such collapse in 1774, the authorities ordered a full inspection of the old quarries.</p>
+    <p>By the late eighteenth century, Paris had another serious problem. The city's cemeteries were dangerously overcrowded, and people living nearby complained of terrible smells. [32] The authorities decided that the bones had to be moved somewhere else, and the empty quarries offered the perfect solution. In one cemetery, the ground had risen several metres above the surrounding streets because of the sheer number of people buried there.</p>
+    <p>The work began in 1786 and continued, on and off, for decades. [33] Priests walked beside the carts, singing prayers for the dead as the slow procession made its way through the dark streets towards the entrance to the tunnels. Emptying the largest cemetery alone took well over a year.</p>
+    <p>In total, the remains of around six million people were placed underground. At first they were simply piled up, but later workers arranged the skulls and bones into decorative walls and patterns, with signs and poems carved into the stone. [34] Since then, millions of tourists have walked through its silent passages, many of them queueing for hours to get in. A sign at the entrance warns them: 'Stop! This is the empire of death.'</p>
+    <p>Visitors, however, see only a tiny fraction of the network. [35] Despite this, groups of explorers known as 'cataphiles' regularly enter through hidden entrances, spending whole nights underground. Some hold parties or concerts in the larger rooms, while others simply enjoy the silence. The police have a special unit whose job is to find them and escort them back to the surface.</p>
+    <p>For the police who patrol the tunnels, these visits are a constant concern. Many passages are flooded, some are unstable, and there is no mobile phone signal. [36] Every year, a few explorers have to be rescued after getting lost in the maze of identical corridors. For the cataphiles, however, that sense of danger is part of the attraction.</p>`,
+    sentences: [
+      { letter: "A", text: "To avoid upsetting the public, the bones were transported at night in carts covered with black cloth." },
+      { letter: "B", text: "It is also extremely easy to become disoriented in the dark." },
+      { letter: "C", text: "Most of them are the remains of old quarries." },
+      { letter: "D", text: "In the early nineteenth century, part of this underground cemetery was opened to visitors." },
+      { letter: "E", text: "The bones of several famous writers were also brought here." },
+      { letter: "F", text: "The rest has been closed to the public for decades, and entering it is against the law." },
+      { letter: "G", text: "Some even blamed them for spreading disease." }
     ],
-    answers: {
-      A: "A",
-      B: "D",
-      C: "B",
-      D: "C"
-    },
+    answers: { "31": "C", "32": "G", "33": "A", "34": "D", "35": "F", "36": "B" },
     explanations: {
-      A: "The text mentions the tunnels as 'ancient stone quarries', so the sentence explaining that 'these tunnels provided the limestone blocks' fits perfectly as historical context.",
-      B: "The text describes how the ground was saturated and wells were polluted. The sentence stating 'The situation reached a breaking point when a basement wall collapsed' provides the final catalyst for the city council's decision.",
-      C: "The text states that bones were initially piled 'randomly', so the sentence introducing an inspector who 'decided to organize the space' leads smoothly into the next line describing the neat, symmetrical walls.",
-      D: "The paragraph introduces the 'cataphiles' who infiltrate the tunnels illegally, so the sentence beginning with 'These secretive individuals' explains how they manage to enter."
+      "31": "'Them' refers to the tunnels, and 'old quarries' is explained by the next sentence about digging out the limestone.",
+      "32": "'Them' refers to the overcrowded cemeteries, and 'even' adds a more serious complaint to the bad smells.",
+      "33": "It describes how the work was done, and 'the carts' and 'the slow procession' in the next sentence refer back to this sentence.",
+      "34": "'Since then' in the next sentence needs a moment in time: the opening to visitors in the early nineteenth century. 'Its silent passages' refers to the underground cemetery.",
+      "35": "'The rest' is the part of the network that visitors don't see, and 'Despite this' in the next sentence contrasts the ban with the explorers who enter anyway.",
+      "36": "'Also' adds another danger to the flooding and lack of signal, and getting disoriented explains why explorers get lost.",
+      "extra": "Sentence E could seem to fit after gap 34's paragraph, but 'Since then' needs an event in time, and no paragraph mentions famous people."
     }
   },
 
-  // EXERCISE 9 — The Coral Architects
+  // ─────────────────────────────────────────────
+  // 9
+  // ─────────────────────────────────────────────
   {
     title: "The Coral Architects",
-    text_preview: "Coral reefs are often called the rainforests of the sea, occupying less than one percent of the ocean floor but supporting a quarter of all marine life...",
+    text_preview: "At first glance, a coral reef looks like an underwater garden full of colourful plants.",
     reading_text: `<h2>The Coral Architects</h2>
-    <p>Coral reefs are often called the rainforests of the sea, occupying less than one percent of the ocean floor but supporting a quarter of all marine life. However, rising global sea temperatures and ocean acidification are triggering catastrophic coral bleaching events worldwide. When stressed by heat, corals expel the microscopic algae that provide them with food and vibrant colors, turning completely white and starving. [A] To combat this ecological disaster, marine biologists are turning to a creative solution: building artificial reefs.</p>
-    <p>The concept of artificial reefs involves placing solid, human-made structures onto the barren seabed to provide an immediate anchor for marine organisms. Over time, free-floating coral larvae attach themselves to these surfaces, initiating the growth of a brand-new colony. [B] In the past, communities sank old ships, concrete blocks, and even decommissioned subway cars to create these habitats, with varying degrees of success.</p>
-    <p>Today, the science of artificial reefs has become highly sophisticated through the integration of 3D printing technology. Scientists can now design structures that precisely mimic the complex, organic geometry of natural coral. [C] These high-tech blocks are manufactured using a specialized sustainable concrete mixture containing calcium carbonate, a material that coral larvae naturally prefer to colonize.</p>
-    <p>One of the most ambitious artificial reef projects is located off the coast of Australia's Great Barrier Reef. Known as 'Biorock technology', these metal structures are connected to low-voltage solar generators floating on the surface. [D] This accelerated calcification makes the artificial reef highly resilient, allowing it to grow up to four times faster than natural coral and survive subsequent heatwaves.</p>
-    <p>While artificial reefs cannot completely replace the vast scale of natural ecosystems, they serve as vital underwater sanctuaries. They provide temporary shelter for endangered fish species and act as genetic storehouses during severe climate events. By combining engineering with marine biology, humans are giving the oceans a fighting chance to rebuild their fragile underwater kingdoms.</p>`,
-    paragraphs: [
-      { id: "p6_e9_pA", letter: "A", text: "This gentle electric current triggers a chemical reaction that attracts dissolved minerals from the seawater, forming a protective layer of natural limestone over the structure." },
-      { id: "p6_e9_pB", letter: "B", text: "If these thermal anomalies continue for several consecutive weeks, the coral dies permanently, leaving behind a dead skeleton." },
-      { id: "p6_e9_pC", letter: "C", text: "These custom-made designs feature internal tunnels and tiny crevices specifically shaped to shield endangered juvenile fish from predators." },
-      { id: "p6_e9_pD", letter: "D", text: "Almost any durable material can function as a foundation, provided it does not leach toxic chemicals into the marine environment." },
-      { id: "p6_e9_pE", letter: "E", text: "Commercial fishing boats prefer to operate near deep ocean trenches where fish are much larger and easier to catch using massive nets." }, // DISTRACTOR 1
-      { id: "p6_e9_pF", letter: "F", text: "Solar power generators have become completely obsolete due to recent advancements in deep-sea volcanic thermal energy extraction." } // DISTRACTOR 2
+    <p>At first glance, a coral reef looks like an underwater garden full of colourful plants swaying gently in the current. [31] Each reef is built by billions of tiny creatures called polyps, many of them no bigger than a grain of rice, which are related to jellyfish and sea anemones. Together, they create some of the largest structures ever built by living things, larger even than any human city.</p>
+    <p>A polyp has a soft body and a ring of tentacles around its mouth, which it uses to catch passing plankton, usually at night. [32] When a polyp dies, its skeleton remains, and new polyps build on top of it. In this way the reef grows slowly, layer by layer, sometimes by only a few millimetres a year. The largest reefs on Earth have taken thousands of years to form. Some species grow in the shape of branches, while others form huge, rounded boulders.</p>
+    <p>Most reef-building corals also depend on a remarkable partnership. [33] Like all plants, these algae use sunlight to produce food, and they share much of it with the coral. In return, the coral gives them a safe place to live and the nutrients they need. This is why most reefs are found in shallow, clear water where plenty of light can reach them.</p>
+    <p>The algae are also responsible for the corals' bright colours. [34] If the sea becomes too warm for too long, the corals push the algae out of their bodies, and they turn completely white, a process known as bleaching. From a boat, a badly bleached reef can look almost like a field covered in snow.</p>
+    <p>Bleached corals are not dead, but they are starving. [35] Scientists are particularly worried because periods of unusually warm water are becoming more frequent and lasting longer as the oceans heat up, leaving the corals less and less time to recover between them. On some reefs, more than half of the corals have died in a single summer.</p>
+    <p>Losing reefs would be a disaster that went far beyond the corals themselves. [36] They also protect coastlines from storms and waves, and they provide food and income for hundreds of millions of people around the world. Several medicines have also been developed from substances found in reef creatures, and scientists believe many more are waiting to be discovered.</p>`,
+    sentences: [
+      { letter: "A", text: "To protect itself, it builds a hard skeleton of limestone around its body." },
+      { letter: "B", text: "Some species of fish feed on the coral itself." },
+      { letter: "C", text: "Although they cover less than one per cent of the ocean floor, reefs are home to around a quarter of all marine species." },
+      { letter: "D", text: "In fact, corals are not plants at all, but animals." },
+      { letter: "E", text: "This relationship, however, is extremely sensitive to temperature." },
+      { letter: "F", text: "Living inside their tissues are microscopic algae." },
+      { letter: "G", text: "If the water cools down quickly enough, the algae can return, but if the heat continues, the corals eventually die." }
     ],
-    answers: {
-      A: "B",
-      B: "D",
-      C: "C",
-      D: "A"
-    },
+    answers: { "31": "D", "32": "A", "33": "F", "34": "E", "35": "G", "36": "C" },
     explanations: {
-      A: "The text describes corals turning white and starving, so the sentence stating that 'If these thermal anomalies continue... the coral dies permanently' completes the biological explanation.",
-      B: "The previous sentence mentions the seabed anchor, so the sentence starting with 'Almost any durable material can function as a foundation' introduces the materials described in the following line (old ships, concrete blocks).",
-      C: "The text focuses on designing structures that 'mimic the complex, organic geometry', so the sentence adding that 'These custom-made designs feature internal tunnels' expands on the architectural benefits.",
-      D: "The text introduces 'Biorock technology' and 'low-voltage solar generators', so the sentence explaining what 'This gentle electric current triggers' is a direct causal match."
+      "31": "'In fact' corrects the idea that reefs are gardens of plants, and the next sentence explains what the animals are: polyps.",
+      "32": "'It' refers to the polyp, and 'its skeleton' in the next sentence needs the skeleton to have been mentioned.",
+      "33": "It introduces the 'remarkable partnership', and 'these algae' in the next sentence refers back to the algae.",
+      "34": "'This relationship' is the partnership between coral and algae, and 'however' leads to the danger described next: water that is too warm.",
+      "35": "It explains what happens to 'starving' corals, and the next sentence explains why scientists worry: the warm periods are becoming more frequent.",
+      "36": "It explains why losing reefs would be a disaster, and 'They also protect coastlines' in the next sentence adds more reasons.",
+      "extra": "Sentence B is about fish eating coral, but if it went in gap 36, 'They also protect coastlines' would refer to the fish, which makes no sense."
     }
   },
 
-  // EXERCISE 10 — The Audiobook Boom
+  // ─────────────────────────────────────────────
+  // 10
+  // ─────────────────────────────────────────────
   {
     title: "The Audiobook Boom",
-    text_preview: "For generations, the act of reading was a strictly visual experience. It required a physical book, a quiet room, and a focused pair of eyes...",
+    text_preview: "For most of history, reading a book meant holding it in your hands.",
     reading_text: `<h2>The Audiobook Boom</h2>
-    <p>For generations, the act of reading was a strictly visual experience. It required a physical book, a quiet room, and a focused pair of eyes. However, the smartphone revolution has revived an ancient tradition: storytelling through sound. The exponential rise of audiobooks has transformed the publishing industry, allowing people to consume literature while multitasking during their daily routines. [A] You can now complete an entire classic novel while cooking dinner or jogging in the park.</p>
-    <p>Initially, traditionalists within the literary world dismissed audiobooks as a lesser form of reading, arguing that listening required less mental effort than processing printed text. Recent neuroscientific studies from UC Berkeley, however, have completely debunked this elitist view. Researchers used brain imaging to track active cognitive patterns while participants read a book versus listening to the audio version. [B] The semantic processing centers of the brain were activated in the exact same way, proving that stories are understood similarly regardless of the medium.</p>
-    <p>The secret behind a successful audiobook lies in the art of performance. Recording a book is no longer a matter of a narrator sitting in a booth reading text aloud mechanically. Publishers now hire professional actors, who use distinct accents, emotional pacing, and even subtle sound effects to bring the text to life. [C] For many fans, a talented narrator's voice becomes just as important as the author's writing style, turning a standard book into an immersive theatrical event.</p>
-    <p>This audio transformation has also expanded the literary market to audiences who previously felt excluded. Visually impaired individuals, people with severe dyslexia, and reluctant young readers are turning to audiobooks in record numbers. [D] By removing the physical barrier of decoded text, audiobooks have democratized access to information, making stories accessible to everyone.</p>
-    <p>While physical paper books still maintain a strong emotional hold on consumers who love the smell and texture of paper, audiobooks have secured a permanent, highly lucrative position in the modern media landscape. They prove that in our fast-paced digital culture, we haven't lost our love for books; we have simply changed how we listen to them.</p>`,
-    paragraphs: [
-      { id: "p6_e10_pA", letter: "A", text: "For these groups, listening provides a bridge to literacy that allows them to enjoy complex narratives without frustration." },
-      { id: "p6_e10_pB", letter: "B", text: "This seamless portability has turned previously wasted commuting time into a valuable opportunity for personal enrichment." },
-      { id: "p6_e10_pC", letter: "C", text: "They found that the maps of brain activity were virtually identical for both reading and listening groups." },
-      { id: "p6_e10_pD", letter: "D", text: "In some high-budget productions, full-cast recordings with cinematic musical scores are used to replicate a movie experience." },
-      { id: "p6_e10_pE", letter: "E", text: "Graphic designers still prefer to work with physical paper because computer monitors can distort color accuracy during editing." }, // DISTRACTOR 1
-      { id: "p6_e10_pF", letter: "F", text: "Most smartphone manufacturing factories have started reducing the audio capabilities of modern mobile devices to save battery life." } // DISTRACTOR 2
+    <p>For most of history, reading a book meant holding it in your hands and following the words on the page with your eyes. [31] Audiobooks are now one of the fastest-growing areas of publishing, and millions of people listen to novels and biographies while driving, cooking or going for a run. Sales have risen steadily for more than a decade, even in years when printed books have struggled.</p>
+    <p>Recorded books are not a new idea. In the 1930s, organisations for blind people began recording books onto records so that they too could enjoy literature. [32] Listening to a whole novel meant carrying around a large box of tapes and changing them every hour or so, which put many people off. For those who could no longer read printed books, however, the recordings were a lifeline.</p>
+    <p>What changed everything was the smartphone. [33] Subscription services now offer hundreds of thousands of titles, which can be downloaded in seconds and listened to anywhere, from a crowded train to a quiet beach. Many people also discovered audiobooks through podcasts, which got them used to listening to long stories through headphones.</p>
+    <p>The quality of the recordings has also improved enormously. Publishers now hire well-known actors to narrate their books, and some authors insist on reading their own work. [34] A good narrator can bring characters to life by giving each one a different voice, while a poor one can make even the most exciting story seem dull. Some recordings have even won awards in their own right.</p>
+    <p>Not everyone is convinced, however. [35] They argue that it is impossible to concentrate properly on a complex book while doing something else at the same time, and that listeners miss details that readers would notice. Others feel that hearing a story in someone else's voice takes away the pleasure of imagining the characters for yourself.</p>
+    <p>Research suggests the difference may be smaller than they think, at least for most stories. [36] And for people who struggle with reading, or who simply have no time to sit down with a book, audiobooks may be the only way to enjoy literature at all. Some teachers have even started using them in class to help reluctant readers follow a text.</p>`,
+    sentences: [
+      { letter: "A", text: "Listeners often say that the performance matters as much as the book itself." },
+      { letter: "B", text: "That is no longer necessarily the case." },
+      { letter: "C", text: "Several studies have found that people understand and remember a story just as well whether they read it or hear it." },
+      { letter: "D", text: "Later, audiobooks were sold on cassettes, but they were bulky and expensive." },
+      { letter: "E", text: "E-books, on the other hand, have not grown as quickly as many experts predicted." },
+      { letter: "F", text: "Some teachers and critics insist that listening to a book is not the same as reading it." },
+      { letter: "G", text: "Suddenly, people had a device in their pocket that could store an entire library." }
     ],
-    answers: {
-      A: "B",
-      B: "C",
-      C: "D",
-      D: "A"
-    },
+    answers: { "31": "B", "32": "D", "33": "G", "34": "A", "35": "F", "36": "C" },
     explanations: {
-      A: "The text discusses consuming literature 'while multitasking during their daily routines', so the sentence about 'This seamless portability' turning 'commuting time' into an opportunity fits perfectly.",
-      B: "The text introduces brain imaging tracking reading versus listening. The sentence stating 'They found that the maps of brain activity were virtually identical' provides the specific scientific result described in the following line.",
-      C: "The paragraph highlights professional actors bringing text to life. The sentence about 'full-cast recordings with cinematic musical scores' expands on these sophisticated production techniques.",
-      D: "The text lists specific groups like visually impaired individuals and people with dyslexia, so the follow-up sentence 'For these groups, listening provides a bridge' establishes clear nominal cohesion."
+      "31": "'That' refers to reading as holding a book and following the words, and the next sentence describes the new situation: audiobooks.",
+      "32": "'Later' moves on from the 1930s, and 'cassettes' explains 'a large box of tapes' in the next sentence.",
+      "33": "It explains why the smartphone 'changed everything', and the next sentence describes the services that this made possible.",
+      "34": "It follows the point about actors and authors narrating, and the next sentence explains why the performance matters so much.",
+      "35": "'They argue' in the next sentence needs a group of people: 'Some teachers and critics'. It also explains 'Not everyone is convinced'.",
+      "36": "It gives the research mentioned before the gap, and 'And for people who struggle with reading' adds a final argument.",
+      "extra": "Sentence E contrasts e-books with something ('on the other hand'), but no gap follows a sentence about a type of book whose growth could be compared."
     }
   },
 
-  // EXERCISE 11 — The World's Most Mysterious Manuscript
+  // ─────────────────────────────────────────────
+  // 11
+  // ─────────────────────────────────────────────
   {
     title: "The World's Most Mysterious Manuscript",
-    text_preview: "Housed inside the rare book library at Yale University sits a medieval volume that no human mind has ever managed to read...",
+    text_preview: "In 1912, a book dealer called Wilfrid Voynich bought a collection of old manuscripts from a religious college near Rome.",
     reading_text: `<h2>The World's Most Mysterious Manuscript</h2>
-    <p>Housed inside the rare book library at Yale University sits a medieval volume that no human mind has ever managed to read: the Voynich Manuscript. Discovered in 1912 by an antique book dealer named Wilfrid Voynich, the handwritten book has baffled cryptographers, historians, and linguists for over a century. [A] It features an elegant, flowing script that matches no known language or alphabet system in human history.</p>
-    <p>The visual contents of the manuscript are just as puzzling as the text itself. The pages are filled with colorful, detailed illustrations of bizarre plants that do not exist on Earth, strange astrological diagrams, and drawings of women bathing in interconnected tubes of green liquid. [B] Because of these unique images, early researchers assumed the volume was an ancient botanical manual or a secret textbook on medieval alchemy.</p>
-    <p>During the Second World War, top military codebreakers, who had successfully decoded complex enemy military encryptions, attempted to crack the Voynich script. [C] Every mathematical algorithm and decryption technique failed completely, leading some experts to declare that the manuscript was a highly sophisticated hoax, written with meaningless characters to trick wealthy antique collectors.</p>
-    <p>However, recent computer analysis conducted by artificial intelligence has challenged the hoax theory. AI algorithms examined the statistical patterns of the text, looking at word lengths and letter frequencies. [D] This indicates that the script is not random gibberish, but a real language or a highly complex cipher that follows authentic linguistic rules, even if we cannot translate its actual meaning yet.</p>
-    <p>Carbon dating has officially placed the creation of the vellum pages between 1404 and 1438, confirming its authenticity as a genuine medieval artifact. Until someone discovers a key or a translation matrix, the Voynich Manuscript will remain an impenetrable enigma, guarding its secrets from the modern world.</p>`,
-    paragraphs: [
-      { id: "p6_e11_pA", letter: "A", text: "The results revealed that the structural syntax of the text matches the natural distributions found in genuine human languages." },
-      { id: "p6_e11_pB", letter: "B", text: "To their immense frustration, they were unable to decipher a single word or sentence." },
-      { id: "p6_e11_pC", letter: "C", text: "None of the illustrated flora can be identified by modern botanists, adding to the surreal quality of the book." },
-      { id: "p6_e11_pD", letter: "D", text: "The entire text consists of roughly 240 vellum pages, written using a feather pen and organic inks." },
-      { id: "p6_e11_pE", letter: "E", text: "Yale University acquired the book after a massive public auction held in Paris during the late nineteenth century." }, // DISTRACTOR 1
-      { id: "p6_e11_pF", letter: "F", text: "Military leaders executed several spies because they suspected the code had been leaked to foreign journalists." } // DISTRACTOR 2
+    <p>In 1912, a book dealer called Wilfrid Voynich bought a collection of old manuscripts from a religious college near Rome. [31] It contained around 240 pages of handwritten text, illustrated with strange drawings of plants, stars and human figures, and it had no title or author's name. Voynich spent the rest of his life trying to discover what it was, without success.</p>
+    <p>The problem was that nobody could read it. [32] Some of the characters look a little like Latin letters, but most of them do not appear in any other document in the world. Even so, the writing flows smoothly, as if whoever wrote it knew the script well. Some words appear far more often than others, just as they would in a real language.</p>
+    <p>For more than a century, experts have tried to crack the code. During the Second World War, some of the best codebreakers in the United States spent years studying the pages in their free time. [33] More recently, computer scientists have used powerful software to search for patterns in the text, with similarly disappointing results. Every few years someone announces that the mystery has finally been solved, but so far every claimed solution has been rejected by other experts.</p>
+    <p>The pictures have not helped much either. [34] Many of the plants drawn on its pages, however, do not seem to match any species known to science, and nobody knows what the circular diagrams of stars are meant to show. Other pages show groups of women bathing in pools connected by strange tubes, which only add to the confusion.</p>
+    <p>For a long time, many people believed the manuscript was a clever hoax, perhaps created by Voynich himself to make money. [35] In 2009, tests on the animal skin it is written on showed that it was made in the early fifteenth century, hundreds of years before Voynich was born. Whatever the manuscript is, it is not a modern forgery.</p>
+    <p>Today the manuscript is kept at Yale University in the United States, and every page can be viewed online for free. [36] So far, though, the book has refused to give up its secrets, and it remains as mysterious as the day Voynich first opened it. Some scholars now believe the answer may never be found, while others are convinced it is only a matter of time.</p>`,
+    sentences: [
+      { letter: "A", text: "Scientific evidence, however, has ruled out this possibility." },
+      { letter: "B", text: "None of them managed to translate a single word." },
+      { letter: "C", text: "One of them was unlike anything he had ever seen." },
+      { letter: "D", text: "They were finally able to read the first page in 1945." },
+      { letter: "E", text: "As a result, thousands of amateur codebreakers around the world have joined the search for an answer." },
+      { letter: "F", text: "The text is written in a script that has never been identified." },
+      { letter: "G", text: "At first sight, the manuscript appears to be a kind of guide to herbs and medicines." }
     ],
-    answers: {
-      A: "D",
-      B: "C",
-      C: "B",
-      D: "A"
-    },
+    answers: { "31": "C", "32": "F", "33": "B", "34": "G", "35": "A", "36": "E" },
     explanations: {
-      A: "The text introduces the manuscript discovery, so the sentence detailing 'The entire text consists of roughly 240 vellum pages' fits perfectly as a physical description of the object before detailing the script.",
-      B: "The paragraph discusses illustrations of 'bizarre plants that do not exist', so the sentence stating 'None of the illustrated flora can be identified' reinforces the botanical mystery perfectly.",
-      C: "The text mentions military codebreakers attempting to crack the script, so the sentence 'To their immense frustration, they were unable to decipher a single word' describes the outcome of their attempt.",
-      D: "The paragraph introduces AI looking at statistical patterns, so the sentence stating 'The results revealed that the structural syntax... matches... human languages' details the outcome, leading into 'This indicates that the script is not random'."
+      "31": "'Them' refers to the old manuscripts, and 'It contained' in the next sentence describes this particular one.",
+      "32": "It explains why nobody could read it, and 'the characters' in the next sentence refers to the unknown script.",
+      "33": "'Them' refers to the codebreakers, and 'similarly disappointing results' in the next sentence shows that they failed too.",
+      "34": "'At first sight' prepares the contrast with 'however' in the next sentence: the plants do not match any known species.",
+      "35": "'This possibility' is the hoax theory, and the 2009 tests in the next sentence are the scientific evidence.",
+      "36": "'As a result' follows from the pages being available online, and 'though' in the next sentence contrasts the effort with the lack of success.",
+      "extra": "Sentence D says the codebreakers could read a page, which contradicts 'nobody could read it' and 'similarly disappointing results'."
     }
   },
 
-  // EXERCISE 12 — Preserving the Starry Night
+  // ─────────────────────────────────────────────
+  // 12
+  // ─────────────────────────────────────────────
   {
     title: "Preserving the Starry Night",
-    text_preview: "For most of human history, looking up at the night sky offered a breathtaking view of thousands of stars, constellations, and the Milky Way...",
+    text_preview: "Vincent van Gogh painted The Starry Night in June 1889, while he was a patient at a hospital in the south of France.",
     reading_text: `<h2>Preserving the Starry Night</h2>
-    <p>For most of human history, looking up at the night sky offered a breathtaking view of thousands of stars, constellations, and the vibrant band of the Milky Way. Today, however, that universal human experience is rapidly disappearing. Due to the exponential expansion of urban centers, over eighty percent of the world's population lives under skies polluted by artificial light. [A] This phenomenon, known as light pollution, has created a permanent artificial twilight over our cities, completely erasing the stars.</p>
-    <p>Light pollution is not merely an aesthetic loss for stargazers; it has severe ecological and biological consequences. Millions of years of evolution have programmed life on Earth to rely on a predictable cycle of light and dark. [B] Artificial lighting confuses migrating birds, who navigate by the stars, causing them to crash into illuminated skyscrapers. It also disrupts the reproduction cycles of nocturnal insects and marine animals like sea turtle hatchlings, who crawl away from the ocean toward bright coastal streetlights.</p>
-    <p>Humans are not immune to these disruptions either. Continuous exposure to artificial blue light at night suppresses the production of melatonin, the hormone responsible for regulating sleep cycles. [C] This chronic sleep disruption has been linked by health professionals to increased rates of depression, obesity, and immune deficiencies among city dwellers.</p>
-    <p>To combat this growing crisis, an environmental movement led by the International Dark-Sky Association is establishing 'Dark Sky Places' worldwide. These are protected parks, reserves, and communities that have committed to eliminating unnecessary light pollution. [D] This includes installing shielded outdoor lamps that direct light downward onto the ground rather than scattering it into the sky, and using warm amber LED bulbs instead of harsh blue-white lights.</p>
-    <p>Preserving dark skies does not mean turning off all city lights and returning to the dark ages. It simply requires intelligent, efficient lighting design that respects the natural environment. By taking control of our urban glow, we can restore our connection to the cosmos, ensuring that future generations can still look up in wonder at the infinite beauty of a starry night.</p>`,
-    paragraphs: [
-      { id: "p6_e12_pA", letter: "A", text: "In many modern megacities, children will grow up without ever witnessing the real Milky Way with their own eyes." },
-      { id: "p6_e12_pB", letter: "B", text: "By implementing these local regulations, these communities have successfully restored a crystal-clear view of the stars, attracting eco-tourists." },
-      { id: "p6_e12_pC", letter: "C", text: "This hormone is essential for maintaining our circadian rhythm and ensuring deep, restorative rest." },
-      { id: "p6_e12_pD", letter: "D", text: "When we introduce high-intensity lamps into the night, we shatter this natural equilibrium entirely." },
-      { id: "p6_e12_pE", letter: "E", text: "Astronauts living on the International Space Station report that city lights are completely invisible from orbit during winter storms." }, // DISTRACTOR 1
-      { id: "p6_e12_pF", letter: "F", text: "Melatonin supplements can be purchased over the counter in most pharmacies without any formal medical prescription." } // DISTRACTOR 2
+    <p>Vincent van Gogh painted The Starry Night in June 1889, while he was a patient at a hospital in the south of France. [31] Today the painting hangs in the Museum of Modern Art in New York, where it is seen by millions of visitors every year and is one of the most photographed works of art in the world. Interestingly, Van Gogh himself was not particularly pleased with the result.</p>
+    <p>Keeping such a famous painting in good condition is a constant challenge. [32] Over time, light, changes in temperature and even the breath of the crowds can slowly damage the paint and the canvas, and the effects are often impossible to reverse. Even the vibrations caused by traffic outside the building are monitored.</p>
+    <p>Light is one of the biggest dangers. Some of the pigments Van Gogh used were not very stable, and certain reds and yellows in his paintings have faded or darkened since he used them. [33] For this reason, museums carefully control the type and strength of the lighting in their galleries, and many paintings are protected by special glass that filters out harmful rays. Visitors are also asked not to use the flash on their cameras.</p>
+    <p>Temperature and humidity matter too. [34] To prevent this, the air in the gallery is kept at the same conditions day and night, all year round, by a system that constantly measures and adjusts it. Even small changes, if they happen often enough, can cause lasting damage.</p>
+    <p>Every so often, conservators also need to carry out more delicate work. Over the decades, layers of varnish and dirt can build up on the surface of a painting, making the colours look yellow and flat. [35] Every step is photographed and recorded, so that future experts will know exactly what was done and why. The work is so delicate that a conservator may spend a whole day cleaning an area no bigger than a postage stamp.</p>
+    <p>Because of all these risks, The Starry Night very rarely leaves New York. [36] For most people, then, the only way to see Van Gogh's swirling sky in person is to travel to the museum themselves. Many are surprised by how small it is: the canvas measures less than a metre across.</p>`,
+    sentences: [
+      { letter: "A", text: "Requests to borrow it for exhibitions in other countries are almost always refused." },
+      { letter: "B", text: "Like all objects, paintings change as they age." },
+      { letter: "C", text: "Visitors are allowed to touch the frame but not the canvas." },
+      { letter: "D", text: "Removing them is a slow process that can take months and is done with tiny cotton swabs." },
+      { letter: "E", text: "The swirling sky was based on the view from his bedroom window, although he painted it from memory." },
+      { letter: "F", text: "If the air becomes too dry or too damp, the canvas can expand and shrink, causing the paint to crack." },
+      { letter: "G", text: "Researchers have found that strong light can speed up these changes." }
     ],
-    answers: {
-      A: "A",
-      B: "D",
-      C: "C",
-      D: "B"
-    },
+    answers: { "31": "E", "32": "B", "33": "G", "34": "F", "35": "D", "36": "A" },
     explanations: {
-      A: "The text outlines how 80% of people live under polluted skies, so the sentence adding that 'In many modern megacities, children will grow up without ever witnessing' the Milky Way fits perfectly as a direct social consequence.",
-      B: "The text mentions life relying on a 'predictable cycle of light and dark', so the sentence stating 'When we introduce high-intensity lamps... we shatter this natural equilibrium' introduces the specific animal disruptions listed afterward.",
-      C: "The text introduces the hormone 'melatonin', so the sentence stating 'This hormone is essential for maintaining our circadian rhythm' establishes a direct nominal and functional connection.",
-      D: "The paragraph discusses communities committing to 'eliminating unnecessary light pollution', so the sentence explaining 'By implementing these local regulations, these communities have successfully restored' leads smoothly into the physical examples like shielded lamps."
+      "31": "'His bedroom window' refers to Van Gogh at the hospital, and the sentence continues the story of how the painting was made before the text moves to the present.",
+      "32": "It introduces the general idea that paintings age, and the next sentence lists what causes the damage.",
+      "33": "'These changes' are the fading and darkening of the colours, and 'For this reason' in the next sentence explains why museums control the light.",
+      "34": "It explains the danger of humidity, and 'To prevent this' in the next sentence refers to the canvas expanding and cracking.",
+      "35": "'Them' refers to the layers of varnish and dirt, and 'Every step' in the next sentence refers to the removal process.",
+      "36": "It explains 'very rarely leaves New York', and 'then' in the next sentence draws the conclusion.",
+      "extra": "Sentence C contradicts the idea of a museum protecting the painting from visitors, and no gap is followed by anything about touching."
     }
-  }
+  },
 ];
