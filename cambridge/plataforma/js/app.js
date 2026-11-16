@@ -400,6 +400,26 @@ function renderDestreza(params = {}) {
   `;
 }
 
+// Copia de los ejercicios con las opciones de cada pregunta en orden aleatorio
+// (solo preguntas de opción múltiple con texto y respuesta numérica)
+function shuffleOptions(exercises) {
+  if (!Array.isArray(exercises)) return exercises;
+  const copy = structuredClone(exercises);
+  for (const ex of copy) {
+    for (const q of [...(ex.questions || []), ...(ex.gaps || [])]) {
+      if (!Array.isArray(q.options) || typeof q.answer !== 'number' || q.options.some(o => typeof o !== 'string')) continue;
+      const order = q.options.map((_, i) => i);
+      for (let i = order.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [order[i], order[j]] = [order[j], order[i]];
+      }
+      q.answer  = order.indexOf(q.answer);
+      q.options = order.map(i => q.options[i]);
+    }
+  }
+  return copy;
+}
+
 // ════════════════════════════════════════════════════════════
 // LANZAR EJERCICIO
 // ════════════════════════════════════════════════════════════
@@ -426,7 +446,10 @@ function launchExercise(params = {}) {
     return;
   }
 
-  const exercises = DATA[level]?.[skill]?.[part];
+  // En Reading y Use of English se barajan las opciones cada vez: en los datos
+  // la correcta casi siempre era la A o la B y se podía acertar sin leer.
+  const raw = DATA[level]?.[skill]?.[part];
+  const exercises = (skill === 'reading' || skill === 'use-of-english') ? shuffleOptions(raw) : raw;
 
   if (!exercises || exercises.length === 0) {
     document.getElementById('ejercicio-content').innerHTML = `

@@ -129,7 +129,7 @@ export const EXERCISES_C1_READING_UOE_P3 = [
       { id: 19, word: "PRODUCE", answers: ["PRODUCTION"], explanation: "El verbo cambia a sustantivo (producción)." },
       { id: 20, word: "AFFORD", answers: ["AFFORDABLE"], explanation: "Sufijo '-able' añadido al verbo (asequible)." },
       { id: 21, word: "ADDICT", answers: ["ADDICTIVE"], explanation: "El sufijo '-ive' crea el adjetivo que describe la cualidad (adictivo)." },
-      { id: 22, word: "PROFIT", answers: ["PROFITABILITY", "PROFITS"], explanation: "Ambas tienen sentido, pero 'profits' (beneficios) o 'profitability' (rentabilidad) encajan. En C1 suele ser más común 'profitability' si se habla del modelo, pero 'profits' si es dinero directo. Se aceptan ambas, 'PROFITS' es más directa." },
+      { id: 22, word: "PROFIT", answers: ["PROFITS", "PROFIT"], explanation: "La colocación es 'generate profit(s)': 'generating immense profits for cocoa farmers' (enormes beneficios). 'Profitability' (rentabilidad) no encaja con 'generate ... for'." },
       { id: 23, word: "DOUBT", answers: ["UNDOUBTEDLY"], explanation: "Prefijo negativo y adverbio (indudablemente)." },
       { id: 24, word: "SATISFY", answers: ["SATISFACTION"], explanation: "Cambio ortográfico importante de 'y' a 'i' y adición de '-faction' (satisfacción)." }
     ]

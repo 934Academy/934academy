@@ -92,10 +92,10 @@ export const EXERCISES_B2_UOE_P3 = [
   // EXERCISE 6 — The Rise of Urban Gardening
   {
     "title": "The Rise of Urban Gardening",
-    "text_preview": "In recent years, urban gardening has transformed many concrete cities into (18) ____ (VIBRANT) green spaces...",
+    "text_preview": "In recent years, urban gardening has transformed many concrete cities into (17) ____ (LIFE) green spaces...",
     "reading_text": "<h2>The Rise of Urban Gardening</h2><p>In recent years, urban gardening has transformed many concrete cities into (17) ____ green spaces. People are transforming balconies, rooftops, and abandoned plots into beautiful gardens. This movement has gained (18) ____ support from local councils and environmental groups. Gardening provides an excellent opportunity for physical (19) ____, which helps reduce urban stress. Moreover, it allows city dwellers to grow their own organic vegetables, promoting a healthier diet. The (20) ____ of community gardens has also strengthened neighborhood bonds, creating a sense of (21) ____. Many schools have introduced gardening classes, teaching children about the (22) ____ of biodiversity. Although space in cities is limited, creative solutions like vertical farming are highly (23) ____. Urban gardening proves that nature can thrive anywhere with a little care and (24) ____.</p>",
     "questions": [
-      { "id": "b2_uoe_p3_e6_q17", "text": "...into (17) ____ green spaces. [VIBRANT]", "answer": "VIBRANT", "explanation": "The word is already in its adjective form, correctly modifying 'green spaces'." },
+      { "id": "b2_uoe_p3_e6_q17", "text": "...into (17) ____ green spaces. [LIFE]", "answer": "LIVELY", "explanation": "An adjective is needed before 'green spaces': life (noun) → lively (adjective), meaning full of energy and activity." },
       { "id": "b2_uoe_p3_e6_q18", "text": "...has gained (18) ____ support from... [CONSIDER]", "answer": "CONSIDERABLE", "explanation": "Adjective form needed to modify 'support': 'considerable' means large or noticeable." },
       { "id": "b2_uoe_p3_e6_q19", "text": "...excellent opportunity for physical (19) ____... [EXERT]", "answer": "EXERTION", "explanation": "Noun form required after 'physical': 'exertion' means physical effort." },
       { "id": "b2_uoe_p3_e6_q20", "text": "The (20) ____ of community gardens... [CREATE]", "answer": "CREATION", "explanation": "Noun form required after 'The': 'creation'." },

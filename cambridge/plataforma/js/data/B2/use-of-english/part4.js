@@ -299,10 +299,10 @@ export const EXERCISES_B2_UOE_P4 = [
         "id": "b2_uoe_p4_e5_q29",
         "original": "I advise you to talk to your teacher about the problem.",
         "keyword": "SHOULD",
-        "gapped": "If I _____________ talk to your teacher about the problem.",
-        "answer": "WERE YOU I WOULD / WERE YOU I'D",
-        "full_answer": "If I WERE YOU I WOULD talk to your teacher about the problem.",
-        "explanation": "Second conditional idiom for giving advice: 'If I were you, I would...'"
+        "gapped": "I think _____________ to your teacher about the problem.",
+        "answer": "YOU SHOULD TALK",
+        "full_answer": "I think YOU SHOULD TALK to your teacher about the problem.",
+        "explanation": "'Advise someone to do something' can be rephrased with the modal of advice: 'I think you should + infinitive'."
       },
       {
         "id": "b2_uoe_p4_e5_q30",
@@ -335,9 +335,9 @@ export const EXERCISES_B2_UOE_P4 = [
         "id": "b2_uoe_p4_e6_q26",
         "original": "“Don't touch the wet paint, children!” said the teacher.",
         "keyword": "WARNED",
-        "gapped": "The teacher _____________ the wet paint.",
-        "answer": "WARNED THE CHILDREN NOT TO TOUCH",
-        "full_answer": "The teacher WARNED THE CHILDREN NOT TO TOUCH the wet paint.",
+        "gapped": "The teacher _____________ touch the wet paint.",
+        "answer": "WARNED THE CHILDREN NOT TO",
+        "full_answer": "The teacher WARNED THE CHILDREN NOT TO touch the wet paint.",
         "explanation": "Reporting verb structure: 'warn someone not to do something' for negative imperatives."
       },
       {
@@ -723,9 +723,9 @@ export const EXERCISES_B2_UOE_P4 = [
         "original": "The last time my uncle visited us was two years ago.",
         "keyword": "FOR",
         "gapped": "My uncle _____________ two years.",
-        "answer": "HAS NOT VISITED US / HASN'T VISITED US",
-        "full_answer": "My uncle HASN'T VISITED US for two years.",
-        "explanation": "Present perfect negative mapping the length of time since a past activity stopped."
+        "answer": "HAS NOT VISITED US FOR / HASN'T VISITED US FOR",
+        "full_answer": "My uncle HASN'T VISITED US FOR two years.",
+        "explanation": "'The last time ... was two years ago' = present perfect negative + 'for' + period of time: 'hasn't visited us for two years'."
       },
       {
         "id": "b2_uoe_p4_e12_q28",

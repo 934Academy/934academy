@@ -402,8 +402,8 @@ export const EXERCISES_B1_READING_P6 = [
       {
         id: "b1_r_p6_e9_q31",
         text: "...wheels are found in almost (31) ___ mechanical machine...",
-        answer: "every/each",
-        explanation: "The determiner 'every' or 'each' modifies the singular countable noun 'machine' to show total inclusion."
+        answer: "every",
+        explanation: "'Almost every + singular noun' shows that nearly all machines have wheels. 'Each' cannot be used after 'almost'."
       },
       {
         id: "b1_r_p6_e9_q32",

@@ -231,10 +231,10 @@ export const EXERCISES_C1_READING_UOE_P4 = [
         id: 30,
         sentence1: "He is a very good tennis player, so he won the tournament.",
         keyword: "AS",
-        sentence2_start: "Being",
-        sentence2_end: "he won the tournament.",
-        answers: ["SUCH A GOOD TENNIS PLAYER", "SO GOOD A TENNIS PLAYER"],
-        explanation: "Se introduce una cláusula de participio ('Being...'). La intensidad se expresa con 'such a' + adjetivo + sustantivo contable singular, o de forma más formal 'so' + adjetivo + 'a' + sustantivo."
+        sentence2_start: "He won the tournament",
+        sentence2_end: "a very good tennis player.",
+        answers: ["AS A RESULT OF BEING", "AS A CONSEQUENCE OF BEING"],
+        explanation: "'So' (causa → consecuencia) se transforma con la locución 'as a result of' + gerundio: 'He won the tournament as a result of being a very good tennis player'. La palabra clave AS debe aparecer sin cambios."
       }
     ]
   },
@@ -582,9 +582,9 @@ export const EXERCISES_C1_READING_UOE_P4 = [
         id: 29,
         sentence1: "It is quite common for students to feel nervous before exams.",
         keyword: "MEANS",
-        sentence2_start: "It is by no",
+        sentence2_start: "It is by",
         sentence2_end: "for students to feel nervous before exams.",
-        answers: ["MEANS UNUSUAL", "MEANS UNCOMMON", "MEANS RARE"],
+        answers: ["NO MEANS UNUSUAL", "NO MEANS UNCOMMON", "NO MEANS RARE"],
         explanation: "La expresión 'by no means' sirve para enfatizar una negación. Doble negación 'no means unusual' significa 'quite common'."
       },
       {
@@ -617,8 +617,8 @@ export const EXERCISES_C1_READING_UOE_P4 = [
         keyword: "NOT",
         sentence2_start: "If you hadn't begged me, I",
         sentence2_end: "to the party.",
-        answers: ["WOULD NOT HAVE GONE", "WOULDN'T HAVE GONE"],
-        explanation: "Condicional de tercer tipo (hipotética en el pasado). La cláusula principal ('if') está en Past Perfect, por lo que la consecuencia requiere 'would have' + participio."
+        answers: ["WOULD NOT HAVE GONE"],
+        explanation: "Condicional de tercer tipo (hipotética en el pasado). La cláusula principal ('if') está en Past Perfect, por lo que la consecuencia requiere 'would have' + participio. Ojo: la palabra clave NOT no puede cambiarse, así que 'wouldn't' no vale en el examen."
       },
       {
         id: 27,
@@ -651,10 +651,10 @@ export const EXERCISES_C1_READING_UOE_P4 = [
         id: 30,
         sentence1: "They could not explain why the money was missing.",
         keyword: "ACCOUNT",
-        sentence2_start: "They were unable to",
+        sentence2_start: "They were at a loss",
         sentence2_end: "the missing money.",
-        answers: ["ACCOUNT FOR"],
-        explanation: "El phrasal verb 'account for' significa dar una explicación justificada o localizar el paradero de algo."
+        answers: ["AS TO HOW TO ACCOUNT FOR"],
+        explanation: "'Be at a loss as to how to + infinitivo' = no saber cómo hacer algo; 'account for' = explicar: 'They were at a loss as to how to account for the missing money'."
       }
     ]
   },

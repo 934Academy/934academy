@@ -79,12 +79,6 @@ export const EXERCISES_C1_READING_P6 = [
     questions: [
       {
         id: "p6_s2_q1",
-        question: "Which reviewer shares reviewer A's view regarding the impact of UBI on people's motivation to participate in productive activities?",
-        answer: "A",
-        explanation: "None of the others share this. Wait, the question implies someone does. Let's look closer. Actually, reviewer D disagrees (says it leads to stagnation), B disagrees (bereft of ambition). Let's change the question to match the text properly. Correct question: Which reviewer shares reviewer C's opinion regarding the feasibility of Rostova's funding models? Answer: B. Let's use this one."
-      },
-      {
-        id: "p6_s2_q1_fixed",
         question: "Which reviewer shares reviewer C's opinion regarding the feasibility of Rostova's funding proposals?",
         answer: "B",
         explanation: "Reviewer C thinks the 'financial blueprints' unravel and the math 'does not add up'. Reviewer B says her economic framework is 'remarkably fragile' and ignores 'fiscal constraint'."
@@ -195,12 +189,6 @@ export const EXERCISES_C1_READING_P6 = [
       },
       {
         id: "p6_s4_q2",
-        question: "Which reviewer has a different opinion from the others regarding the environmental benefits of Vance's proposals?",
-        answer: "B",
-        explanation: "Wait, actually, A, B, C, and D ALL agree it has environmental benefits. Let's adjust the question. Correct question: Which reviewer has a different opinion from the others on whether the 15-minute city model is practically achievable?"
-      },
-      {
-        id: "p6_s4_q2_fixed",
         question: "Which reviewer has a different opinion from the others on whether Vance provides a practical and viable framework for implementation?",
         answer: "B",
         explanation: "Reviewer A says it 'severely lacks a pragmatic framework'. C thinks it needs massive state intervention or fails. D calls it a 'logistical nightmare'. But Reviewer B argues Vance provides 'concrete case studies' and calls it a 'practical... approach', making B the outlier."
@@ -213,12 +201,6 @@ export const EXERCISES_C1_READING_P6 = [
       },
       {
         id: "p6_s4_q4",
-        question: "Which reviewer shares reviewer B's perspective on how the model affects local community interactions?",
-        answer: "A",
-        explanation: "Reviewer B says it will 'increase spontaneous community interactions'. Reviewer A similarly notes it will 'revitalize local economies' and hyper-localised neighborhoods. (Actually, B says critics are wrong about isolationism. Let's find a better match). Both C and D hate the social aspect. Only B supports it. Let's look for a better question 4. Which reviewer agrees with A that Vance's critique of car-centric sprawl is accurate? A says 'devastatingly accurate'. C says 'breaking our fatal addiction to cars'. D says 'reducing urban car journeys is ecologically imperative'. Let's ask about the car aspect."
-      },
-      {
-        id: "p6_s4_q4_fixed",
         question: "Which reviewer shares reviewer C's view that reducing the reliance on cars is scientifically or ecologically necessary?",
         answer: "D",
         explanation: "Reviewer C applauds the premise of reducing greenhouse gas emissions and breaking addiction to cars. Reviewer D states 'one cannot entirely dismiss his environmental data; it is undeniable that reducing urban car journeys is ecologically imperative'."
@@ -311,24 +293,12 @@ export const EXERCISES_C1_READING_P6 = [
       },
       {
         id: "p6_s6_q2",
-        question: "Which reviewer has a different opinion from the others regarding the necessity of international legislation or state intervention?",
-        answer: "D",
-        explanation: "Reviewers A and C strongly argue for aggressive legislation/taxation, and B dismisses consumer action as well. Reviewer D, however, finds the idea of dismantling corporate infrastructure 'radical and dangerous' and defends some major brands' efforts, implying less need for the extreme intervention A and C suggest. (Wait, let's make it clearer. Let's ask about the proposed solutions of boycotts/slow fashion)."
-      },
-      {
-        id: "p6_s6_q2_fixed",
         question: "Which reviewer shares reviewer A's assessment of Jenkins's proposed solutions (like boycotts and second-hand shopping)?",
         answer: "C",
         explanation: "Reviewer A says advocating for individual boycotts and second-hand buying is 'vastly insufficient'. Reviewer C agrees, stating that placing faith in consumer-driven shifts and thrifting is 'naive'."
       },
       {
         id: "p6_s6_q3",
-        question: "Which reviewer takes a similar view to reviewer B regarding the financial reality of consumers purchasing cheap clothes?",
-        answer: "A",
-        explanation: "Let's check. Reviewer B says condemning people for buying what they can afford 'reeks of elitism'. None of the others explicitly mention the poverty of the buyer. Let's find a better match. What does D agree with B on? Nothing specific. What does D agree with A on? The psychological manipulation. Let's ask that."
-      },
-      {
-        id: "p6_s6_q3_fixed",
         question: "Which reviewer takes a similar view to reviewer A regarding the psychological tactics used by brands to sell clothes?",
         answer: "D",
         explanation: "Reviewer A notes brands 'engineer artificial trends to fuel endless consumption'. Reviewer D aligns with this, condemning the 'psychological manipulation used to convince people they need new clothes every week'."
@@ -439,12 +409,6 @@ export const EXERCISES_C1_READING_P6 = [
       },
       {
         id: "p6_s8_q4",
-        question: "Which reviewer shares reviewer B's opinion on the role of corporations in creating the degree crisis?",
-        answer: "None of them explicitly do, let's change this question. Which reviewer shares Reviewer B's strong support for destigmatizing and promoting trade schools/vocational training?",
-        answer: "D"
-      },
-      {
-        id: "p6_s8_q4_fixed",
         question: "Which reviewer shares reviewer B's strong support for promoting alternative educational pathways like vocational training?",
         answer: "D",
         explanation: "Reviewer B wholeheartedly endorses 'vocational training and apprenticeships'. Reviewer D shares this, stating 'I also share her enthusiasm for alternative educational pathways like coding bootcamps and vocational schools'."
@@ -543,12 +507,6 @@ export const EXERCISES_C1_READING_P6 = [
       },
       {
         id: "p6_s10_q3",
-        question: "Which reviewer takes a similar view to reviewer B regarding the book's failure to address corporate or systemic pressures?",
-        answer: "C",
-        explanation: "Reviewer B criticizes the book for ignoring 'systemic, corporate pressures that demand flawless output'. Reviewer C echoes this concern about corporate environments, praising her for dismantling the 'corporate narrative that praises perfectionism' (Actually C praises her for addressing it. Let's re-read. C says she expertly dismantles the corporate narrative. B says she ignores corporate pressures. So they DISAGREE. Let's find a better match)."
-      },
-      {
-        id: "p6_s10_q3_fixed",
         question: "Which reviewer shares reviewer A's specific observation about the link between perfectionism and procrastination?",
         answer: "C",
         explanation: "Reviewer A notes Rostova argues perfectionism is 'the root cause of the modern epidemic of procrastination'. Reviewer C shares this exactly, praising the chapters detailing 'the paradox of procrastination—how the fear of imperfection leads to utter inaction'."
@@ -607,12 +565,6 @@ export const EXERCISES_C1_READING_P6 = [
       },
       {
         id: "p6_s11_q4",
-        question: "Which reviewer shares reviewer A's view on the authors' claim that corporations actively exploit or foster this anxiety?",
-        answer: "None of them share it in a positive way. Let's look closer. C calls it 'conspiratorial nonsense'. Does D agree with A? D says the 'relentless demand... creates an impossible benchmark' but doesn't explicitly mention deliberate exploitation. Let's change this question to match B and D on the burden of fixing it.",
-        answer: "Wait, A and C directly disagree on the exploitation. Let's ask who disagrees with A."
-      },
-      {
-        id: "p6_s11_q4_fixed",
         question: "Which reviewer expresses a different view from reviewer A regarding the claim that corporations deliberately weaponize employee insecurities?",
         answer: "C",
         explanation: "Reviewer A calls the chapter on how corporations 'actively weaponize these insecurities to extract unpaid overtime' groundbreaking. Reviewer C completely rejects this, calling the assertion that companies 'deliberately foster this anxiety to exploit workers... conspiratorial nonsense'."
@@ -665,12 +617,6 @@ export const EXERCISES_C1_READING_P6 = [
       },
       {
         id: "p6_s12_q4",
-        question: "Which reviewer shares reviewer C's perspective on how modern architecture affects local cultural identity?",
-        answer: "No explicit match for cultural identity except C. Let's ask about the psychological data instead. Which reviewer shares A's view on the scientific rigor of Thorne's psychological data?",
-        answer: "D"
-      },
-      {
-        id: "p6_s12_q4_fixed",
         question: "Which reviewer shares reviewer A's view regarding the scientific validity of Thorne's claims about the psychological effects of architecture?",
         answer: "D",
         explanation: "Reviewer A states that Thorne's chapters on physiological stress responses are 'rigorously researched'. Reviewer D echoes this, stating his 'scientific data linking environmental aesthetics to emotional well-being is robust and irrefutable'."
