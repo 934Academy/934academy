@@ -29,7 +29,7 @@ export const EXERCISES_B2_UOE_P4 = [
         original: "I regret not studying harder for the exam.",
         keyword: "WISH",
         gapped: "I _____________ harder for the exam.",
-        answer: "WISH I HAD STUDIED",
+        answer: "WISH I HAD STUDIED / WISH I'D STUDIED",
         full_answer: "I WISH I HAD STUDIED harder for the exam.",
         explanation: "'Wish + past perfect' is used to express regret about a past situation."
       },
@@ -55,10 +55,10 @@ export const EXERCISES_B2_UOE_P4 = [
         id: "b2_uoe_p4_e1_q30",
         original: "This is the most exciting match I have ever seen.",
         keyword: "NEVER",
-        gapped: "I _____________ an exciting match than this.",
-        answer: "HAVE NEVER SEEN SUCH / HAVE NEVER SEEN A MORE",
-        full_answer: "I HAVE NEVER SEEN SUCH an exciting match as this.",
-        explanation: "Superlative → 'never + comparative': 'I have never seen such...' expresses the same meaning."
+        gapped: "I _____________ exciting match than this.",
+        answer: "HAVE NEVER SEEN A MORE",
+        full_answer: "I HAVE NEVER SEEN A MORE exciting match than this.",
+        explanation: "Superlative + ever → never + comparative: 'the most exciting match I have ever seen' = 'I have never seen a more exciting match than this'."
       }
     ]
   },
@@ -74,7 +74,7 @@ export const EXERCISES_B2_UOE_P4 = [
         original: "It isn't necessary for you to come to the meeting.",
         keyword: "NEED",
         gapped: "You _____________ to the meeting.",
-        answer: "DON'T NEED TO COME / NEEDN'T COME",
+        answer: "DON'T NEED TO COME / DO NOT NEED TO COME / NEEDN'T COME / NEED NOT COME",
         full_answer: "You DON'T NEED TO COME to the meeting.",
         explanation: "'Don't need to' or 'needn't' express lack of necessity."
       },
@@ -92,7 +92,7 @@ export const EXERCISES_B2_UOE_P4 = [
         original: "The last time I spoke to Anna was three months ago.",
         keyword: "SPOKEN",
         gapped: "I _____________ for three months.",
-        answer: "HAVEN'T SPOKEN TO ANNA",
+        answer: "HAVEN'T SPOKEN TO ANNA / HAVE NOT SPOKEN TO ANNA",
         full_answer: "I HAVEN'T SPOKEN TO ANNA for three months.",
         explanation: "Present perfect negative with 'for' expresses how long since a past action."
       },
@@ -138,7 +138,7 @@ export const EXERCISES_B2_UOE_P4 = [
         "original": "I am sure that Mark didn't copy your homework.",
         "keyword": "HAVE",
         "gapped": "Mark _____________ your homework.",
-        "answer": "CANNOT HAVE COPIED / CAN'T HAVE COPIED",
+        "answer": "CANNOT HAVE COPIED / CAN'T HAVE COPIED / COULDN'T HAVE COPIED / COULD NOT HAVE COPIED",
         "full_answer": "Mark CAN'T HAVE COPIED your homework.",
         "explanation": "Modal verb of negative deduction in the past: 'can't have + past participle'."
       },
@@ -228,7 +228,7 @@ export const EXERCISES_B2_UOE_P4 = [
         "original": "It was the first time James had ever flown in a plane.",
         "keyword": "NEVER",
         "gapped": "James _____________ in a plane before.",
-        "answer": "HAD NEVER FLOWN",
+        "answer": "HAD NEVER FLOWN / HAD NEVER BEEN",
         "full_answer": "James HAD NEVER FLOWN in a plane before.",
         "explanation": "'It was the first time + past perfect' translates into a negative past perfect statement with 'never'."
       },
@@ -354,8 +354,8 @@ export const EXERCISES_B2_UOE_P4 = [
         "original": "They are going to build a new leisure centre next year.",
         "keyword": "BE",
         "gapped": "A new leisure centre _____________ next year.",
-        "answer": "IS GOING TO BE BUILT",
-        "full_answer": "A leisure centre IS GOING TO BE BUILT next year.",
+        "answer": "IS GOING TO BE BUILT / WILL BE BUILT",
+        "full_answer": "A new leisure centre IS GOING TO BE BUILT next year.",
         "explanation": "Passive construction with 'going to': 'is/are going to be + past participle'."
       },
       {
@@ -363,7 +363,7 @@ export const EXERCISES_B2_UOE_P4 = [
         "original": "We got lost because we didn't use a map.",
         "keyword": "IF",
         "gapped": "We wouldn't have got lost _____________ a map.",
-        "answer": "IF WE HAD USED",
+        "answer": "IF WE HAD USED / IF WE'D USED",
         "full_answer": "We wouldn't have got lost IF WE HAD USED a map.",
         "explanation": "Third conditional structure used to express a hypothetical past scenario: 'if + past perfect'."
       },
@@ -453,7 +453,7 @@ export const EXERCISES_B2_UOE_P4 = [
         "original": "It's a pity I didn't save enough money for the concert ticket.",
         "keyword": "WISH",
         "gapped": "I _____________ enough money for the concert ticket.",
-        "answer": "WISH I HAD SAVED",
+        "answer": "WISH I HAD SAVED / WISH I'D SAVED",
         "full_answer": "I WISH I HAD SAVED enough money for the concert ticket.",
         "explanation": "'It's a pity + past simple' marks a past regret, which requires 'wish + past perfect'."
       },
@@ -516,18 +516,18 @@ export const EXERCISES_B2_UOE_P4 = [
         "original": "The puzzle was too difficult for the kids to solve.",
         "keyword": "EASY",
         "gapped": "The puzzle was _____________ the kids to solve.",
-        "answer": "NOT EASY ENOUGH FOR / NOT AN EASY ONE FOR",
+        "answer": "NOT EASY ENOUGH FOR",
         "full_answer": "The puzzle was NOT EASY ENOUGH FOR the kids to solve.",
         "explanation": "'Too + adjective' is equivalent to 'not + opposite adjective + enough'."
       },
       {
         "id": "b2_uoe_p4_e9_q26",
-        "original": "He didn't get the job because he lacked experience.",
-        "keyword": "WANTED",
-        "gapped": "If he had possessed the _____________ have got the job.",
-        "answer": "EXPERIENCE THEY WANTED HE WOULD / EXPERIENCE WHICH THEY WANTED HE'D",
-        "full_answer": "If he had possessed the EXPERIENCE THEY WANTED HE WOULD have got the job.",
-        "explanation": "Third conditional setup containing a relative clause modifier."
+        "original": "I'd like you to come to my party on Saturday.",
+        "keyword": "WANT",
+        "gapped": "I _____________ to my party on Saturday.",
+        "answer": "WANT YOU TO COME",
+        "full_answer": "I WANT YOU TO COME to my party on Saturday.",
+        "explanation": "'Would like someone to do something' can be rewritten with 'want + object + to-infinitive': 'I want you to come'."
       },
       {
         "id": "b2_uoe_p4_e9_q27",
@@ -578,19 +578,19 @@ export const EXERCISES_B2_UOE_P4 = [
         "id": "b2_uoe_p4_e10_q25",
         "original": "The cost of the excursion was higher than we had anticipated.",
         "keyword": "EXPECTED",
-        "gapped": "The excursion cost _____________ we had anticipated.",
-        "answer": "MORE THAN WE HAD EXPECTED / MORE THAN WAS EXPECTED",
+        "gapped": "The excursion cost _____________.",
+        "answer": "MORE THAN WE HAD EXPECTED / MORE THAN WE'D EXPECTED",
         "full_answer": "The excursion cost MORE THAN WE HAD EXPECTED.",
         "explanation": "Comparative construction matching expectation levels over time."
       },
       {
         "id": "b2_uoe_p4_e10_q26",
-        "original": "They are modernising the museum at the moment.",
+        "original": "They are renovating the museum at the moment.",
         "keyword": "UNDER",
         "gapped": "The museum _____________ at the moment.",
-        "answer": "IS UNDERGOING MODERNISATION / IS UNDER MODERNISATION",
-        "full_answer": "The museum IS UNDERGOING MODERNISATION at the moment.",
-        "explanation": "The structure 'be undergoing + noun' or 'be under + noun' elegantly replaces a continuous passive clause."
+        "answer": "IS UNDER RENOVATION",
+        "full_answer": "The museum IS UNDER RENOVATION at the moment.",
+        "explanation": "'Be under + noun' describes a process that is happening: 'under renovation', 'under construction'. The keyword must not change, so 'undergoing' is not accepted."
       },
       {
         "id": "b2_uoe_p4_e10_q27",
@@ -651,7 +651,7 @@ export const EXERCISES_B2_UOE_P4 = [
         "original": "I am absolutely sure that Ethan didn't break the window.",
         "keyword": "HAVE",
         "gapped": "Ethan _____________ the window.",
-        "answer": "CANNOT HAVE BROKEN / CAN'T HAVE BROKEN",
+        "answer": "CANNOT HAVE BROKEN / CAN'T HAVE BROKEN / COULDN'T HAVE BROKEN / COULD NOT HAVE BROKEN",
         "full_answer": "Ethan CAN'T HAVE BROKEN the window.",
         "explanation": "Past modal deduction of total certainty that something did not occur."
       },
