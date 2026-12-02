@@ -90,7 +90,8 @@ async function finishQuiz(save = true) {
   exercise.questions.forEach(q => {
     const inputEl = document.getElementById(`gap-${q.id}`);
     // Limpiamos espacios extra y pasamos a mayúsculas para comparar
-    const userAnswer = inputEl ? inputEl.value.trim().toUpperCase().replace(/\s+/g, ' ') : "";
+    // Apóstrofo curvo (’, del móvil) = recto ('); espacios de más fuera
+    const userAnswer = inputEl ? inputEl.value.trim().toUpperCase().replace(/[’‘`´]/g, "'").replace(/\s+/g, ' ') : "";
     userAnswers[q.id] = userAnswer;
     
     if (q.answers.includes(userAnswer)) {

@@ -91,7 +91,8 @@ function renderExercise(exercises) {
 async function finishQuiz(exercises) {
   let correct = 0;
   exercise.questions.forEach(q => {
-    const userAns  = (answers[q.id] || '').toUpperCase().trim();
+    // Apóstrofo curvo (’, del móvil) = recto ('); espacios de más fuera
+    const userAns  = (answers[q.id] || '').toUpperCase().trim().replace(/[’‘`´]/g, "'").replace(/\s+/g, ' ');
     const accepted = q.answer.split('/').map(a => a.trim().toUpperCase());
     if (accepted.includes(userAns)) correct++;
   });
@@ -136,7 +137,7 @@ async function finishQuiz(exercises) {
   exercise.questions.forEach((q, i) => {
     const userAns  = (answers[q.id] || '').trim();
     const accepted = q.answer.split('/').map(a => a.trim().toUpperCase());
-    const ok       = accepted.includes(userAns.toUpperCase());
+    const ok       = accepted.includes(userAns.toUpperCase().replace(/[’‘`´]/g, "'").replace(/\s+/g, ' '));
     const div      = document.createElement('div');
     div.className  = 'card';
     div.style.borderLeft = `4px solid ${ok ? '#22c55e' : '#ef4444'}`;

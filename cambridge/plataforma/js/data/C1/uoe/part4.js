@@ -68,7 +68,7 @@ export const EXERCISES_C1_READING_UOE_P4 = [
         keyword: "WISH",
         sentence2_start: "I",
         sentence2_end: "the truth earlier.",
-        answers: ["WISH I HAD TOLD YOU"],
+        answers: ["WISH I HAD TOLD YOU", "WISH I'D TOLD YOU"],
         explanation: "Para expresar arrepentimiento sobre una acción del pasado se utiliza 'wish' seguido de Past Perfect ('had told')."
       },
       {
@@ -215,7 +215,7 @@ export const EXERCISES_C1_READING_UOE_P4 = [
         keyword: "DIFFICULTY",
         sentence2_start: "She has",
         sentence2_end: "new languages.",
-        answers: ["NO DIFFICULTY IN LEARNING", "LITTLE DIFFICULTY IN LEARNING"],
+        answers: ["NO DIFFICULTY IN LEARNING", "LITTLE DIFFICULTY IN LEARNING", "NO DIFFICULTY LEARNING", "LITTLE DIFFICULTY LEARNING"],
         explanation: "La estructura 'have no/little difficulty' rige la preposición 'in' (opcional en inglés hablado, pero preferible en C1) más un gerundio."
       },
       {
@@ -248,7 +248,7 @@ export const EXERCISES_C1_READING_UOE_P4 = [
         keyword: "SUGGESTED",
         sentence2_start: "Sarah",
         sentence2_end: "to the cinema.",
-        answers: ["SUGGESTED THAT WE WENT", "SUGGESTED WE SHOULD GO", "SUGGESTED THAT WE GO"],
+        answers: ["SUGGESTED THAT WE WENT", "SUGGESTED WE SHOULD GO", "SUGGESTED THAT WE GO", "SUGGESTED THAT WE SHOULD GO", "SUGGESTED WE GO", "SUGGESTED WE WENT"],
         explanation: "El verbo 'suggest' puede ir seguido de una cláusula 'that' con subjuntivo ('we go'), con 'should' ('we should go'), o con past simple ('we went')."
       },
       {
@@ -317,7 +317,7 @@ export const EXERCISES_C1_READING_UOE_P4 = [
         keyword: "LOSS",
         sentence2_start: "I am",
         sentence2_end: "why he's acting like that.",
-        answers: ["AT A LOSS TO UNDERSTAND"],
+        answers: ["AT A LOSS TO UNDERSTAND", "AT A LOSS AS TO"],
         explanation: "La expresión idiomática 'be at a loss' significa no saber qué hacer o no comprender algo."
       },
       {
@@ -446,7 +446,7 @@ export const EXERCISES_C1_READING_UOE_P4 = [
         keyword: "GIVE",
         sentence2_start: "The doctor",
         sentence2_end: "immediately.",
-        answers: ["ADVISED ME TO GIVE UP", "TOLD ME TO GIVE UP"],
+        answers: ["ADVISED ME TO GIVE UP SMOKING", "TOLD ME TO GIVE UP SMOKING"],
         explanation: "En estilo indirecto, el consejo ('should') se transforma utilizando el verbo introductorio 'advise' + pronombre + infinitivo. Se cambia 'stop' por el phrasal verb 'give up'."
       },
       {

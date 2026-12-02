@@ -69,7 +69,7 @@ export const EXERCISES_C1_READING_UOE_P2 = [
       { id: 12, answers: ["DOING"], explanation: "Después de una preposición ('of'), el verbo debe ir en gerundio (-ing). 'Doing so' se refiere a realizar las tareas importantes." },
       { id: 13, answers: ["TERMS"], explanation: "La expresión fija 'in terms of' significa 'en términos de' o 'en lo referente a'." },
       { id: 14, answers: ["BE"], explanation: "Verbo auxiliar de la voz pasiva modal ('can be explained')." },
-      { id: 15, answers: ["LESS", "MORE"], explanation: "Estructura comparativa doble ('the less time..., the more likely...'). Ambos tienen sentido según el contexto (aunque procrastinar suele pasar cuando hay 'more' tiempo libre, 'less' también encaja gramaticalmente). 'More' es la respuesta más lógica psicológicamente." },
+      { id: 15, answers: ["MORE"], explanation: "'The more time we have..., the more likely we are...' (the + comparative, the + comparative). 'Ironically' shows the surprising idea: having MORE time makes us delay more." },
       { id: 16, answers: ["RESULT", "CONSEQUENCE"], explanation: "Las frases conectoras 'as a result' o 'as a consequence' introducen el efecto de algo." }
     ]
   },
@@ -78,7 +78,7 @@ export const EXERCISES_C1_READING_UOE_P2 = [
     text_preview: "Tea (0) is thought to have originated...",
     reading_text: "Tea (0) <b>is</b> thought to have originated in Southwest China. As (9) ______ as 5,000 years ago, Emperor Shen Nung supposedly discovered the drink when a leaf (10) ______ a wild tea bush fell into his pot of boiling water. Whether this legend is true or not, tea is widely believed to (11) ______ been consumed initially for its medicinal properties.<br><br>During the Tang Dynasty, it became (12) ______ popular that it transitioned from a medical remedy to a daily beverage. Today, a cup of tea can easily be (13) ______ for granted, but for centuries it was a highly prized luxury good. Not (14) ______ did tea drive international trade routes, but it also (15) ______ to represent social status in many European countries. The history of tea is ultimately the history of globalisation (16) ______; it shaped economies and sparked wars, including the famous Boston Tea Party.",
     questions: [
-      { id: 9, answers: ["LONG"], explanation: "La estructura 'As long as [tiempo] ago' se usa para enfatizar hace cuánto tiempo ocurrió algo." },
+      { id: 9, answers: ["EARLY","LONG"], explanation: "La estructura 'As long as [tiempo] ago' se usa para enfatizar hace cuánto tiempo ocurrió algo. 'As early as' is also correct (and the most common form)." },
       { id: 10, answers: ["FROM", "OFF"], explanation: "Preposición que indica origen o separación ('una hoja que cayó de un arbusto')." },
       { id: 11, answers: ["HAVE"], explanation: "Forma parte del infinitivo perfecto pasivo ('is believed to have been')." },
       { id: 12, answers: ["SO"], explanation: "Estructura correlativa 'so + adjetivo + that' ('tan popular que...')." },
@@ -98,7 +98,7 @@ export const EXERCISES_C1_READING_UOE_P2 = [
       { id: 11, answers: ["EXTENT", "DEGREE"], explanation: "La frase 'the extent to which' o 'the degree to which' significa 'hasta qué punto'." },
       { id: 12, answers: ["WHETHER"], explanation: "Conjunción utilizada para expresar una alternativa o duda ('whether or not' = 'si... o no')." },
       { id: 13, answers: ["CAPABLE"], explanation: "El adjetivo 'capable' siempre va seguido de la preposición 'of' + gerundio." },
-      { id: 14, answers: ["WOULD", "COULD", "MIGHT", "MAY"], explanation: "Verbo modal para expresar una posibilidad o hipótesis en el futuro o presente." },
+      { id: 14, answers: ["WOULD","COULD","MIGHT","MAY","CAN"], explanation: "Verbo modal para expresar una posibilidad o hipótesis en el futuro o presente. 'Can' is also correct." },
       { id: 15, answers: ["IN"], explanation: "El verbo 'lie' en el sentido de 'residir o consistir en' rige la preposición 'in' ('the challenge lies in')." },
       { id: 16, answers: ["IN"], explanation: "El verbo 'result' cuando significa 'tener como consecuencia' va seguido de 'in'." }
     ]

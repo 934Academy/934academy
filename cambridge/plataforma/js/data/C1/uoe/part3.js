@@ -85,7 +85,7 @@ export const EXERCISES_C1_READING_UOE_P3 = [
       { id: 20, word: "DISASTER", answers: ["DISASTROUS"], explanation: "Se elimina la 'e' y se añade el sufijo '-ous' para formar el adjetivo (desastrosas)." },
       { id: 21, word: "STABLE", answers: ["INSTABILITY"], explanation: "Doble transformación: prefijo negativo 'in-' y sustantivación '-ity' (inestabilidad)." },
       { id: 22, word: "COMMIT", answers: ["COMMITMENT"], explanation: "El verbo forma el sustantivo usando el sufijo '-ment' (compromiso)." },
-      { id: 23, word: "RESPONSE", answers: ["RESPONSIBLY"], explanation: "Necesitamos un adverbio de acción. Response -> responsible -> responsibly (de forma responsable)." },
+      { id: 23, word: "RESPONSIBLE", answers: ["RESPONSIBLY"], explanation: "Se necesita un adverbio que modifique a 'act': responsible (adjetivo) → responsibly (adverbio)." },
       { id: 24, word: "GLOBE", answers: ["GLOBALLY"], explanation: "Globe -> global -> globally. Adverbio necesario para modificar al verbo 'addressing'." }
     ]
   },
