@@ -1,1010 +1,1045 @@
 export const EXERCISES_C1_READING_P5 = [
   {
     title: " Set 1: The hidden value of routine",
-    text_preview: "People often assume that routine is the enemy of creativity...",
+    text_preview: "People often assume that routine is the enemy of creativity. A writer reflects on why the opposite may be true...",
     reading_text: `
       <h2>The hidden value of routine</h2>
-      <p>People often assume that routine is the enemy of creativity. In reality, many writers, scientists and musicians depend on repetitive habits to do their best work. A fixed schedule can reduce the mental effort spent on deciding what to do next, leaving more energy for deeper thinking.</p>
-      <p>What looks boring from the outside may feel liberating to the person doing it. Routine creates a kind of rhythm, and rhythm can be calming. That is one reason why people often return to activities that appear ordinary but are deeply satisfying when practised regularly.</p>
-      <p>Of course, routine becomes a problem when it is followed blindly. A habit that once helped a person focus can eventually turn into a cage if there is no room to adapt. The most effective routines, then, are those that leave space for change.</p>
-      <p>So routine is not the opposite of originality. Used well, it can be the foundation on which originality is built.</p>
+      <p>For most of my twenties, I believed that creativity was a kind of weather. Some days it rained ideas and I wrote feverishly until dawn; on others the sky stayed stubbornly clear and I did nothing at all, telling myself that inspiration could not be forced. I was, in my own estimation, an artist, and artists did not keep office hours. It took me an embarrassingly long time to notice that the clear days vastly outnumbered the rainy ones, and that the novel I had been 'working on' for six years still consisted of three chapters and a great many notes.</p>
+      <p>What finally changed my mind was not a book on productivity but a conversation with an elderly neighbour, a retired composer whose work I had admired for years. I asked him, rather naively, how he had known when inspiration was going to strike. He looked at me with something between amusement and pity. Inspiration, he said, was not something he had ever waited for. He had sat at the piano from nine until one every morning for fifty years, and inspiration had learned where to find him.</p>
+      <p>I have since discovered that his habits were far from unusual. The biographies of writers, painters and scientists are full of rigid, even eccentric, daily schedules: walks taken at precisely the same hour, the same breakfast eaten every morning for decades, desks that faced a blank wall so that nothing in the view could distract. From the outside, such routines can look joyless, the very opposite of the free-spirited life we associate with creative genius. Yet the people who followed them rarely describe them that way. More often, they speak of a sense of release.</p>
+      <p>Psychologists offer a plausible explanation. Every decision we make, however trivial, draws on a limited supply of mental energy. Choosing what to wear, when to start work, whether to check messages first or later – each of these small choices chips away at the attention we have available for harder problems. A fixed routine removes many of them altogether. When the shape of the morning is already settled, the mind is free to wander into the territory where original ideas are found. Routine, in this sense, does not compete with creativity; it clears the ground for it.</p>
+      <p>I would not want to overstate the case. There is a point at which routine hardens into something less helpful – a set of rituals followed out of superstition rather than usefulness, or a refusal to try anything new for fear of disturbing a fragile balance. I have met writers who cannot work without a particular pen, or who abandon an entire day's work because the café where they usually sit was closed. That is not discipline but dependency, and it can be just as paralysing as the chaos it was meant to replace. The routines that serve people best seem to be firm in outline but flexible in detail: a fixed time, perhaps, but not a fixed place, or a daily word count that can be met in any order.</p>
+      <p>As for my own novel, it was finished eighteen months after that conversation with my neighbour. I wrote for two hours every morning before work, whether I felt like it or not, and a surprising number of the passages I am proudest of were written on mornings when I felt like nothing at all. I still have days when the words come easily and days when every sentence is a struggle. The difference is that I no longer treat the hard days as a sign that I should stop. They are simply part of the weather – and I have learned to work in all of it.</p>
     `,
     questions: [
       {
         id: "p5_s1_q1",
-        question: "The writer believes routine can help people by",
+        question: "What does the writer admit about the period described in the first paragraph?",
         options: [
-          "forcing them to work faster.",
-          "reducing the effort of making decisions.",
-          "making their work less important.",
-          "eliminating all distractions."
+          "Inspiration came far less often than the writer had believed.",
+          "The best work was produced late at night.",
+          "Working regular hours had been impossible.",
+          "The novel had been abandoned after three chapters."
         ],
-        answer: 1,
-        explanation: "The text says a fixed schedule reduces the 'mental effort spent on deciding what to do next'."
+        answer: 0,
+        explanation: "The writer took a long time 'to notice that the clear days vastly outnumbered the rainy ones' – the writer believed inspiration was frequent, but in fact it was rare. Avoiding office hours was a choice, not an impossibility."
       },
       {
         id: "p5_s1_q2",
-        question: "According to the writer, routine can feel",
+        question: "What does the composer's remark 'inspiration had learned where to find him' imply?",
         options: [
-          "restrictive to everyone.",
-          "more satisfying than it appears.",
-          "useful only for creative people.",
-          "exhausting over long periods."
+          "The composer had always found composing easy.",
+          "Regular work made creative ideas more likely to come.",
+          "The composer preferred to work in the same room every day.",
+          "Inspiration is less important than technical skill."
         ],
         answer: 1,
-        explanation: "The text says what looks boring from the outside 'may feel liberating to the person doing it'."
+        explanation: "The composer never waited for inspiration; by sitting at the piano at the same time every day, ideas came to him there. The remark links regular work to the arrival of ideas."
       },
       {
         id: "p5_s1_q3",
-        question: "The writer suggests a habit becomes a problem when it",
+        question: "According to the third paragraph, creative people with strict routines",
         options: [
-          "is impossible to repeat.",
-          "stops allowing flexibility.",
-          "is used for too long by experts.",
-          "is adopted by too many people."
+          "were often regarded as eccentric by those around them.",
+          "found their schedules boring but necessary.",
+          "experienced their routines as liberating.",
+          "chose routines that limited contact with others."
         ],
-        answer: 1,
-        explanation: "The text says a habit can become a cage 'if there is no room to adapt' (flexibility)."
+        answer: 2,
+        explanation: "'The people who followed them rarely describe them that way. More often, they speak of a sense of release.' Outsiders might see them as joyless, but not the people themselves."
       },
       {
         id: "p5_s1_q4",
-        question: "What does the writer mean by 'turn into a cage' in the third paragraph?",
+        question: "The writer uses the image of 'clearing the ground' to suggest that routine",
         options: [
-          "It makes people feel physically trapped.",
-          "It limits a person's freedom to be creative or flexible.",
-          "It protects a person from outside distractions.",
-          "It forces people to work in smaller spaces."
+          "makes creative work less tiring physically.",
+          "creates the mental space for original thought.",
+          "helps people to make difficult decisions.",
+          "should be adopted gradually over time."
         ],
         answer: 1,
-        explanation: "The metaphor 'turn into a cage' describes feeling trapped by a routine that lacks room to adapt."
+        explanation: "By removing small decisions, routine leaves 'the mind... free to wander into the territory where original ideas are found'."
       },
       {
         id: "p5_s1_q5",
-        question: "In the final paragraph, what is the writer's conclusion about originality?",
+        question: "What is the writer's attitude to writers who cannot work without a particular pen?",
         options: [
-          "It is completely dependent on having no routine.",
-          "It can actually be supported by a well-used routine.",
-          "It is rarer than people think.",
-          "It requires a completely different mindset to routine."
+          "Their dedication to their craft is admirable.",
+          "They are behaving unprofessionally.",
+          "Their habits have become counter-productive.",
+          "They are probably exaggerating for effect."
         ],
-        answer: 1,
-        explanation: "The writer concludes that routine 'can be the foundation on which originality is built'."
+        answer: 2,
+        explanation: "'That is not discipline but dependency, and it can be just as paralysing as the chaos it was meant to replace.'"
       },
       {
         id: "p5_s1_q6",
-        question: "Which of the following best summarises the writer's view on fixed schedules?",
+        question: "What does the writer say in the final paragraph?",
         options: [
-          "They are essential for every profession.",
-          "They should be changed every few months.",
-          "They reduce cognitive load and preserve energy.",
-          "They are usually boring for creative individuals."
+          "Writing now only happens when motivation is high.",
+          "Writing is no longer a struggle.",
+          "Difficult days are no longer a reason to stop writing.",
+          "The best work is produced on easy days."
         ],
         answer: 2,
-        explanation: "They reduce 'mental effort spent on deciding what to do next, leaving more energy for deeper thinking' (cognitive load)."
+        explanation: "Hard days are no longer treated as a sign to stop; many of the best passages were written 'on mornings when I felt like nothing at all'."
       }
     ]
   },
   {
     title: " Set 2: The myth of multitasking",
-    text_preview: "In today's fast-paced corporate world, the ability to multitask is often...",
+    text_preview: "In today's fast-paced corporate world, the ability to multitask is often presented as essential. Research suggests otherwise...",
     reading_text: `
       <h2>The myth of multitasking</h2>
-      <p>In today's fast-paced corporate world, the ability to multitask is often worn as a badge of honour. However, neuroscientists have consistently shown that the human brain is not wired to process multiple attention-heavy tasks simultaneously. What we perceive as multitasking is, in reality, rapid task-switching.</p>
-      <p>This constant toggling between emails, reports, and meetings creates an illusion of high productivity. Because the brain gets a small reward in the form of dopamine each time we complete a minor task, like firing off a quick email, we feel incredibly efficient. Yet, this comes at a significant cognitive cost. Studies indicate that it can take up to twenty minutes to fully regain focus on a complex task after an interruption.</p>
-      <p>Furthermore, chronic task-switching has been linked to increased levels of cortisol, the stress hormone, leading to burnout. Ultimately, true deep work requires sustained, undivided attention. By abandoning the multitasking myth, we can achieve not only better results, but also a calmer state of mind.</p>
+      <p>Scan almost any job advertisement for an office post and you are likely to find the phrase 'ability to multitask' somewhere among the requirements. It sits there alongside 'excellent communication skills' and 'attention to detail', as though it were an equally uncontroversial virtue. Candidates, eager to please, duly assure interviewers that they thrive on juggling several things at once. Few on either side of the desk stop to ask whether such a skill actually exists – and if it does, whether it is something an employer should want.</p>
+      <p>The scientific evidence is, to put it mildly, discouraging. When researchers ask people to perform two demanding tasks simultaneously, performance on both almost invariably suffers. What feels like doing two things at once turns out, on closer inspection, to be rapid switching between them, and each switch carries a cost. The brain has to drop one set of rules and pick up another, and in the fraction of a second this takes, errors creep in and time is lost. Repeated dozens of times an hour, these tiny costs accumulate into something substantial. Some studies suggest that habitual task-switchers can lose up to forty per cent of their productive time.</p>
+      <p>More troubling still is the finding that the people who multitask most are often the worst at it. In one widely cited experiment, heavy users of several media at once – those who routinely watched television while texting and browsing the internet – performed significantly worse on tests of attention than light users. They were more easily distracted by irrelevant information and slower to switch between tasks, which is precisely the ability they believed they had perfected. Practice, it seems, does not make perfect here; it may simply make us more scattered.</p>
+      <p>Why, then, does the myth persist? Part of the answer lies in how multitasking feels. Moving rapidly between emails, phone calls and half-finished reports produces a pleasant sense of busyness, even of importance. Each small task completed delivers a minor reward, and the brain, which is rather fond of such rewards, encourages us to seek more. Deep, sustained work on a single difficult problem offers no such frequent gratification. It can feel slow and frustrating, even when it is producing far more value. We confuse being occupied with being productive, and our working environments rarely help us to tell the difference.</p>
+      <p>Indeed, many modern offices seem designed to make concentration almost impossible. Open-plan layouts, instant messaging and the expectation that emails will be answered within minutes all push employees towards constant switching. A manager who praises an employee for replying instantly to every message may unwittingly be rewarding the very behaviour that prevents that employee from doing their most important work. Some companies have begun to experiment with alternatives – 'quiet mornings' with no internal meetings, or software that holds incoming messages until a set time – and report encouraging results, though it is too early to say whether these will become widespread.</p>
+      <p>None of this means that we should never do two things at once. Listening to music while running, or chatting while cooking a familiar dish, causes few problems, because one of the activities has become so automatic that it barely requires attention. The trouble arises when both tasks demand genuine thought. In those cases, the most efficient approach is also the least fashionable: to do one thing, finish it, and then move on to the next. It is hardly a revolutionary idea. But in a culture that equates speed with competence, it may require more courage than we think to put it into practice – and perhaps even to admit, in a job interview, that we are not very good at multitasking after all.</p>
     `,
     questions: [
       {
         id: "p5_s2_q1",
-        question: "What does the writer say about the brain's ability to multitask?",
+        question: "What point does the writer make in the first paragraph?",
         options: [
-          "It has evolved to handle modern corporate demands.",
-          "It is highly efficient when dealing with minor tasks.",
-          "It actually shifts its focus quickly from one thing to another.",
-          "It requires more dopamine than previously thought."
+          "Job advertisements often contain unrealistic demands.",
+          "Candidates frequently lie about their abilities in interviews.",
+          "The value of multitasking is generally taken for granted.",
+          "Communication skills are more important than multitasking."
         ],
         answer: 2,
-        explanation: "The text states: 'What we perceive as multitasking is, in reality, rapid task-switching.'"
+        explanation: "Multitasking is listed 'as though it were an equally uncontroversial virtue' and 'Few on either side of the desk stop to ask whether such a skill actually exists'."
       },
       {
         id: "p5_s2_q2",
-        question: "The 'illusion of productivity' occurs because...",
+        question: "According to the second paragraph, what actually happens when people multitask?",
         options: [
-          "people ignore the complexity of their work.",
-          "completing small tasks triggers a chemical reward in the brain.",
-          "workers are encouraged to answer emails quickly.",
-          "it takes twenty minutes to finish a minor task."
+          "They move quickly from one task to another, losing efficiency each time.",
+          "They concentrate fully on one task and ignore the other.",
+          "They perform simple tasks better than complex ones.",
+          "They make more mistakes only when they are tired."
         ],
-        answer: 1,
-        explanation: "The brain gets a dopamine reward when we complete a minor task, making us feel efficient."
+        answer: 0,
+        explanation: "'What feels like doing two things at once turns out... to be rapid switching between them, and each switch carries a cost.'"
       },
       {
         id: "p5_s2_q3",
-        question: "According to the text, what is a long-term consequence of constant task-switching?",
+        question: "What does the experiment described in the third paragraph suggest?",
         options: [
-          "A gradual inability to write complex reports.",
-          "A decrease in dopamine production over time.",
-          "Higher levels of stress and potential exhaustion.",
-          "The need to take longer breaks at work."
+          "Heavy media users are better at ignoring distractions.",
+          "Frequent multitasking may weaken the skills it seems to require.",
+          "Television is more distracting than the internet.",
+          "People can improve their attention with regular practice."
         ],
-        answer: 2,
-        explanation: "The text links chronic task-switching to 'increased levels of cortisol, the stress hormone, leading to burnout'."
+        answer: 1,
+        explanation: "Heavy multitaskers were 'slower to switch between tasks, which is precisely the ability they believed they had perfected... it may simply make us more scattered'."
       },
       {
         id: "p5_s2_q4",
-        question: "What is the writer's main conclusion?",
+        question: "The writer explains the popularity of multitasking by saying that it",
         options: [
-          "We should eliminate minor tasks from our daily routine.",
-          "Multitasking is a necessary evil in the modern workplace.",
-          "A calmer mind is the only way to succeed in business.",
-          "Concentrating on one thing at a time yields superior outcomes."
+          "allows people to finish their work more quickly.",
+          "is encouraged by most training courses.",
+          "gives people a satisfying feeling of being busy.",
+          "makes difficult problems easier to solve."
         ],
-        answer: 3,
-        explanation: "The writer concludes that 'true deep work requires sustained, undivided attention' to achieve 'better results'."
+        answer: 2,
+        explanation: "'Moving rapidly between emails, phone calls and half-finished reports produces a pleasant sense of busyness, even of importance.'"
       },
       {
         id: "p5_s2_q5",
-        question: "What is meant by the phrase 'worn as a badge of honour' in the first paragraph?",
+        question: "What does the writer say about the companies experimenting with 'quiet mornings'?",
         options: [
-          "It is a skill that is formally rewarded with medals.",
-          "People are proud of it and boast about it.",
-          "It is a required qualification for corporate jobs.",
-          "People use it to show their rank within a company."
+          "Their results so far seem positive, but the idea is still new.",
+          "They have been criticised by employees.",
+          "They have proved that open-plan offices do not work.",
+          "Their approach has already been widely adopted."
         ],
-        answer: 1,
-        explanation: "A 'badge of honour' is an idiomatic expression meaning something you are proud of."
+        answer: 0,
+        explanation: "They 'report encouraging results, though it is too early to say whether these will become widespread'."
       },
       {
         id: "p5_s2_q6",
-        question: "Why does the writer mention 'firing off a quick email'?",
+        question: "In the final paragraph, the writer suggests that doing one task at a time",
         options: [
-          "To provide an example of a task that triggers a false sense of achievement.",
-          "To show how modern communication is flawed.",
-          "To argue that emails are the biggest distraction at work.",
-          "To explain how long it takes to regain focus."
+          "is impossible in most modern workplaces.",
+          "is effective but goes against current attitudes.",
+          "should only apply to activities that are automatic.",
+          "is a new idea that most employers will reject."
         ],
-        answer: 0,
-        explanation: "It is given as an example of a 'minor task' that provides a dopamine reward, creating the illusion of efficiency."
+        answer: 1,
+        explanation: "It is 'the most efficient approach' but 'the least fashionable', and it may 'require more courage' in a culture that equates speed with competence. The writer also calls it 'hardly a revolutionary idea'."
       }
     ]
   },
   {
     title: " Set 3: The evolution of language",
-    text_preview: "Every generation seems to harbour a deep-seated fear that the English language...",
+    text_preview: "Every generation seems to harbour a deep-seated fear that the English language is in decline. A linguist explains why...",
     reading_text: `
       <h2>The evolution of language</h2>
-      <p>Every generation seems to harbour a deep-seated fear that the English language is in a state of terminal decline. Today, the blame is frequently laid at the door of the internet and social media, with critics lamenting the rise of acronyms, emojis, and relaxed grammar. However, linguists view these developments not as a degradation, but as a natural evolution.</p>
-      <p>Language has always been fluid, adapting to the needs of its users. Just as the invention of the printing press standardised spelling, digital communication has created a new, highly efficient form of written conversation. Acronyms like 'LOL' or 'BRB' serve to replicate the speed and informality of face-to-face speech in a text-based medium.</p>
-      <p>Grammatical purists may argue that standards are slipping, but history suggests otherwise. Many words we consider entirely formal today were once dismissed as vulgar slang. Ultimately, the survival of a language depends on its flexibility. If English were completely static, it would cease to be a living language and become a historical curiosity.</p>
+      <p>Every few years, a newspaper publishes a letter from an exasperated reader lamenting the state of the English language. Young people, the writer complains, can no longer spell, punctuate or construct a proper sentence; text messages and social media have reduced the language of Shakespeare to a string of abbreviations and emojis. The letters are remarkably consistent in tone, and they are nothing new. Similar complaints can be found in eighteenth-century pamphlets, in Victorian periodicals and, indeed, in the writings of scholars who lived long before English existed in its modern form. If the language had really been declining at the rate its critics claim, there would by now be nothing left of it.</p>
+      <p>Linguists tend to regard these anxieties with a mixture of sympathy and amusement. Sympathy, because the feeling of loss is genuine: the language people grew up with does change around them, and it is natural to experience unfamiliar forms as mistakes. Amusement, because the forms that trouble one generation are routinely accepted by the next. The use of 'nice' to mean pleasant, rather than foolish or precise, once struck educated readers as sloppy. Words such as 'mob' and 'banter' were condemned by eminent writers as vulgar slang. Today they pass without comment.</p>
+      <p>What critics often describe as decay is better understood as variation. Every speaker commands a range of styles, from the formal register of a job application to the casual shorthand of a message to a friend, and most people switch between them with considerable skill. A teenager who writes 'c u l8r' to a classmate is not thereby incapable of writing a coherent essay, any more than an adult who says 'gonna' in conversation is unable to pronounce 'going to'. Research into young people's texting habits has, if anything, found a modest positive link between the use of abbreviations and spelling ability – perhaps because playing with language requires a confident grasp of its rules.</p>
+      <p>This is not to say that all change is harmless or that standards are unimportant. A shared written standard allows people who speak very different varieties of a language to communicate clearly, and those who have not mastered it may find certain doors closed to them. Schools are right to teach it, and employers are not being unreasonable when they expect it. The problem arises when the standard is treated not as a useful convention but as a moral test, and when people who use other forms are judged to be lazy, ignorant or careless. Such judgements often say more about social prejudice than about language.</p>
+      <p>It is also worth remembering how much of what we now consider 'correct' English was decided quite arbitrarily. The rule against splitting infinitives, for instance, owes its existence largely to a handful of grammarians who believed English ought to behave more like Latin, where infinitives consist of a single word and cannot be split at all. Many respected writers have ignored the rule for centuries without any loss of clarity. Yet generations of schoolchildren were taught to avoid it as though it were a law of nature.</p>
+      <p>None of this is likely to silence the letter writers, and perhaps it should not. Their complaints are, in a sense, a sign of how much people care about language, and that care is no bad thing. But it might be more productive to approach linguistic change with curiosity rather than alarm. The English we speak today is the product of countless such changes, each of them resisted at the time. There is every reason to think that the language our grandchildren speak will be just as rich, just as expressive and, in its own way, just as correct.</p>
     `,
     questions: [
       {
         id: "p5_s3_q1",
-        question: "In the first paragraph, the writer suggests that critics of internet slang...",
+        question: "The writer mentions eighteenth-century pamphlets and Victorian periodicals in order to show that",
         options: [
-          "are correct in their assessment of grammatical rules.",
-          "share a concern that has been felt by previous generations.",
-          "are mostly people who do not use social media.",
-          "have successfully stopped the decline of the English language."
+          "complaints about language were more serious in the past.",
+          "concern about the decline of English is not a recent phenomenon.",
+          "older forms of English were more correct than modern ones.",
+          "newspapers have always encouraged readers to complain."
         ],
         answer: 1,
-        explanation: "The text notes that 'Every generation seems to harbour a deep-seated fear', implying this is an old, recurring concern."
+        explanation: "'The letters are remarkably consistent in tone, and they are nothing new' – the examples prove that people have worried about this for centuries."
       },
       {
         id: "p5_s3_q2",
-        question: "According to the writer, acronyms in digital communication are used to...",
+        question: "Why do linguists feel 'sympathy' for people who complain about language?",
         options: [
-          "hide the meaning from older generations.",
-          "make written English as fast and casual as spoken English.",
-          "replace the need for correct spelling.",
-          "standardise the way people talk on the internet."
+          "They agree that standards have fallen.",
+          "They understand the sense of loss people feel when language changes.",
+          "They think young people should be taught more grammar.",
+          "They recognise that new words are often vulgar."
         ],
         answer: 1,
-        explanation: "Acronyms 'serve to replicate the speed and informality of face-to-face speech in a text-based medium'."
+        explanation: "'Sympathy, because the feeling of loss is genuine: the language people grew up with does change around them.'"
       },
       {
         id: "p5_s3_q3",
-        question: "What point does the writer make about 'grammatical purists'?",
+        question: "What does the research into young people's texting habits suggest?",
         options: [
-          "They have failed to learn from historical precedents.",
-          "They are responsible for keeping the language alive.",
-          "They only use vocabulary that is considered formal.",
-          "They eventually accept new slang words."
+          "Using abbreviations damages young people's spelling.",
+          "Young people rarely use formal styles of writing.",
+          "There may be a slight connection between texting and good spelling.",
+          "Young people use abbreviations because they cannot spell."
         ],
-        answer: 0,
-        explanation: "The writer says purists argue standards are slipping, 'but history suggests otherwise', meaning they are ignoring history."
+        answer: 2,
+        explanation: "The research 'found a modest positive link between the use of abbreviations and spelling ability'."
       },
       {
         id: "p5_s3_q4",
-        question: "What would happen if the English language stopped changing?",
+        question: "In the fourth paragraph, the writer criticises",
         options: [
-          "It would become much easier to learn.",
-          "It would no longer be used for digital communication.",
-          "It would die out and only exist in historical records.",
-          "It would finally reach a state of perfection."
+          "schools that teach standard English.",
+          "employers who expect a high level of written English.",
+          "the use of the standard as a way of judging people's character.",
+          "people who are unable to use a range of styles."
         ],
         answer: 2,
-        explanation: "The text states that if it were static, it would 'cease to be a living language and become a historical curiosity'."
+        explanation: "'The problem arises when the standard is treated not as a useful convention but as a moral test.' The writer says schools and employers are right to value the standard."
       },
       {
         id: "p5_s3_q5",
-        question: "What does the writer mean when referring to words that were 'dismissed as vulgar slang'?",
+        question: "The writer uses the example of split infinitives to show that",
         options: [
-          "They were previously considered inappropriate or low-class.",
-          "They are no longer used by young people today.",
-          "They are examples of bad grammar.",
-          "They have been removed from modern dictionaries."
+          "Latin grammar is more logical than English grammar.",
+          "some grammatical rules have no real basis in English.",
+          "respected writers often make grammatical mistakes.",
+          "schoolchildren find grammatical rules difficult to learn."
         ],
-        answer: 0,
-        explanation: "The phrase 'vulgar slang' implies language that was once looked down upon as unrefined or inappropriate."
+        answer: 1,
+        explanation: "The rule came from grammarians 'who believed English ought to behave more like Latin' – it was 'decided quite arbitrarily'."
       },
       {
         id: "p5_s3_q6",
-        question: "In the second paragraph, the invention of the printing press is mentioned to illustrate that...",
+        question: "What is the writer's main attitude to language change in the final paragraph?",
         options: [
-          "technology has always threatened the English language.",
-          "previous technological shifts also had a lasting impact on language.",
-          "books were more important than digital communication.",
-          "spelling used to be completely fluid."
+          "Optimistic, recommending an open-minded approach.",
+          "Concerned that future generations will lose important skills.",
+          "Impatient with people who write letters to newspapers.",
+          "Uncertain whether change is positive or negative."
         ],
-        answer: 1,
-        explanation: "The printing press is compared to digital communication to show how technology has historically shaped language (e.g., standardising spelling)."
+        answer: 0,
+        explanation: "The writer suggests approaching change 'with curiosity rather than alarm' and expects future English to be 'just as rich, just as expressive'. The writer does not dismiss the letter writers – their care 'is no bad thing'."
       }
     ]
   },
   {
     title: " Set 4: The science of boredom",
-    text_preview: "Boredom is a universally despised emotion. At the first sign of an idle moment...",
+    text_preview: "Boredom is a universally despised emotion. At the first sign of an idle moment, most of us reach for our phones. But is boredom really so bad?",
     reading_text: `
       <h2>The science of boredom</h2>
-      <p>Boredom is a universally despised emotion. At the first sign of an idle moment, most of us instinctively reach for our smartphones to fill the void. However, psychologists are increasingly warning that by eradicating boredom from our lives, we may be losing a crucial catalyst for creativity and self-reflection.</p>
-      <p>When we are engaged in a dull, repetitive task, our brain does not simply switch off. Instead, it enters a state known as the 'default mode network'. In this state, the mind wanders, connecting disparate ideas and planning for the future. It is during these periods of seemingly empty time that people often experience their most profound 'eureka' moments.</p>
-      <p>By constantly feeding our brains with external stimulation—be it social media, podcasts, or games—we deny ourselves the mental space required for original thought. While technology offers an easy escape from the discomfort of having nothing to do, embracing boredom occasionally might just be the key to unlocking our hidden potential.</p>
+      <p>Boredom is a universally despised emotion. At the first sign of an idle moment – a queue at the supermarket, a delayed train, the thirty seconds it takes for a kettle to boil – most of us now reach instinctively for our phones. We have, in effect, engineered boredom out of our lives, and few people would say they miss it. Yet a growing body of research suggests that this may be a mistake. Boredom, it turns out, is not simply an unpleasant absence of stimulation. It may be a signal worth listening to.</p>
+      <p>For a long time, psychologists paid boredom remarkably little attention. It was regarded as trivial, a minor irritation unworthy of serious study, or else it was folded into broader categories such as depression or apathy. Only in the last two decades have researchers begun to examine it in its own right, and what they have found is more interesting than anyone expected. Boredom, they argue, is best understood not as a lack of things to do but as a mismatch between what we are doing and what we want from our attention. We can be bored in the middle of a busy meeting just as easily as on an empty afternoon.</p>
+      <p>Seen in this light, boredom has a clear function. Like hunger or pain, it is an uncomfortable feeling that pushes us to change our situation. A bored person is, in a sense, being told by their own mind that their current activity is not meeting their needs and that something else would be more rewarding. Without this prompt, we might remain indefinitely in situations that offer us nothing. The discomfort, in other words, is the point.</p>
+      <p>Some of the most intriguing research concerns the link between boredom and creativity. In one frequently quoted study, participants were first asked to perform a deliberately tedious task – copying numbers from a telephone directory – and then to think of as many uses as possible for a pair of plastic cups. Those who had endured the boring task came up with more ideas, and more original ones, than a control group who had gone straight to the creative exercise. The researchers' explanation was that boredom encourages the mind to wander, and a wandering mind makes unexpected connections. Critics have pointed out that the study was small and that later attempts to repeat it have produced mixed results, but the idea has proved difficult to dismiss entirely.</p>
+      <p>If boredom does serve a purpose, then our habit of escaping it at every opportunity may carry a hidden cost. When we fill every idle moment with a quick scroll through social media, we relieve the discomfort without responding to the message behind it. The underlying dissatisfaction remains; we have simply stopped noticing it. Some researchers believe this may help to explain a curious paradox of modern life – that we have never had more entertainment at our fingertips, yet surveys suggest that people report feeling bored more often than in the past.</p>
+      <p>None of this means that we should seek out boredom for its own sake, still less that children should be deprived of stimulation in the hope of turning them into geniuses. Chronic boredom, of the kind experienced by people trapped in monotonous jobs or isolated by illness, is associated with real harm, including poor mental health and risky behaviour. The point is rather that ordinary, everyday boredom deserves a little more respect than we usually give it. The next time you find yourself waiting for a bus with nothing to do, it might be worth resisting the urge to reach for your phone. You may be surprised where your thoughts take you.</p>
     `,
     questions: [
       {
         id: "p5_s4_q1",
-        question: "How do most people currently react to boredom?",
+        question: "In the first paragraph, the writer suggests that modern technology has",
         options: [
-          "They use it to reflect on their lives.",
-          "They try to eliminate it immediately using technology.",
-          "They find it a catalyst for new ideas.",
-          "They use it to engage in repetitive tasks."
+          "made people more patient in everyday situations.",
+          "allowed people to avoid boredom almost completely.",
+          "made boredom a more serious problem than before.",
+          "encouraged scientists to study boredom."
         ],
         answer: 1,
-        explanation: "The text says 'most of us instinctively reach for our smartphones to fill the void'."
+        explanation: "'We have, in effect, engineered boredom out of our lives' by reaching for our phones at every idle moment."
       },
       {
         id: "p5_s4_q2",
-        question: "What happens in the brain during the 'default mode network'?",
+        question: "According to the second paragraph, researchers now see boredom as",
         options: [
-          "It shuts down completely to conserve energy.",
-          "It struggles to focus on repetitive tasks.",
-          "It links different concepts and generates new ideas.",
-          "It actively searches for external stimulation."
+          "a form of depression.",
+          "the result of having too little to do.",
+          "a feeling that only occurs when people are alone.",
+          "a gap between people's activity and what they want."
         ],
-        answer: 2,
-        explanation: "During this state, 'the mind wanders, connecting disparate ideas and planning for the future'."
+        answer: 3,
+        explanation: "Boredom is 'a mismatch between what we are doing and what we want from our attention' – it can happen even in a busy meeting."
       },
       {
         id: "p5_s4_q3",
-        question: "What is the consequence of continuous external stimulation?",
+        question: "Why does the writer compare boredom to hunger and pain?",
         options: [
-          "It improves our ability to solve complex problems.",
-          "It makes us increasingly uncomfortable with technology.",
-          "It prevents us from engaging in deep, original thinking.",
-          "It helps us escape the stress of daily planning."
+          "To show that boredom can be physically harmful.",
+          "To suggest that boredom is a natural signal to act.",
+          "To argue that boredom is more unpleasant than people think.",
+          "To explain why people try to avoid boredom."
         ],
-        answer: 2,
-        explanation: "The text states that by constantly feeding our brains, 'we deny ourselves the mental space required for original thought'."
+        answer: 1,
+        explanation: "Like hunger or pain, boredom 'is an uncomfortable feeling that pushes us to change our situation'."
       },
       {
         id: "p5_s4_q4",
-        question: "The writer's attitude towards boredom is that it is...",
+        question: "What is the writer's view of the study involving plastic cups?",
         options: [
-          "a necessary evil that we must endure.",
-          "a valuable state that we should allow ourselves to experience.",
-          "a dangerous emotion that leads to unproductivity.",
-          "an outdated concept in the digital age."
+          "It proves conclusively that boredom makes people creative.",
+          "It was badly designed and should be ignored.",
+          "Its conclusions are uncertain but still worth considering.",
+          "It has been successfully repeated many times."
         ],
-        answer: 1,
-        explanation: "The writer concludes that 'embracing boredom occasionally might just be the key to unlocking our hidden potential'."
+        answer: 2,
+        explanation: "The study 'was small' and later attempts 'produced mixed results, but the idea has proved difficult to dismiss entirely'."
       },
       {
         id: "p5_s4_q5",
-        question: "What does the phrase 'fill the void' in the first paragraph refer to?",
+        question: "What 'paradox' does the writer refer to in the fifth paragraph?",
         options: [
-          "Buying new technological devices.",
-          "Occupying our minds when we have nothing to do.",
-          "Connecting with friends on social media.",
-          "Completing tasks that are meaningless."
+          "People feel bored more often despite having more entertainment available.",
+          "Social media makes people less creative but more productive.",
+          "People enjoy feeling bored even though they say they dislike it.",
+          "Researchers disagree about whether boredom is increasing."
         ],
-        answer: 1,
-        explanation: "'The void' refers to the empty or 'idle' moment, and filling it means keeping our minds occupied."
+        answer: 0,
+        explanation: "'We have never had more entertainment at our fingertips, yet... people report feeling bored more often than in the past.'"
       },
       {
         id: "p5_s4_q6",
-        question: "Which of the following words best describes the 'eureka' moments mentioned in paragraph 2?",
+        question: "In the final paragraph, the writer is careful to point out that",
         options: [
-          "Sudden flashes of insight or discovery.",
-          "Periods of intense confusion.",
-          "Feelings of deep sadness.",
-          "Memories of past mistakes."
+          "children need more stimulation than adults.",
+          "long-term boredom can be genuinely damaging.",
+          "people should deliberately make their lives more boring.",
+          "phones should be banned in public places."
         ],
-        answer: 0,
-        explanation: "A 'eureka' moment is a widely used idiom referring to a sudden, brilliant discovery or realisation."
+        answer: 1,
+        explanation: "'Chronic boredom... is associated with real harm, including poor mental health and risky behaviour.' The writer explicitly rejects seeking boredom for its own sake."
       }
     ]
   },
   {
     title: " Set 5: The paradox of choice",
-    text_preview: "Modern society champions freedom, and freedom is heavily associated with choice...",
+    text_preview: "Modern society champions freedom, and freedom is heavily associated with choice. But can too much choice make us less happy?",
     reading_text: `
       <h2>The paradox of choice</h2>
-      <p>Modern society champions freedom, and freedom is heavily associated with choice. We assume that having more options—whether it's choosing a brand of cereal, a career path, or a partner—will naturally lead to greater happiness. However, psychological research suggests that an overabundance of choice often has the exact opposite effect, leading to anxiety and dissatisfaction.</p>
-      <p>In a famous study, shoppers were presented with a tasting booth displaying either 24 varieties of jam or just 6. While the larger display attracted more attention, it was the smaller display that resulted in significantly more sales. When faced with too many options, consumers experience 'analysis paralysis'; the cognitive burden of evaluating every alternative becomes so overwhelming that they often choose nothing at all.</p>
-      <p>Even when a choice is finally made, having numerous alternatives tends to diminish our satisfaction. We are plagued by the thought that we might have made the wrong decision, focusing on the attractive features of the rejected options rather than enjoying what we actually chose. Limiting our choices, it seems, might be a more reliable path to contentment.</p>
+      <p>Modern society champions freedom, and freedom is heavily associated with choice. The more options we have – of breakfast cereals, mobile phone contracts, university courses, potential partners – the freer we are assumed to be, and the freer we are, the happier we ought to feel. It is an appealing chain of reasoning, and for most of human history, when people's choices were severely limited by poverty, geography and social convention, it held true. Expanding choice transformed lives. But there is increasing evidence that, beyond a certain point, the relationship begins to break down.</p>
+      <p>The most famous demonstration of this took place, rather unglamorously, in a supermarket. Researchers set up a tasting stand offering shoppers samples of jam. On some days the stand displayed six varieties; on others, twenty-four. The larger display attracted more attention, as one might expect, but when it came to actually buying, the result was striking: shoppers who had seen the smaller selection were around ten times more likely to make a purchase. Faced with two dozen jars, many people simply walked away without choosing any of them.</p>
+      <p>Later researchers have questioned how far this finding can be generalised, and some attempts to reproduce it have failed. Choice overload, it seems, does not occur in every situation; it depends heavily on how familiar people are with the options and how clearly those options are presented. Nevertheless, the underlying idea has proved influential, not least because it matches so many people's everyday experience. Anyone who has spent forty minutes scrolling through a streaming service before giving up and going to bed will recognise the phenomenon.</p>
+      <p>Why should more choice make us less likely to choose? One explanation is simply the effort involved. Comparing two options is easy; comparing twenty requires time, research and a great deal of mental energy. A second, subtler explanation concerns regret. The more alternatives we reject, the more likely it is that one of them would have been better, and the more we tend to imagine how much happier we might have been with it. Even a good decision can feel disappointing when it is measured against an imaginary perfect one. People who make choices from a large range often report being less satisfied with their selection than those who chose from a small one – even when they have chosen exactly the same thing.</p>
+      <p>Psychologists distinguish between two broad approaches to decision-making. 'Maximisers' feel compelled to examine every possibility in search of the very best option. 'Satisficers', by contrast, have a set of criteria and settle for the first option that meets them. One might expect the maximisers to end up with better outcomes, and in purely objective terms they sometimes do: studies of graduates, for example, have found that maximisers tend to secure higher starting salaries. Yet they also report feeling more anxious, more frustrated and less content with the jobs they accept. The search for the best, it seems, can be the enemy of the good.</p>
+      <p>None of this amounts to an argument against choice itself. Few people would willingly return to a world in which their career, their diet and their marriage were decided for them by others. The lesson is rather that choice is not an unlimited good, and that there may be wisdom in deliberately limiting our own options. Deciding in advance that we will only consider three holiday destinations, or that we will buy the first pair of shoes that fits comfortably, can feel like a restriction. In practice, it may be one of the simplest ways to make ourselves happier with what we have.</p>
     `,
     questions: [
       {
         id: "p5_s5_q1",
-        question: "What is the common assumption about choice mentioned in the first paragraph?",
+        question: "What does the writer say about the link between choice and happiness in the first paragraph?",
         options: [
-          "It is less important than having a good career.",
-          "It always causes anxiety and dissatisfaction.",
-          "It is directly linked to an increase in happiness.",
-          "It is a relatively new concept in modern society."
+          "It has never been supported by evidence.",
+          "It was more valid when people had few options.",
+          "It is mainly important for poorer people.",
+          "It applies to some areas of life but not to others."
         ],
-        answer: 2,
-        explanation: "The text says 'We assume that having more options... will naturally lead to greater happiness.'"
+        answer: 1,
+        explanation: "When choices 'were severely limited by poverty, geography and social convention, it held true', but now 'beyond a certain point, the relationship begins to break down'."
       },
       {
         id: "p5_s5_q2",
-        question: "What did the jam experiment demonstrate?",
+        question: "What did the jam experiment show?",
         options: [
-          "People prefer to buy products that are heavily advertised.",
-          "Offering fewer choices can actually increase the likelihood of a purchase.",
-          "Consumers are willing to spend more time evaluating 24 varieties.",
-          "Shoppers are generally uninterested in tasting booths."
+          "Shoppers prefer to taste products before buying them.",
+          "Larger displays attract fewer customers.",
+          "A wide selection can discourage people from buying.",
+          "Most shoppers bought jam from the smaller display."
         ],
-        answer: 1,
-        explanation: "The smaller display (6 jams) 'resulted in significantly more sales' despite attracting less initial attention."
+        answer: 2,
+        explanation: "Shoppers who saw six varieties were 'around ten times more likely to make a purchase'; faced with twenty-four, many 'walked away without choosing'. The larger display actually attracted more attention."
       },
       {
         id: "p5_s5_q3",
-        question: "The term 'analysis paralysis' refers to a situation where people...",
+        question: "Why does the writer mention a streaming service in the third paragraph?",
         options: [
-          "make quick decisions without thinking.",
-          "buy products they don't actually need.",
-          "are unable to decide because evaluating the options is too difficult.",
-          "regret their choices immediately after making them."
+          "To show that choice overload is a familiar experience.",
+          "To criticise the amount of time people spend watching television.",
+          "To give an example of options that are clearly presented.",
+          "To suggest that the jam experiment was unreliable."
         ],
-        answer: 2,
-        explanation: "It describes when 'the cognitive burden of evaluating every alternative becomes so overwhelming that they often choose nothing at all'."
+        answer: 0,
+        explanation: "The idea 'matches so many people's everyday experience', and the streaming example is something readers 'will recognise'."
       },
       {
         id: "p5_s5_q4",
-        question: "Why do people often feel dissatisfied after making a choice from a large selection?",
+        question: "According to the fourth paragraph, why might people be less satisfied after choosing from many options?",
         options: [
-          "They realize the product is of poor quality.",
-          "They focus too much on what they missed out on.",
-          "They feel they were pressured into the decision.",
-          "They discover they paid too much for the item."
+          "They usually make worse decisions.",
+          "They compare their choice with alternatives they imagine to be better.",
+          "They choose too quickly to make a good decision.",
+          "They are influenced by other people's opinions."
         ],
         answer: 1,
-        explanation: "The text explains we are plagued by the thought of making the wrong decision, 'focusing on the attractive features of the rejected options'."
+        explanation: "'Even a good decision can feel disappointing when it is measured against an imaginary perfect one.'"
       },
       {
         id: "p5_s5_q5",
-        question: "What is the primary reason that a smaller display of jam resulted in more sales?",
+        question: "What does the study of graduates suggest about 'maximisers'?",
         options: [
-          "The jams were of much higher quality.",
-          "The cognitive effort required to choose was significantly lower.",
-          "Shoppers felt sorry for the smaller booth.",
-          "There were fewer people crowding around the booth."
+          "They achieve better results but feel worse about them.",
+          "They are less successful than satisficers in their careers.",
+          "They are more likely to change jobs frequently.",
+          "They feel happier because they have more money."
         ],
-        answer: 1,
-        explanation: "The larger display causes 'cognitive burden' and 'analysis paralysis', implying the smaller one reduces this mental effort."
+        answer: 0,
+        explanation: "Maximisers 'tend to secure higher starting salaries' but 'report feeling more anxious, more frustrated and less content'."
       },
       {
         id: "p5_s5_q6",
-        question: "How does the writer suggest we can achieve greater 'contentment'?",
+        question: "What does the writer recommend in the final paragraph?",
         options: [
-          "By always choosing the most attractive option.",
-          "By artificially restricting the number of options we consider.",
-          "By never making decisions without consulting others.",
-          "By avoiding supermarkets and large stores entirely."
+          "Allowing other people to make important decisions for us.",
+          "Always choosing the cheapest available option.",
+          "Restricting the number of options we consider.",
+          "Avoiding decisions about holidays and shopping."
         ],
-        answer: 1,
-        explanation: "The writer concludes: 'Limiting our choices, it seems, might be a more reliable path to contentment'."
+        answer: 2,
+        explanation: "'There may be wisdom in deliberately limiting our own options' – for example, only considering three holiday destinations."
       }
     ]
   },
   {
     title: " Set 6: The illusion of memory",
-    text_preview: "Many of us operate under the assumption that human memory functions like...",
+    text_preview: "Many of us operate under the assumption that human memory functions like a video recorder. Research suggests it is far less reliable...",
     reading_text: `
       <h2>The illusion of memory</h2>
-      <p>Many of us operate under the assumption that human memory functions like a video camera, faithfully recording events exactly as they occurred. However, decades of cognitive psychology research reveal a far more unsettling truth: our memories are highly malleable and reconstructive. Every time we recall a past event, we are not simply replaying it; we are actively rebuilding it.</p>
-      <p>Because of this reconstructive nature, memories are susceptible to contamination. If someone suggests a false detail about an event, or if we see a misleading photograph, our brains can seamlessly weave this new information into the original memory. Over time, we become entirely unable to distinguish between what genuinely happened and what was suggested to us later.</p>
-      <p>This phenomenon has profound implications, particularly in the legal system. Eyewitness testimony, long considered the gold standard of evidence, has been shown to be notoriously unreliable. While it may be disconcerting to accept that our personal histories are partly fictional, understanding the flaws in our memory can make us more empathetic and open-minded when disagreeing with others.</p>
+      <p>Many of us operate under the assumption that human memory functions like a video recorder. Events are captured as they happen, stored somewhere in the brain and, with a little effort, played back exactly as they occurred. We may forget details, we concede, but what we do remember we remember accurately. It is a comforting belief, and it underpins a great deal of our social life, from family arguments about who said what to the evidence given by witnesses in court. Unfortunately, it is almost entirely wrong.</p>
+      <p>Decades of research have shown that memory is not a recording but a reconstruction. Each time we recall an event, we rebuild it from fragments, filling in the gaps with assumptions, expectations and information we have acquired since. The result usually feels complete and convincing, which is precisely what makes it so misleading. A memory can be vivid, detailed and held with absolute confidence, and still be wrong in important respects. Confidence, in fact, turns out to be a surprisingly poor guide to accuracy.</p>
+      <p>Some of the most striking evidence comes from studies of so-called 'flashbulb memories' – the sharp recollections people have of where they were when they heard about a shocking public event. In one study, researchers asked students the day after a major disaster to write down how they had heard the news. Two and a half years later, they asked the same students again. A large proportion gave accounts that differed substantially from what they had written at the time, yet they were highly confident in their later versions. Some, when shown their original accounts, insisted that the earlier version must be the mistaken one.</p>
+      <p>Memories can also be altered from outside. In a series of well-known experiments, participants watched film of a car accident and were then asked how fast the cars had been going when they 'hit' or 'smashed into' each other. Those who heard the word 'smashed' gave higher estimates of speed, and a week later they were more likely to report having seen broken glass, although there had been none. A single word, chosen by someone else, had quietly rewritten what they believed they had seen. Later research went further still, showing that it is possible, with careful suggestion, to lead people to 'remember' entire events that never happened.</p>
+      <p>The implications for the legal system are obvious and troubling. Eyewitness testimony has traditionally been treated as among the most persuasive forms of evidence, and juries are particularly impressed by witnesses who seem certain. Yet studies of wrongful convictions have found that mistaken identification by eyewitnesses played a part in a substantial majority of cases later overturned by scientific evidence. Many police forces have since changed the way they conduct identity parades and interview witnesses, taking care to avoid leading questions. The reforms are welcome, though progress has been uneven.</p>
+      <p>Should we, then, distrust our own memories entirely? That would be an overreaction. For most everyday purposes, memory works well enough: we remember where we live, who our friends are and how to do our jobs. Its tendency to reconstruct may even be an advantage, allowing us to combine past experiences flexibly when we imagine the future. What the research does suggest is a degree of humility. When we find ourselves certain that we remember something exactly, and that someone else must be mistaken, it is worth remembering that they are probably just as certain – and that either of us could be wrong.</p>
     `,
     questions: [
       {
         id: "p5_s6_q1",
-        question: "What misconception do people often have about memory?",
+        question: "In the first paragraph, the writer describes the belief that memory works like a video recorder as",
         options: [
-          "They believe they can remember things from before they were born.",
-          "They think memory works like an accurate, unchangeable recording.",
-          "They assume it is impossible to improve their memory.",
-          "They believe older memories are more accurate than recent ones."
+          "reassuring but mistaken.",
+          "harmless and widely shared.",
+          "partly true for important events.",
+          "popular only among older people."
         ],
-        answer: 1,
-        explanation: "People assume 'human memory functions like a video camera, faithfully recording events exactly as they occurred'."
+        answer: 0,
+        explanation: "'It is a comforting belief... Unfortunately, it is almost entirely wrong.'"
       },
       {
         id: "p5_s6_q2",
-        question: "How does the brain handle suggested false details?",
+        question: "What does the writer say about confidence in the second paragraph?",
         options: [
-          "It rejects them immediately as illogical.",
-          "It stores them in a separate part of the brain.",
-          "It integrates them into the original memory without us realising.",
-          "It uses them to completely erase the real memory."
+          "People are usually confident about accurate memories.",
+          "Confidence does not reliably show that a memory is correct.",
+          "Confident people have better memories than others.",
+          "Memories become less confident over time."
         ],
-        answer: 2,
-        explanation: "The text says 'our brains can seamlessly weave this new information into the original memory'."
+        answer: 1,
+        explanation: "'Confidence, in fact, turns out to be a surprisingly poor guide to accuracy.'"
       },
       {
         id: "p5_s6_q3",
-        question: "What does the writer imply about the legal system?",
+        question: "What was surprising about the students in the 'flashbulb memories' study?",
         options: [
-          "It should completely stop using video evidence in court.",
-          "It relies too heavily on a form of evidence that is deeply flawed.",
-          "It has successfully adapted to new psychological research.",
-          "It places too much importance on physical evidence."
+          "They could not remember the disaster at all.",
+          "Their memories became more accurate over time.",
+          "Some trusted their later memories more than their own written records.",
+          "They refused to take part in the second part of the study."
         ],
-        answer: 1,
-        explanation: "Eyewitness testimony is 'long considered the gold standard of evidence' but has 'been shown to be notoriously unreliable'."
+        answer: 2,
+        explanation: "'Some, when shown their original accounts, insisted that the earlier version must be the mistaken one.'"
       },
       {
         id: "p5_s6_q4",
-        question: "What positive outcome can come from understanding how memory works?",
+        question: "The car accident experiments show that",
         options: [
-          "We can learn techniques to never forget important dates.",
-          "We can become better at winning arguments.",
-          "We can be more tolerant when our recollection differs from someone else's.",
-          "We can completely stop the formation of false memories."
+          "people are poor at estimating the speed of cars.",
+          "the wording of a question can change what people remember.",
+          "people remember violent events more clearly.",
+          "witnesses often invent details to impress researchers."
         ],
-        answer: 2,
-        explanation: "Understanding memory flaws 'can make us more empathetic and open-minded when disagreeing with others'."
+        answer: 1,
+        explanation: "'A single word, chosen by someone else, had quietly rewritten what they believed they had seen.'"
       },
       {
         id: "p5_s6_q5",
-        question: "What does the phrase 'gold standard of evidence' in the final paragraph imply?",
+        question: "What is the writer's view of the reforms made by police forces?",
         options: [
-          "It is very expensive to obtain.",
-          "It has traditionally been regarded as the most reliable type of proof.",
-          "It is only used in highly important trials.",
-          "It relies on physical objects made of precious metals."
+          "They are positive, but have not been applied consistently.",
+          "They have solved the problem of mistaken identification.",
+          "They are unnecessary because juries understand the risks.",
+          "They have made eyewitness evidence less persuasive."
         ],
-        answer: 1,
-        explanation: "The term 'gold standard' is used to describe the best, most reliable, or most prestigious example of something."
+        answer: 0,
+        explanation: "'The reforms are welcome, though progress has been uneven.'"
       },
       {
         id: "p5_s6_q6",
-        question: "According to paragraph 2, what makes our memories 'susceptible to contamination'?",
+        question: "In the final paragraph, the writer suggests that people should",
         options: [
-          "The fact that we do not pay enough attention to our surroundings.",
-          "The brain's tendency to actively rebuild memories when recalling them.",
-          "The overwhelming amount of visual media we consume daily.",
-          "The physical deterioration of the brain as we age."
+          "write down important events to avoid forgetting them.",
+          "stop relying on their memories in daily life.",
+          "accept that their memories may not be as reliable as they feel.",
+          "try to improve their memories through practice."
         ],
-        answer: 1,
-        explanation: "It is 'because of this reconstructive nature' (actively rebuilding them) that memories are susceptible."
+        answer: 2,
+        explanation: "The research suggests 'a degree of humility': when we are certain, 'either of us could be wrong'. Distrusting memory entirely 'would be an overreaction'."
       }
     ]
   },
   {
     title: " Set 7: The empathy of fiction",
-    text_preview: "While reading non-fiction is universally praised for its educational value...",
+    text_preview: "While reading non-fiction is universally praised for its educational value, fiction is often seen as mere entertainment. Is that fair?",
     reading_text: `
       <h2>The empathy of fiction</h2>
-      <p>While reading non-fiction is universally praised for its educational value, reading novels is sometimes dismissed as mere escapism. Yet, cognitive scientists argue that literary fiction provides a unique workout for the brain. Specifically, immersing oneself in a fictional narrative has been shown to significantly enhance a person's 'theory of mind'—the ability to understand and empathise with the mental states of others.</p>
-      <p>When we read a complex novel, we are forced to piece together the motivations, biases, and hidden emotions of the characters. We navigate social situations that we might never encounter in our own lives, stepping inside the minds of people who are vastly different from us. In doing so, the brain uses the same neural networks it employs when trying to understand real people in the physical world.</p>
-      <p>Consequently, frequent readers of fiction tend to score higher on tests of empathy and social perception. Far from being an isolating activity, getting lost in a book actually equips us to be more socially adept and compassionate individuals once we return to reality.</p>
+      <p>While reading non-fiction is universally praised for its educational value, fiction occupies a more ambiguous position. Parents who would be delighted to find their teenager absorbed in a history of the Second World War may be less enthusiastic about a fantasy novel, and adults who read biographies on the train are rarely asked to justify themselves. Novels, by contrast, are frequently filed under 'entertainment' – pleasant enough, but hardly a serious use of time. A number of researchers now believe this view is not only unfair but back to front.</p>
+      <p>Their argument rests on a simple observation. To follow a story, a reader must constantly imagine what the characters are thinking and feeling: why a woman hesitates before opening a letter, what a boy means when he says one thing and does another. This is the same skill we use in everyday social life, when we try to work out what a colleague's silence means or why a friend seems upset. Fiction, in this view, is a kind of simulator for the social world, a place where we can practise understanding other minds without any real-world consequences.</p>
+      <p>Several studies appear to support the idea. In one, people who read a short piece of literary fiction performed better afterwards on tests that involved identifying emotions from photographs of people's eyes than those who had read non-fiction or nothing at all. Other research has found that people who read a great deal of fiction over their lifetimes tend to score higher on measures of empathy, even when factors such as education and personality are taken into account. The effect is not enormous, but it is consistent enough to be taken seriously.</p>
+      <p>Not everyone is persuaded. Some attempts to repeat the most famous experiments have failed to find the same effect, and critics point out that the direction of cause and effect is far from clear. It may be that reading fiction makes people more empathetic, but it is equally possible that empathetic people are simply drawn to fiction because they enjoy exploring other lives. There is also the uncomfortable fact that many great novelists were, by all accounts, rather unpleasant people. If fiction were a reliable training ground for kindness, one might expect its most dedicated practitioners to show more evidence of it.</p>
+      <p>Perhaps the most sensible conclusion is that fiction offers an opportunity rather than a guarantee. A novel can take us inside the experience of someone very different from ourselves – a refugee, a soldier, a person living with an illness we have never had – in a way that a newspaper report rarely can. Statistics tell us that a million people have been displaced by a war; a story makes us feel what it is like to be one of them. Whether that feeling leads to greater understanding in real life depends, presumably, on the reader. But the opportunity is a valuable one, and it is not easily found elsewhere.</p>
+      <p>None of this means that we should start reading novels as a kind of moral medicine, dutifully swallowing a chapter a day for its health benefits. The pleasure of fiction is real and worth defending in its own right, and a book read only out of a sense of obligation is unlikely to change anyone. But it does suggest that the teenager lost in a fantasy novel may be doing something more valuable than their parents imagine. They are, after all, spending hours inside someone else's head – which is more than most of us manage in the course of an ordinary day.</p>
     `,
     questions: [
       {
         id: "p5_s7_q1",
-        question: "How is reading novels sometimes perceived by society?",
+        question: "What point does the writer make in the first paragraph?",
         options: [
-          "As a highly educational and practical activity.",
-          "As an activity that causes social isolation.",
-          "As a way to escape reality rather than learn something useful.",
-          "As a difficult task that requires too much effort."
+          "Teenagers read too much fantasy fiction.",
+          "Fiction is generally regarded as less worthwhile than non-fiction.",
+          "Adults rarely read novels on public transport.",
+          "History books are more popular than novels."
         ],
-        answer: 2,
-        explanation: "The text mentions that reading novels is 'sometimes dismissed as mere escapism'."
+        answer: 1,
+        explanation: "Non-fiction is 'universally praised', while novels are 'filed under \"entertainment\" – pleasant enough, but hardly a serious use of time'."
       },
       {
         id: "p5_s7_q2",
-        question: "What does the phrase 'theory of mind' refer to in the text?",
+        question: "Why does the writer describe fiction as 'a kind of simulator for the social world'?",
         options: [
-          "The ability to remember complex storylines.",
-          "The capacity to comprehend and relate to what others are thinking and feeling.",
-          "A scientific method for analysing literary texts.",
-          "The way the brain separates fact from fiction."
+          "Novels usually describe realistic social situations.",
+          "Reading allows us to practise understanding others safely.",
+          "Readers often discuss novels with their friends.",
+          "Characters in novels behave like people in real life."
         ],
         answer: 1,
-        explanation: "It is defined as 'the ability to understand and empathise with the mental states of others'."
+        explanation: "Fiction is 'a place where we can practise understanding other minds without any real-world consequences'."
       },
       {
         id: "p5_s7_q3",
-        question: "According to the writer, what happens in the brain when we read fiction?",
+        question: "What does the writer say about the research described in the third paragraph?",
         options: [
-          "It shuts down the areas associated with physical movement.",
-          "It struggles to differentiate between the characters and the reader.",
-          "It uses the same areas it uses for real-life social interactions.",
-          "It builds completely new neural pathways for reading."
+          "Its findings are dramatic and surprising.",
+          "It only studied people with a high level of education.",
+          "Its results are modest but fairly reliable.",
+          "It shows that non-fiction reduces empathy."
         ],
         answer: 2,
-        explanation: "The brain 'uses the same neural networks it employs when trying to understand real people in the physical world'."
+        explanation: "'The effect is not enormous, but it is consistent enough to be taken seriously.'"
       },
       {
         id: "p5_s7_q4",
-        question: "The writer concludes that frequent readers of fiction...",
+        question: "Why does the writer mention that many great novelists were unpleasant people?",
         options: [
-          "prefer the company of books to real people.",
-          "are better prepared to navigate real-world social dynamics.",
-          "usually write better than those who read non-fiction.",
-          "score lower on logical reasoning tests."
+          "To suggest that writing fiction is a stressful profession.",
+          "To show that talented people are often difficult.",
+          "To raise doubts about whether fiction really makes people kinder.",
+          "To argue that we should not judge books by their authors."
         ],
-        answer: 1,
-        explanation: "Reading fiction 'equips us to be more socially adept and compassionate individuals once we return to reality'."
+        answer: 2,
+        explanation: "'If fiction were a reliable training ground for kindness, one might expect its most dedicated practitioners to show more evidence of it.'"
       },
       {
         id: "p5_s7_q5",
-        question: "What is meant by the term 'mere escapism' in the first paragraph?",
+        question: "What advantage does fiction have over a newspaper report, according to the writer?",
         options: [
-          "A highly dangerous activity.",
-          "Something used solely to avoid reality without offering real value.",
-          "A technique used by writers to confuse the reader.",
-          "An effective way of dealing with psychological trauma."
+          "It is more accurate about historical events.",
+          "It helps readers to experience other people's situations emotionally.",
+          "It contains more useful statistics.",
+          "It is more enjoyable to read."
         ],
         answer: 1,
-        explanation: "'Escapism' is seeking distraction from reality; 'mere' implies that it is just that, possessing no deeper educational value."
+        explanation: "'Statistics tell us that a million people have been displaced by a war; a story makes us feel what it is like to be one of them.'"
       },
       {
         id: "p5_s7_q6",
-        question: "How does reading complex novels mimic real-world interactions, according to the text?",
+        question: "In the final paragraph, the writer warns against",
         options: [
-          "It forces us to talk to other people about the book.",
-          "It requires us to decipher hidden emotions and motivations.",
-          "It makes us physically tired, just like socializing.",
-          "It mostly involves reading about actual historical events."
+          "reading novels only because they are supposed to be good for us.",
+          "allowing teenagers to read fantasy novels.",
+          "reading fiction purely for pleasure.",
+          "spending too much time reading."
         ],
-        answer: 1,
-        explanation: "We are 'forced to piece together the motivations, biases, and hidden emotions of the characters', which mimics understanding people in real life."
+        answer: 0,
+        explanation: "'None of this means that we should start reading novels as a kind of moral medicine... a book read only out of a sense of obligation is unlikely to change anyone.'"
       }
     ]
   },
   {
     title: " Set 8: The hidden cost of fast fashion",
-    text_preview: "The fashion industry has undergone a radical transformation over the last...",
+    text_preview: "The fashion industry has undergone a radical transformation over the last few decades. But who pays the price for cheap clothes?",
     reading_text: `
       <h2>The hidden cost of fast fashion</h2>
-      <p>The fashion industry has undergone a radical transformation over the last two decades. Historically, clothing was relatively expensive, and collections were released according to the four seasons. Today, 'fast fashion' brands produce new micro-collections weekly, offering garments at prices so low that consumers often treat them as disposable. While this democratises style, it conceals a devastating environmental and social cost.</p>
-      <p>To maintain these rock-bottom prices, production is outsourced to developing nations where labour regulations are notoriously lax. Workers often endure unsafe conditions and unlivable wages. Environmentally, the impact is equally grim. The industry relies heavily on synthetic, petroleum-based fibres like polyester, which shed microplastics into the water supply with every wash. Furthermore, the sheer volume of unsold or discarded clothing ending up in landfills is staggering.</p>
-      <p>There is a growing movement towards 'slow fashion', which advocates for buying fewer, higher-quality items. However, breaking the addiction to cheap, trendy clothing requires a massive shift in consumer psychology. Until shoppers demand transparency and value longevity over novelty, the true cost of a five-dollar t-shirt will continue to be paid by the planet.</p>
+      <p>The fashion industry has undergone a radical transformation over the last few decades. Where clothing retailers once released new collections twice a year, in spring and autumn, some now introduce new designs every week. Prices have fallen so far that a T-shirt can cost less than a sandwich, and the average consumer buys considerably more clothing than a generation ago while keeping each item for roughly half as long. For shoppers, the change has been largely welcome: fashion that was once the preserve of the wealthy is now available to almost everyone. The question is who, or what, is paying the difference.</p>
+      <p>Part of the answer lies in the factories where most of these clothes are made. To produce garments at such low prices, brands rely on suppliers in countries where wages are low and regulations weakly enforced. Workers, the majority of them young women, may work twelve-hour shifts for a fraction of a living wage. Periodic disasters – factory fires, collapsed buildings – briefly draw international attention to these conditions, and brands respond with promises of reform. Campaigners argue that such promises are rarely followed through once the headlines have moved on.</p>
+      <p>The environmental cost is harder to see but no less significant. Producing a single pair of jeans can require several thousand litres of water, much of it used to grow cotton in regions that are already short of it. Synthetic fabrics such as polyester, which now make up the majority of new clothing, are derived from oil and release tiny plastic fibres every time they are washed – fibres that eventually find their way into rivers and oceans. And because so much clothing is now worn only a handful of times, the volume of textile waste has grown enormously. The vast majority ends up in landfill or is burned.</p>
+      <p>Many consumers assume that donating unwanted clothes to charity solves the problem. In reality, charity shops in wealthy countries receive far more donations than they can sell, and the surplus is often shipped abroad in huge bales. In some of the receiving countries, local markets have been flooded with second-hand clothing of increasingly poor quality, much of which is unsellable. Rather than reducing waste, the system has to some extent simply moved it somewhere less visible.</p>
+      <p>The industry's response has been mixed. Several major brands have launched 'sustainable' collections made from recycled or organic materials, and some now offer to take back old clothes in their shops. Critics, however, describe many of these initiatives as 'greenwashing' – marketing designed to make companies look responsible without changing their basic business model. A recycled-polyester dress is still a dress designed to be worn a few times and replaced, and the overall quantity of clothing produced continues to rise. Genuine change, they argue, would require brands to sell fewer items, which is the one thing their business model cannot easily accommodate.</p>
+      <p>What, then, can individuals do? The most effective step is also the least glamorous: to buy less and to keep clothes for longer. Extending the life of a garment by just nine months is estimated to reduce its environmental impact by around a quarter. Repairing, swapping and buying second-hand all help. None of these choices will transform a global industry on their own, and it would be unfair to place the entire burden on shoppers, many of whom buy cheap clothes because they cannot afford anything else. But consumer attitudes do shape what companies produce, and there are signs that those attitudes are beginning, slowly, to change.</p>
     `,
     questions: [
       {
         id: "p5_s8_q1",
-        question: "How has the fashion industry changed compared to the past?",
+        question: "What does the writer say about the changes in the fashion industry in the first paragraph?",
         options: [
-          "Clothes are now designed to last for many years.",
-          "New styles are introduced much more frequently and cheaply.",
-          "The industry only produces four main collections a year.",
-          "Brands are now completely transparent about their production."
+          "They have made clothing affordable for more people.",
+          "They have led consumers to keep their clothes for longer.",
+          "They have mainly benefited wealthy shoppers.",
+          "They have made fashion less important to consumers."
         ],
-        answer: 1,
-        explanation: "Brands now 'produce new micro-collections weekly, offering garments at prices so low...'"
+        answer: 0,
+        explanation: "'Fashion that was once the preserve of the wealthy is now available to almost everyone.' People keep items for half as long, not longer."
       },
       {
         id: "p5_s8_q2",
-        question: "What is mentioned as a social consequence of fast fashion?",
+        question: "What criticism do campaigners make of fashion brands in the second paragraph?",
         options: [
-          "A decrease in the quality of petroleum-based fibres.",
-          "The exploitation of workers in developing countries.",
-          "Consumers feeling guilty about throwing clothes away.",
-          "A lack of jobs in the European fashion industry."
+          "They refuse to comment on factory disasters.",
+          "They do not keep their promises once public attention fades.",
+          "They pay workers more in some countries than in others.",
+          "They employ too many young women."
         ],
         answer: 1,
-        explanation: "Production is outsourced to places where 'Workers often endure unsafe conditions and unlivable wages.'"
+        explanation: "'Campaigners argue that such promises are rarely followed through once the headlines have moved on.'"
       },
       {
         id: "p5_s8_q3",
-        question: "According to the text, why are synthetic fibres like polyester problematic?",
+        question: "According to the third paragraph, synthetic fabrics are harmful because they",
         options: [
-          "They are too expensive to produce in large quantities.",
-          "They are very difficult to sew together.",
-          "They release harmful plastic particles into water systems.",
-          "They cannot be dyed in trendy colours."
+          "require large amounts of water to produce.",
+          "wear out more quickly than cotton.",
+          "release plastic particles that pollute water.",
+          "cannot be burned safely."
         ],
         answer: 2,
-        explanation: "They 'shed microplastics into the water supply with every wash'."
+        explanation: "Polyester 'release[s] tiny plastic fibres every time they are washed – fibres that eventually find their way into rivers and oceans'. Water use is mentioned for cotton."
       },
       {
         id: "p5_s8_q4",
-        question: "What does the writer believe is necessary to fix the problem?",
+        question: "What point does the writer make about donating clothes to charity?",
         options: [
-          "Governments must ban the sale of five-dollar t-shirts.",
-          "The slow fashion movement needs more financial backing.",
-          "Consumers must fundamentally change how they think about buying clothes.",
-          "Brands must invent new, eco-friendly synthetic materials."
+          "It is the best solution to the problem of textile waste.",
+          "It often transfers the problem to other countries.",
+          "Charity shops refuse most of the clothes they receive.",
+          "It has improved the quality of clothing in poorer countries."
         ],
-        answer: 2,
-        explanation: "The writer states that 'breaking the addiction... requires a massive shift in consumer psychology'."
+        answer: 1,
+        explanation: "'Rather than reducing waste, the system has to some extent simply moved it somewhere less visible.'"
       },
       {
         id: "p5_s8_q5",
-        question: "What does the writer mean by saying fast fashion 'democratises style'?",
+        question: "Why do critics describe some industry initiatives as 'greenwashing'?",
         options: [
-          "It allows people to vote on what designs are produced.",
-          "It makes fashionable clothing affordable for the general public.",
-          "It forces politicians to care about the fashion industry.",
-          "It guarantees that all clothes are made fairly."
+          "They use materials that are not really recycled.",
+          "They are too expensive for ordinary shoppers.",
+          "They improve companies' image without reducing production.",
+          "They encourage customers to throw away old clothes."
         ],
-        answer: 1,
-        explanation: "To democratise something means to make it accessible to everyone, not just the wealthy."
+        answer: 2,
+        explanation: "Greenwashing is 'marketing designed to make companies look responsible without changing their basic business model', and 'the overall quantity of clothing produced continues to rise'."
       },
       {
         id: "p5_s8_q6",
-        question: "The phrase 'rock-bottom prices' in the second paragraph implies that the prices are...",
+        question: "What is the writer's view of the role of shoppers in the final paragraph?",
         options: [
-          "based on the cost of natural resources.",
-          "as low as they can possibly be.",
-          "completely unjustified.",
-          "fluctuating wildly depending on the season."
+          "Shoppers are mainly responsible for the problem.",
+          "Shoppers' choices make no real difference.",
+          "Shoppers can help, but should not carry all the responsibility.",
+          "Shoppers should only buy expensive clothing."
         ],
-        answer: 1,
-        explanation: "'Rock-bottom' is an idiom meaning the absolute lowest possible level or price."
+        answer: 2,
+        explanation: "Individual choices help and 'consumer attitudes do shape what companies produce', but 'it would be unfair to place the entire burden on shoppers'."
       }
     ]
   },
   {
     title: " Set 9: The 15-minute city",
-    text_preview: "Urban planning is experiencing a paradigm shift with the rising popularity of...",
+    text_preview: "Urban planning is experiencing a paradigm shift with the rising popularity of the '15-minute city'. What is it, and why is it controversial?",
     reading_text: `
       <h2>The 15-minute city</h2>
-      <p>Urban planning is experiencing a paradigm shift with the rising popularity of the '15-minute city'. The core premise is radically simple: residents should be able to access all their basic daily needs—work, schools, healthcare, shops, and leisure—within a 15-minute walk or bike ride from their homes. This concept aims to undo decades of car-centric city design, which separated residential areas from commercial zones.</p>
-      <p>The benefits of this model are manifold. By reducing the reliance on private vehicles, cities can drastically cut greenhouse gas emissions and improve air quality. Furthermore, the 15-minute city fosters a stronger sense of local community. When people walk or cycle, they are more likely to interact with their neighbours and support local businesses, breathing life back into neglected neighbourhoods.</p>
-      <p>However, critics warn that without careful implementation, this concept could inadvertently worsen social inequality. If only affluent neighbourhoods receive the investment needed to attract diverse amenities, poorer areas might be left further isolated. Therefore, the transition to 15-minute cities must prioritize equitable distribution of resources to ensure it benefits all urban residents, not just a privileged few.</p>
+      <p>Urban planning is experiencing a paradigm shift with the rising popularity of the '15-minute city'. The idea is disarmingly simple: residents should be able to reach most of what they need in daily life – shops, schools, doctors, parks, places of work – within a quarter of an hour on foot or by bicycle. Put like that, it hardly sounds revolutionary. Many people who live in older European town centres already enjoy exactly this kind of life without having given it a name. Yet the concept has become one of the most discussed, and unexpectedly divisive, ideas in contemporary planning.</p>
+      <p>To understand its appeal, it helps to remember how most modern cities were designed. For much of the twentieth century, planners followed a principle of separation: homes in one area, offices in another, shopping in large centres on the edge of town. The private car made this arrangement possible, and in turn made itself indispensable. The result, in many places, has been long daily commutes, congested roads and neighbourhoods that are almost deserted during working hours. Residents who cannot drive – children, many elderly people, those who cannot afford a car – are left at a considerable disadvantage.</p>
+      <p>Supporters of the 15-minute city argue that bringing daily needs closer to home would address many of these problems at once. Shorter journeys mean less traffic and pollution; more people walking and cycling means better health; busy local streets are safer and more sociable than empty ones. Paris, one of the most prominent cities to adopt the idea, has converted hundreds of kilometres of roads into cycle lanes, opened school playgrounds to the public at weekends and encouraged small shops to return to residential streets. Its supporters point to falling air pollution as evidence of success.</p>
+      <p>The reaction elsewhere has been less enthusiastic. In some cities, proposals inspired by the concept have provoked angry protests, with opponents claiming that the real aim is to restrict people's freedom to travel. Much of this opposition has been fuelled by misinformation – there is no serious proposal anywhere to prevent residents from leaving their neighbourhoods – but it would be a mistake to dismiss all the concerns as unfounded. When schemes are introduced quickly and without consultation, for example by closing roads to through traffic overnight, residents may reasonably feel that decisions affecting their daily lives are being made without them.</p>
+      <p>There are also more practical objections. Critics point out that the model works best in dense, mixed cities that already have a strong network of local services. In sprawling suburbs built around the car, where the nearest shop may be several kilometres away, achieving a 15-minute lifestyle would require decades of investment and rebuilding. There is also a risk that neighbourhoods which become pleasant, walkable and well served will grow more expensive, pushing out precisely the lower-income residents who stood to benefit most.</p>
+      <p>Perhaps the most useful way to think about the 15-minute city is not as a fixed blueprint but as a direction of travel. Few places will ever achieve the ideal completely, and the right measures will vary enormously from one city to another. But the underlying principle – that the places where people live should meet their everyday needs, rather than forcing them to travel long distances – is hard to argue with. The challenge for planners is to pursue it in a way that brings residents with them, rather than leaving them feeling that change is being imposed from above.</p>
     `,
     questions: [
       {
         id: "p5_s9_q1",
-        question: "What is the primary goal of the 15-minute city?",
+        question: "What does the writer suggest about the 15-minute city in the first paragraph?",
         options: [
-          "To force everyone to stop using private cars entirely.",
-          "To redesign cities so that everything people need is close by.",
-          "To separate residential areas from busy commercial zones.",
-          "To build faster public transport systems."
+          "It is a completely new idea in urban planning.",
+          "It describes a way of life that already exists in some places.",
+          "It is mainly popular in older European cities.",
+          "It has been accepted by most planners without debate."
         ],
         answer: 1,
-        explanation: "The premise is that 'residents should be able to access all their basic daily needs... within a 15-minute walk or bike ride'."
+        explanation: "'Many people who live in older European town centres already enjoy exactly this kind of life without having given it a name.' The concept is 'unexpectedly divisive', not accepted without debate."
       },
       {
         id: "p5_s9_q2",
-        question: "How does the 15-minute city benefit local communities?",
+        question: "According to the second paragraph, the principle of separation in planning",
         options: [
-          "It increases the value of large commercial shopping malls.",
-          "It encourages people to move away from crowded city centres.",
-          "It promotes social interaction and boosts local economy.",
-          "It gives residents more time to work from home."
+          "was introduced to reduce traffic in city centres.",
+          "made cars essential for daily life.",
+          "was popular with elderly residents.",
+          "created lively neighbourhoods during the day."
         ],
-        answer: 2,
-        explanation: "The text says people walking/cycling are 'more likely to interact with their neighbours and support local businesses'."
+        answer: 1,
+        explanation: "'The private car made this arrangement possible, and in turn made itself indispensable.'"
       },
       {
         id: "p5_s9_q3",
-        question: "What concern do critics have about the 15-minute city?",
+        question: "What do supporters use as evidence that the approach in Paris has worked?",
         options: [
-          "It could lead to increased air pollution in residential areas.",
-          "It might only improve the lives of wealthy residents.",
-          "It will cost too much money to build new cycle lanes.",
-          "It will make people too lazy to travel outside their neighbourhood."
+          "Reduced levels of air pollution.",
+          "Increased numbers of small shops.",
+          "Lower crime rates on local streets.",
+          "Shorter journeys to work."
         ],
-        answer: 1,
-        explanation: "Critics warn that 'If only affluent neighbourhoods receive the investment... poorer areas might be left further isolated', worsening inequality."
+        answer: 0,
+        explanation: "'Its supporters point to falling air pollution as evidence of success.'"
       },
       {
         id: "p5_s9_q4",
-        question: "The writer's overall tone towards the 15-minute city is...",
+        question: "What is the writer's view of the protests described in the fourth paragraph?",
         options: [
-          "supportive but cautious about how it is executed.",
-          "completely dismissive of its practical applications.",
-          "overly optimistic about its immediate environmental impact.",
-          "confused about how it will actually work in reality."
+          "They are based entirely on false information.",
+          "They show that the idea is fundamentally wrong.",
+          "Some of the concerns behind them are understandable.",
+          "They have been organised by car manufacturers."
         ],
-        answer: 0,
-        explanation: "The writer outlines strong benefits but concludes with a vital warning that 'implementation must prioritize equitable distribution'."
+        answer: 2,
+        explanation: "Much of the opposition was 'fuelled by misinformation', but 'it would be a mistake to dismiss all the concerns as unfounded', especially when schemes are introduced without consultation."
       },
       {
         id: "p5_s9_q5",
-        question: "What does 'paradigm shift' refer to in the first paragraph?",
+        question: "What risk is mentioned in the fifth paragraph?",
         options: [
-          "A slight adjustment in local traffic laws.",
-          "A fundamental change in the approach to urban design.",
-          "A new technological invention for city planning.",
-          "A temporary trend in modern architecture."
+          "Suburbs may become more crowded.",
+          "Improved areas may become unaffordable for poorer people.",
+          "Local services may close because of lack of demand.",
+          "Investment may be wasted on unpopular projects."
         ],
         answer: 1,
-        explanation: "A 'paradigm shift' refers to a fundamental change in the basic concepts and experimental practices of a discipline."
+        explanation: "Pleasant neighbourhoods 'will grow more expensive, pushing out precisely the lower-income residents who stood to benefit most'."
       },
       {
         id: "p5_s9_q6",
-        question: "How did 'car-centric city design' affect urban layouts historically?",
+        question: "In the final paragraph, the writer suggests that the 15-minute city should be seen as",
         options: [
-          "It created larger, more accessible parks.",
-          "It merged commercial and residential areas together.",
-          "It physically separated where people lived from where they shopped and worked.",
-          "It prevented the growth of large cities entirely."
+          "a precise plan that all cities should follow.",
+          "an unrealistic idea that will never succeed.",
+          "a general goal that must be adapted to each place.",
+          "a temporary trend in urban planning."
         ],
         answer: 2,
-        explanation: "The text states that car-centric design 'separated residential areas from commercial zones'."
+        explanation: "It is 'not as a fixed blueprint but as a direction of travel', and 'the right measures will vary enormously from one city to another'."
       }
     ]
   },
   {
     title: " Set 10: The trap of perfectionism",
-    text_preview: "Perfectionism is frequently disguised as a positive trait. In job interviews...",
+    text_preview: "Perfectionism is frequently disguised as a positive trait. In job interviews, it is the classic answer to the question about weaknesses...",
     reading_text: `
       <h2>The trap of perfectionism</h2>
-      <p>Perfectionism is frequently disguised as a positive trait. In job interviews, it is often cited as a 'weakness' by candidates who secretly believe it demonstrates their high standards and dedication. However, psychologists draw a sharp line between adaptive striving for excellence and maladaptive perfectionism. The latter is not about the joy of achievement; it is driven by an intense fear of failure and judgment.</p>
-      <p>Maladaptive perfectionists set impossibly high benchmarks. When they inevitably fall short, they engage in severe self-criticism. Ironically, this mindset often leads to chronic procrastination. Because the pressure to produce a flawless result is so overwhelming, perfectionists will delay starting a task until the very last minute, or avoid it entirely, rather than face the possibility of producing something mediocre.</p>
-      <p>Overcoming this trap requires a shift in perspective. It involves recognising that mistakes are an inherent part of the learning process rather than proof of incompetence. By embracing 'good enough' instead of 'flawless', individuals can drastically reduce their anxiety and actually increase their overall productivity.</p>
+      <p>Perfectionism is frequently disguised as a positive trait. In job interviews, it is the classic answer to the dreaded question about one's greatest weakness – a 'weakness' that is really a boast, since who would not want to employ someone who cares too much about getting things right? Interviewers have long since learned to roll their eyes at this response. But the joke conceals a serious point. For many people, perfectionism is not a charming excess of conscientiousness. It is a source of real and sometimes debilitating distress.</p>
+      <p>Psychologists draw an important distinction between the pursuit of excellence and perfectionism proper. The first involves setting high standards, working hard to meet them and taking satisfaction in a job well done. The second involves setting standards that are impossibly high, judging oneself harshly for falling short of them, and deriving little pleasure even from success, since success merely confirms that the bar should have been set higher. The excellence-seeker finishes a demanding project and feels proud; the perfectionist finishes the same project and immediately notices its flaws.</p>
+      <p>Counter-intuitively, perfectionism often makes people less productive rather than more. Because nothing they produce ever seems good enough, perfectionists may spend hours revising work that was perfectly adequate several drafts ago. Many become chronic procrastinators, not out of laziness but out of fear: if a task is never started, it can never be done badly. Others avoid challenges altogether, sticking to activities in which they already know they will succeed. The irony is that the very trait which supposedly drives high achievement can quietly prevent people from attempting anything difficult enough to be worth achieving.</p>
+      <p>There is evidence that perfectionism is becoming more common. One large analysis of studies conducted over almost three decades found that young people today report significantly higher levels of perfectionism than their predecessors, particularly the belief that others expect them to be perfect. The researchers suggested several possible causes: increasingly competitive education systems, parents who feel under pressure to ensure their children succeed, and social media, where carefully edited images of other people's lives provide an endless supply of unfavourable comparisons. None of these explanations has been proved, but together they paint a plausible picture.</p>
+      <p>The consequences can be serious. Perfectionism has been linked to anxiety, depression, eating disorders and exhaustion, and it tends to make these conditions harder to treat, since perfectionists may see their own struggles as yet another failure. It can also damage relationships. People who hold themselves to impossible standards frequently apply the same standards to those around them, and colleagues, partners and children may find themselves constantly falling short of expectations they did not know existed.</p>
+      <p>The good news is that perfectionism, unlike many personality traits, appears to respond well to deliberate effort. Therapists often encourage perfectionists to experiment with doing things 'well enough' – sending an email without reading it five times, for instance, or submitting a piece of work on time rather than late but polished – and to notice that the disaster they feared does not happen. Learning to treat mistakes as information rather than as evidence of personal inadequacy is perhaps the most important step of all. It is not about lowering one's standards to nothing. It is about recognising that a standard which can never be met is not really a standard at all, but a trap.</p>
     `,
     questions: [
       {
         id: "p5_s10_q1",
-        question: "Why do job candidates often claim to be perfectionists?",
+        question: "Why does the writer mention job interviews in the first paragraph?",
         options: [
-          "Because they want to admit they have severe weaknesses.",
-          "Because they believe employers view it as a highly desirable quality.",
-          "Because they are genuinely afraid of failing at the job.",
-          "Because psychologists recommend using this term in interviews."
+          "To show that perfectionism is often presented as a virtue.",
+          "To argue that employers prefer perfectionist candidates.",
+          "To give advice on answering difficult questions.",
+          "To criticise interviewers for asking about weaknesses."
         ],
-        answer: 1,
-        explanation: "Candidates use it as a 'weakness' because 'they secretly believe it demonstrates their high standards and dedication'."
+        answer: 0,
+        explanation: "Saying you are a perfectionist is 'a \"weakness\" that is really a boast' – it presents the trait as positive."
       },
       {
         id: "p5_s10_q2",
-        question: "According to the text, maladaptive perfectionism is mainly motivated by...",
+        question: "According to the second paragraph, what distinguishes perfectionists from people who pursue excellence?",
         options: [
-          "the genuine desire to learn new skills.",
-          "the satisfaction of completing a difficult task.",
-          "a deep-seated anxiety about making mistakes and being judged.",
-          "the need to be better than colleagues."
+          "Perfectionists work harder.",
+          "Perfectionists achieve better results.",
+          "Perfectionists get little satisfaction from their achievements.",
+          "Perfectionists set themselves lower standards."
         ],
         answer: 2,
-        explanation: "It is driven by 'an intense fear of failure and judgment'."
+        explanation: "Perfectionists derive 'little pleasure even from success'; the perfectionist 'immediately notices its flaws'."
       },
       {
         id: "p5_s10_q3",
-        question: "How does perfectionism often lead to procrastination?",
+        question: "Why, according to the writer, do some perfectionists procrastinate?",
         options: [
-          "Perfectionists spend too much time planning and not enough time doing.",
-          "The fear of not doing it perfectly makes them avoid starting the task.",
-          "Perfectionists take on too many tasks at once and get overwhelmed.",
-          "They wait for others to help them achieve the perfect result."
+          "They are not interested in their work.",
+          "They are afraid of producing something imperfect.",
+          "They have too many tasks to complete.",
+          "They prefer to work under pressure."
         ],
         answer: 1,
-        explanation: "The text notes they delay or avoid tasks entirely 'rather than face the possibility of producing something mediocre'."
+        explanation: "'Not out of laziness but out of fear: if a task is never started, it can never be done badly.'"
       },
       {
         id: "p5_s10_q4",
-        question: "What is the suggested solution for overcoming maladaptive perfectionism?",
+        question: "What does the writer say about the possible causes of increased perfectionism?",
         options: [
-          "Setting slightly lower, achievable standards.",
-          "Working longer hours to ensure there are no mistakes.",
-          "Ignoring any criticism from colleagues or bosses.",
-          "Stopping all tasks that cause anxiety."
+          "Social media has been proved to be the main cause.",
+          "Parents are mostly to blame.",
+          "The suggested explanations are reasonable but unproven.",
+          "Education systems have become less competitive."
         ],
-        answer: 0,
-        explanation: "The solution is 'embracing 'good enough' instead of 'flawless'' to reduce anxiety."
+        answer: 2,
+        explanation: "'None of these explanations has been proved, but together they paint a plausible picture.'"
       },
       {
         id: "p5_s10_q5",
-        question: "What is the primary difference between 'adaptive striving for excellence' and 'maladaptive perfectionism'?",
+        question: "How can perfectionism damage relationships, according to the fifth paragraph?",
         options: [
-          "The former focuses on getting a higher salary, while the latter focuses on praise.",
-          "The former is motivated by enjoyment of success, while the latter is driven by fear.",
-          "The former only exists in sports, while the latter exists in the workplace.",
-          "The former is easier to achieve, while the latter is physically exhausting."
+          "Perfectionists avoid spending time with other people.",
+          "Perfectionists expect too much of others as well as themselves.",
+          "Perfectionists hide their problems from their families.",
+          "Perfectionists rely too much on other people's opinions."
         ],
         answer: 1,
-        explanation: "The text explicitly states maladaptive perfectionism 'is not about the joy of achievement' but rather 'driven by an intense fear of failure'."
+        explanation: "'People who hold themselves to impossible standards frequently apply the same standards to those around them.'"
       },
       {
         id: "p5_s10_q6",
-        question: "What is the irony mentioned in the second paragraph?",
+        question: "What does the writer suggest in the final paragraph?",
         options: [
-          "Perfectionists often submit work that is full of mistakes.",
-          "The desire to be flawless actually leads to putting tasks off and achieving less.",
-          "Perfectionists do not actually care about the quality of their work.",
-          "People who procrastinate are usually the most productive."
+          "Perfectionists should abandon all standards.",
+          "Perfectionism cannot be changed.",
+          "Perfectionists can benefit from practising being 'good enough'.",
+          "Mistakes should be avoided wherever possible."
         ],
-        answer: 1,
-        explanation: "It is ironic that the desperate need to produce perfect work actually causes people to avoid doing the work altogether (procrastination)."
+        answer: 2,
+        explanation: "Perfectionism 'appears to respond well to deliberate effort', such as doing things 'well enough'. The writer adds it is 'not about lowering one's standards to nothing'."
       }
     ]
   },
   {
     title: " Set 11: Navigating Imposter Syndrome",
-    text_preview: "Despite outward evidence of their competence, individuals experiencing...",
+    text_preview: "Despite outward evidence of their competence, individuals experiencing imposter syndrome remain convinced they are frauds...",
     reading_text: `
-      <h2>Navigating Imposter Syndrome</h2>
-      <p>Despite outward evidence of their competence, individuals experiencing imposter syndrome remain convinced that they are frauds and do not deserve their success. They attribute their achievements to luck, timing, or having somehow tricked others into overestimating their abilities. Originally thought to primarily affect high-achieving women, recent research indicates that it is a pervasive phenomenon across all genders and professions.</p>
-      <p>The psychological toll of feeling like an intellectual phony is severe. It frequently results in overworking, as individuals desperately try to ensure they are not 'found out'. Furthermore, it prevents people from advocating for themselves, asking for promotions, or sharing innovative ideas out of fear that speaking up will expose their perceived incompetence.</p>
-      <p>While dismantling imposter syndrome is not easy, acknowledging it is the first step. Experts suggest talking about these feelings openly with trusted peers, as discovering that others share similar doubts can rapidly diminish the power of the syndrome. Additionally, keeping a factual record of positive feedback and concrete achievements can serve as a logical counter-argument to the brain's irrational fears.</p>
+      <h2>Navigating imposter syndrome</h2>
+      <p>Despite outward evidence of their competence, individuals experiencing what has come to be called 'imposter syndrome' remain convinced that they are frauds. Their promotions, they believe, were the result of luck or administrative error; their good results reflect the kindness of their assessors rather than their own ability; and it is only a matter of time before someone sees through them. The term was first used in the late 1970s by two psychologists studying high-achieving women, but it has since been applied to people of every background and profession – including, famously, award-winning actors, Nobel prize-winners and astronauts.</p>
+      <p>It is worth being clear about what imposter syndrome is not. It is not an official medical diagnosis, and the original researchers deliberately avoided describing it as a disorder. It is better understood as a pattern of thinking – one that many people experience at certain moments, such as starting a new job or entering an unfamiliar environment, and that only a minority experience persistently. Some surveys suggest that as many as seven in ten people have felt like an imposter at some point in their lives. Such figures should be treated with caution, since they depend heavily on how the question is asked, but they do suggest that the feeling is far from unusual.</p>
+      <p>Paradoxically, imposter feelings seem to be most common among people who are, by any objective measure, highly capable. One explanation is that competence brings with it an awareness of how much one does not know. A beginner, unaware of the complexity of a field, may feel quite confident; an expert, who understands the full extent of what remains uncertain, may feel acutely conscious of their own limitations. Another explanation focuses on environment. People who are visibly different from most of their colleagues – the first in their family to attend university, for example – may receive subtle signals that they do not belong, and may come to believe them.</p>
+      <p>The consequences are not always negative. Some researchers argue that mild imposter feelings can motivate people to prepare thoroughly, to listen carefully to others and to avoid the overconfidence that leads to serious mistakes. A surgeon who worries about being found out may, in practice, be a more careful surgeon. The problems arise when the feelings become severe. People in their grip may overwork to the point of exhaustion, refuse opportunities for fear of being exposed, or attribute every success to factors outside their control, so that no amount of achievement ever reassures them.</p>
+      <p>Recently, some writers have questioned whether the label itself is helpful. Describing the feeling as a 'syndrome', they argue, places the problem inside the individual, implying that it is something to be fixed through personal effort. Yet in many cases the feeling is an entirely reasonable response to a workplace in which certain people are, in fact, treated as outsiders. Telling such a person that they suffer from imposter syndrome may do little more than add self-doubt to the original problem. On this view, organisations should spend less time running confidence workshops and more time examining their own cultures.</p>
+      <p>For individuals, the most commonly recommended strategies are modest but effective. Talking openly about imposter feelings often reveals that colleagues share them, which can be a considerable relief. Keeping a record of achievements and positive feedback provides evidence to set against the internal voice of doubt. Above all, it helps to recognise that feeling like an imposter is not the same as being one. Competent people feel uncertain all the time; the feeling is not a reliable guide to the truth, and it does not need to be overcome entirely before one can act.</p>
     `,
     questions: [
       {
         id: "p5_s11_q1",
-        question: "People with imposter syndrome typically believe that their success is due to...",
+        question: "In the first paragraph, the writer explains that people with imposter syndrome",
         options: [
-          "their natural intelligence and hard work.",
-          "external factors rather than their own abilities.",
-          "the fact that their job is actually very easy.",
-          "the help they received from their colleagues."
+          "have usually been promoted by mistake.",
+          "believe their success is not really deserved.",
+          "are mostly women in senior positions.",
+          "are often criticised by their colleagues."
         ],
         answer: 1,
-        explanation: "They attribute their achievements to 'luck, timing, or having somehow tricked others', which are external factors."
+        explanation: "They believe their promotions were 'the result of luck or administrative error' and their results reflect 'the kindness of their assessors'. The term was first used about women, but now applies to everyone."
       },
       {
         id: "p5_s11_q2",
-        question: "What has recent research revealed about imposter syndrome?",
+        question: "What does the writer say about the survey figures in the second paragraph?",
         options: [
-          "It is much less common today than it used to be.",
-          "It only affects people in highly stressful professions.",
-          "It is not limited to successful women, as previously thought.",
-          "It is mostly an excuse used by lazy employees."
+          "They prove that most people suffer from a medical disorder.",
+          "They are completely unreliable.",
+          "They should be interpreted carefully, but suggest the feeling is common.",
+          "They show that the feeling is becoming more common."
         ],
         answer: 2,
-        explanation: "Originally thought to affect high-achieving women, research shows it is a 'pervasive phenomenon across all genders'."
+        explanation: "'Such figures should be treated with caution... but they do suggest that the feeling is far from unusual.'"
       },
       {
         id: "p5_s11_q3",
-        question: "How does imposter syndrome affect people's behaviour at work?",
+        question: "According to the third paragraph, why might experts experience imposter feelings?",
         options: [
-          "They tend to take too many risks with their projects.",
-          "They often quit their jobs suddenly.",
-          "They demand higher salaries to prove their worth.",
-          "They overcompensate by working too hard and staying quiet."
+          "They understand how much in their field is still uncertain.",
+          "They have less experience than beginners.",
+          "They are less confident by nature.",
+          "They are frequently criticised by beginners."
         ],
-        answer: 3,
-        explanation: "The text says it results in 'overworking' and prevents people from 'advocating for themselves... or sharing innovative ideas'."
+        answer: 0,
+        explanation: "'Competence brings with it an awareness of how much one does not know.'"
       },
       {
         id: "p5_s11_q4",
-        question: "What is recommended as an effective way to combat the syndrome?",
+        question: "Why does the writer mention a surgeon in the fourth paragraph?",
         options: [
-          "Ignoring the negative feelings until they go away.",
-          "Documenting actual successes to prove one's competence.",
-          "Changing careers to find something less challenging.",
-          "Avoiding colleagues who might be critical of your work."
+          "To show that imposter feelings are common in medicine.",
+          "To illustrate how imposter feelings can have benefits.",
+          "To give an example of someone who overworks.",
+          "To warn about the dangers of overconfidence in hospitals."
         ],
         answer: 1,
-        explanation: "The text suggests 'keeping a factual record of positive feedback and concrete achievements' as a counter-argument."
+        explanation: "The paragraph begins 'The consequences are not always negative'; a worried surgeon 'may, in practice, be a more careful surgeon'."
       },
       {
         id: "p5_s11_q5",
-        question: "What is the meaning of the phrase 'intellectual phony' in paragraph 2?",
+        question: "What criticism of the term 'imposter syndrome' is described in the fifth paragraph?",
         options: [
-          "Someone who lies about their university degree.",
-          "A person who feels they are faking their intelligence and competence.",
-          "A criminal who steals other people's ideas.",
-          "An employee who talks too much in meetings."
+          "It is too difficult for most people to understand.",
+          "It makes the problem seem less serious than it is.",
+          "It may blame individuals for problems caused by their workplace.",
+          "It is used too often in confidence workshops."
         ],
-        answer: 1,
-        explanation: "A 'phony' is a fraud. In this context, it refers to feeling like one's intellectual achievements are fake."
+        answer: 2,
+        explanation: "The label 'places the problem inside the individual', yet the feeling may be 'an entirely reasonable response to a workplace in which certain people are, in fact, treated as outsiders'."
       },
       {
         id: "p5_s11_q6",
-        question: "Why does the writer suggest talking to 'trusted peers'?",
+        question: "What is the main message of the final paragraph?",
         options: [
-          "Because they can help you complete your work faster.",
-          "Because finding out they have similar insecurities can make you feel less isolated.",
-          "Because they can report your competence to the boss.",
-          "Because they are trained psychologists."
+          "People must stop feeling uncertain before they can succeed.",
+          "Feeling like an imposter does not mean that someone is one.",
+          "People should avoid discussing their doubts at work.",
+          "Positive feedback is usually insincere."
         ],
         answer: 1,
-        explanation: "The text mentions that 'discovering that others share similar doubts can rapidly diminish the power of the syndrome'."
+        explanation: "'Feeling like an imposter is not the same as being one'; the feeling 'does not need to be overcome entirely before one can act'."
       }
     ]
   },
   {
     title: " Set 12: The psychology of architecture",
-    text_preview: "We spend the vast majority of our lives inside buildings, yet we rarely...",
+    text_preview: "We spend the vast majority of our lives inside buildings, yet we rarely think about how they affect the way we feel...",
     reading_text: `
       <h2>The psychology of architecture</h2>
-      <p>We spend the vast majority of our lives inside buildings, yet we rarely consider how their design dictates our mental well-being. The burgeoning field of neuroarchitecture seeks to understand exactly how the physical environment impacts our brains. It turns out that everything from ceiling height to lighting can profoundly influence our cognitive function and emotional state.</p>
-      <p>For instance, research has shown that environments featuring natural elements—such as abundant daylight, indoor plants, and wooden textures—can significantly lower heart rates and reduce stress. This concept, known as biophilic design, taps into our evolutionary connection to nature. Conversely, windowless rooms with harsh fluorescent lighting and oppressive, low ceilings have been linked to increased anxiety and poor concentration.</p>
-      <p>The implications for urban planning and office design are immense. Rather than constructing buildings purely for maximum capacity or aesthetic prestige, architects are now being urged to design spaces with human psychology at the forefront. Ultimately, a building should not just be a shelter; it should be a tool that actively promotes mental health and productivity.</p>
+      <p>We spend the vast majority of our lives inside buildings, yet we rarely stop to consider how they affect the way we feel and behave. We notice, perhaps, when a room is uncomfortably cold or when an office is too noisy to work in. But the subtler influences of architecture – the height of a ceiling, the shape of a corridor, the view from a window – tend to pass beneath our conscious attention. A small but growing field of research suggests that these influences are far from trivial.</p>
+      <p>One of the most frequently cited findings concerns ceiling height. In a series of experiments, people who completed tasks in rooms with high ceilings were more likely to think in abstract, creative ways, while those in rooms with low ceilings performed better on tasks requiring focused attention to detail. The researchers speculated that the sense of physical freedom in a tall space encourages a corresponding freedom of thought. Whether this effect is large enough to matter in everyday life is still debated, but it has not stopped some designers of offices and schools from taking it into account.</p>
+      <p>Natural light and views of nature appear to have more robust effects. A well-known study of hospital patients recovering from the same operation found that those whose windows looked out onto trees needed less pain medication and were discharged sooner than those whose windows faced a brick wall. Similar findings have since emerged from schools, where pupils in classrooms with more daylight have been found to make faster progress, and from offices, where employees with a view of greenery report lower levels of stress. None of this will surprise anyone who has worked for long periods in a windowless room.</p>
+      <p>Architecture can also shape social behaviour. The arrangement of benches in a public square can encourage strangers to linger and talk, or discourage them from stopping at all. Long, anonymous corridors in large housing blocks have been blamed for weakening the sense of community among residents, since they offer no natural places for neighbours to meet. Some of the most successful recent housing projects have deliberately included shared gardens, wide landings and communal kitchens – spaces that make casual encounters more likely. It is difficult to measure friendship, but residents of such buildings consistently report feeling less isolated.</p>
+      <p>Not all architectural influences are benign. In some cities, public spaces have been designed specifically to discourage certain people from using them: benches divided by armrests so that nobody can lie down, metal studs on ledges, sprinklers that switch on at night. Supporters describe such features as necessary to keep public spaces safe and orderly. Critics call it 'hostile architecture' and argue that it simply moves vulnerable people elsewhere while making cities less welcoming for everyone – including the elderly and parents with small children, who also need somewhere comfortable to sit.</p>
+      <p>Perhaps the most important lesson of this research is that buildings are never neutral. Every design decision, however technical it may appear, carries assumptions about how people will live, work and interact, and those assumptions shape behaviour in ways that may last for generations. Architects have always known this intuitively; what is new is the attempt to study it systematically. If the research continues to develop, we may one day judge buildings not only by how they look or how much they cost, but by how they make the people inside them feel.</p>
     `,
     questions: [
       {
         id: "p5_s12_q1",
-        question: "What is the main focus of 'neuroarchitecture'?",
+        question: "What point does the writer make in the first paragraph?",
         options: [
-          "Designing buildings that are cheaper to construct.",
-          "Studying how the brain reacts to physical spaces.",
-          "Creating artistic buildings that win architectural awards.",
-          "Finding ways to fit more people into smaller offices."
+          "People are usually aware of how buildings affect them.",
+          "Many architectural effects on people go unnoticed.",
+          "Noise is the most important factor in office design.",
+          "Research into architecture is no longer growing."
         ],
         answer: 1,
-        explanation: "It seeks to understand 'exactly how the physical environment impacts our brains'."
+        explanation: "'The subtler influences of architecture... tend to pass beneath our conscious attention.'"
       },
       {
         id: "p5_s12_q2",
-        question: "The concept of 'biophilic design' relies on the idea that...",
+        question: "What does the writer say about the research on ceiling height?",
         options: [
-          "humans have an ingrained, biological need to connect with nature.",
-          "plants grow better indoors than outdoors.",
-          "wooden textures are cheaper than modern synthetic materials.",
-          "natural light makes buildings look larger than they are."
+          "It has been ignored by designers.",
+          "It proves that high ceilings improve all types of work.",
+          "Its practical importance is still uncertain.",
+          "It has been shown to be incorrect."
         ],
-        answer: 0,
-        explanation: "The text states that biophilic design 'taps into our evolutionary connection to nature'."
+        answer: 2,
+        explanation: "'Whether this effect is large enough to matter in everyday life is still debated', although some designers already take it into account."
       },
       {
         id: "p5_s12_q3",
-        question: "According to the text, what effect do windowless rooms usually have?",
+        question: "The hospital study showed that patients with a view of trees",
         options: [
-          "They help workers focus better by removing distractions.",
-          "They cause people to feel more stressed and distracted.",
-          "They make people want to spend more time outdoors.",
-          "They reduce the cost of heating and lighting."
+          "recovered more quickly.",
+          "needed more medication.",
+          "had fewer visitors.",
+          "had more serious operations."
         ],
-        answer: 1,
-        explanation: "They have been linked to 'increased anxiety and poor concentration'."
+        answer: 0,
+        explanation: "They 'needed less pain medication and were discharged sooner'."
       },
       {
         id: "p5_s12_q4",
-        question: "What change in architectural philosophy is the writer advocating?",
+        question: "According to the fourth paragraph, why have long corridors in housing blocks been criticised?",
         options: [
-          "Buildings should be designed primarily to look impressive.",
-          "Architects should prioritize human psychological needs over pure utility.",
-          "We should stop building large office blocks in cities.",
-          "All new buildings should be made entirely of natural materials."
+          "They are dangerous at night.",
+          "They make buildings more expensive.",
+          "They do not provide places where neighbours can meet.",
+          "They are difficult to keep clean."
         ],
-        answer: 1,
-        explanation: "Architects are urged 'to design spaces with human psychology at the forefront' rather than for capacity or prestige."
+        answer: 2,
+        explanation: "They 'offer no natural places for neighbours to meet', weakening the sense of community."
       },
       {
         id: "p5_s12_q5",
-        question: "What does the phrase 'burgeoning field' in the first paragraph suggest about neuroarchitecture?",
+        question: "What argument do critics of 'hostile architecture' make?",
         options: [
-          "It is a declining area of study.",
-          "It is a rapidly growing and developing discipline.",
-          "It has existed for centuries without changing.",
-          "It is only studied by a few isolated experts."
+          "It makes public spaces less pleasant for many different people.",
+          "It is too expensive to install.",
+          "It does not make public spaces any safer.",
+          "It is mainly used in wealthy areas."
         ],
-        answer: 1,
-        explanation: "'Burgeoning' means beginning to grow or increase rapidly; flourishing."
+        answer: 0,
+        explanation: "It makes 'cities less welcoming for everyone – including the elderly and parents with small children'."
       },
       {
         id: "p5_s12_q6",
-        question: "Why are 'wooden textures' mentioned in the second paragraph?",
+        question: "What does the writer suggest in the final paragraph?",
         options: [
-          "As an example of a natural element that can lower stress.",
-          "Because they are the cheapest building material available.",
-          "To show how old-fashioned architecture was superior.",
-          "Because they reflect harsh fluorescent lighting better."
+          "Architects have only recently realised that buildings affect people.",
+          "Design decisions inevitably influence the way people behave.",
+          "Buildings should be judged mainly by their appearance.",
+          "The research on architecture is unlikely to develop further."
         ],
-        answer: 0,
-        explanation: "They are listed alongside abundant daylight and indoor plants as 'natural elements' that 'can significantly lower heart rates and reduce stress'."
+        answer: 1,
+        explanation: "'Buildings are never neutral. Every design decision... carries assumptions... and those assumptions shape behaviour.' Architects 'have always known this intuitively'."
       }
     ]
   }
