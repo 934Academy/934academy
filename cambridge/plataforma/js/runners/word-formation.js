@@ -83,10 +83,14 @@ function renderExercise(exercises) {
   });
 }
 
+// Una respuesta puede tener variantes separadas por "/" (p. ej. SOCIALISING/SOCIALIZING)
+const accepted = (q) => q.answer.split('/').map(a => a.trim().toUpperCase());
+const isCorrect = (q, user) => accepted(q).includes((user || '').trim().toUpperCase());
+
 async function finishQuiz(exercises, save = true) {
   let correct = 0;
   exercise.questions.forEach(q => {
-    if ((answers[q.id] || '').toUpperCase() === q.answer.toUpperCase()) correct++;
+    if (isCorrect(q, answers[q.id])) correct++;
   });
   const total = exercise.questions.length;
   const pct   = Math.round((correct / total) * 100);
@@ -145,7 +149,7 @@ function showReview(exercises) {
   exercise.questions.forEach((q, i) => {
     const num     = i + 17;
     const userAns = (answers[q.id] || '').toUpperCase();
-    const ok      = userAns === q.answer.toUpperCase();
+    const ok      = isCorrect(q, userAns);
     const div     = document.createElement('div');
     div.className = 'card';
     div.style.borderLeft = `4px solid ${ok ? '#22c55e' : '#ef4444'}`;
@@ -154,7 +158,7 @@ function showReview(exercises) {
         Gap ${num}: ${ok ? '✅ Correct' : '❌ Incorrect'}
       </div>
       <p><strong>Your answer:</strong> ${userAns || '<em>Not answered</em>'}</p>
-      <p><strong>Correct:</strong> <span style="color:#22c55e;font-weight:600">${q.answer}</span></p>
+      <p><strong>Correct:</strong> <span style="color:#22c55e;font-weight:600">${accepted(q).join(' / ')}</span></p>
       <p style="border-top:1px solid var(--color-border);padding-top:.75rem;margin-top:.75rem">
         <strong>Explanation:</strong> ${q.explanation}
       </p>

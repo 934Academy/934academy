@@ -56,14 +56,17 @@ function renderExercise(exercises) {
 
   document.getElementById('btn-sel').addEventListener('click', () => renderSelector(exercises));
   document.getElementById('btn-check').addEventListener('click', () => {
-    exercise.questions.forEach(q => { answers[q.id] = document.getElementById(`q_${q.id}`).value.trim().toLowerCase(); });
+    exercise.questions.forEach(q => { answers[q.id] = document.getElementById(`q_${q.id}`).value.trim().toLowerCase().replace(/\s+/g, ' '); });
     finishQuiz(exercises);
   });
 }
 
+// Variantes aceptadas separadas por "/" (p. ej. "safari truck/truck")
+const accepted = (q) => q.answer.split('/').map(a => a.trim().toLowerCase());
+
 async function finishQuiz(exercises, save = true) {
   let correct = 0;
-  exercise.questions.forEach(q => { if (answers[q.id] === q.answer.toLowerCase()) correct++; });
+  exercise.questions.forEach(q => { if (accepted(q).includes(answers[q.id])) correct++; });
   const total = exercise.questions.length;
   const pct = Math.round((correct / total) * 100);
   const color = pct >= 75 ? '#22c55e' : pct >= 50 ? '#f59e0b' : '#ef4444';
@@ -94,12 +97,12 @@ function showReview(exercises) {
   
   exercise.questions.forEach((q, i) => {
     const sel = answers[q.id];
-    const ok = sel === q.answer.toLowerCase();
+    const ok = accepted(q).includes(sel);
     reviewHtml += `
       <div class="card" style="border-left: 4px solid ${ok ? '#22c55e' : '#ef4444'}">
         <p style="font-weight:bold">Question ${i + 7}</p>
         <p><strong>Your answer:</strong> ${sel ? sel : '<em>Not answered</em>'}</p>
-        <p><strong>Correct answer:</strong> <span style="color:#22c55e;font-weight:600">${q.answer}</span></p>
+        <p><strong>Correct answer:</strong> <span style="color:#22c55e;font-weight:600">${accepted(q).join(' / ')}</span></p>
         <p style="border-top:1px solid var(--color-border);padding-top:.75rem;margin-top:.75rem;font-size:0.9rem;">
           <strong>Explanation:</strong> ${q.explanation}
         </p>
