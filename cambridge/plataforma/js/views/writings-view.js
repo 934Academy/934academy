@@ -3,7 +3,7 @@
 //   · Alumno:    "Mis writings" (lista) + detalle con el feedback
 //   · Teacher: "Corregir writings" (lista con filtros) + detalle con rúbrica
 // ════════════════════════════════════════════════════════════
-import { listWritings, getWriting, reviewWriting, countPendingWritings, totalScore, RUBRIC } from '../writings.js';
+import { listWritings, getWriting, reviewWriting, countPendingWritings, totalScore, rubricFor, maxScore, RUBRIC } from '../writings.js';
 import { getAllProfiles } from '../auth.js';
 import { getGroups } from '../groups.js';
 import { navigate } from '../router.js';
@@ -20,7 +20,7 @@ function statusBadge(w) {
 
 function scoreCell(w) {
   const total = totalScore(w);
-  return total === null ? '<span style="color:var(--color-text-faint)">—</span>' : `<strong>${total}</strong>/20`;
+  return total === null ? '<span style="color:var(--color-text-faint)">—</span>' : `<strong>${total}</strong>/${maxScore(w.level)}`;
 }
 
 const loading = '<p style="color:var(--color-text-muted)">Cargando...</p>';
@@ -234,12 +234,12 @@ function feedbackHtml(w, reviewer) {
     ${total === null ? '' : `
     <div class="card">
       <div class="card-title">📐 Nota</div>
-      ${RUBRIC.map(r => `
+      ${rubricFor(w.level).map(r => `
         <div class="rubric-row">
           <div><div class="rubric-label">${r.label}</div><div class="rubric-desc">${r.desc}</div></div>
           <span class="rubric-score">${w[r.key] ?? '—'}/5</span>
         </div>`).join('')}
-      <div class="rubric-total"><span>Total</span><strong>${total}/20</strong></div>
+      <div class="rubric-total"><span>Total</span><strong>${total}/${maxScore(w.level)}</strong></div>
     </div>`}`;
 }
 
@@ -252,12 +252,12 @@ function reviewFormHtml(w, reviewer) {
   return `
     <form class="card" id="review-form">
       <div class="card-title">📐 Rúbrica (0–5)</div>
-      ${RUBRIC.map(r => `
+      ${rubricFor(w.level).map(r => `
         <div class="rubric-row">
           <div><div class="rubric-label">${r.label}</div><div class="rubric-desc">${r.desc}</div></div>
           <select class="form-select" name="${r.key}" aria-label="${r.label}">${options(w[r.key])}</select>
         </div>`).join('')}
-      <div class="rubric-total"><span>Total</span><strong id="review-total">–/20</strong></div>
+      <div class="rubric-total"><span>Total</span><strong id="review-total">–/${maxScore(w.level)}</strong></div>
 
       <div class="form-field" style="margin-top:var(--space-6)">
         <label class="form-label" for="review-feedback">💬 Feedback para el alumno</label>
@@ -295,7 +295,7 @@ function bindReviewForm(w, { textEl, listEl, wrapEl }) {
   const useDraft = draft && (!w.reviewed_at || draft.savedAt > new Date(w.reviewed_at).getTime());
   if (useDraft) {
     form.elements.feedback.value = draft.feedback ?? form.elements.feedback.value;
-    RUBRIC.forEach(r => { if (draft.scores?.[r.key] !== undefined) form.elements[r.key].value = draft.scores[r.key] ?? ''; });
+    rubricFor(w.level).forEach(r => { if (draft.scores?.[r.key] !== undefined) form.elements[r.key].value = draft.scores[r.key] ?? ''; });
     const note = document.createElement('div');
     note.className = 'insight insight-warn';
     note.innerHTML = '📝 Se ha recuperado una corrección que no llegaste a guardar. <button type="button" class="btn btn-ghost btn-sm">Descartar borrador</button>';
@@ -305,9 +305,10 @@ function bindReviewForm(w, { textEl, listEl, wrapEl }) {
     clearDraft(w.id);
   }
 
+  // Los criterios que no se puntúan en este nivel se guardan vacíos
   const readScores = () => Object.fromEntries(
     RUBRIC.map(r => {
-      const v = form.elements[r.key].value;
+      const v = form.elements[r.key]?.value ?? '';
       return [r.key, v === '' ? null : Number(v)];
     })
   );
@@ -324,7 +325,7 @@ function bindReviewForm(w, { textEl, listEl, wrapEl }) {
 
   const updateTotal = () => {
     const t = totalScore(readScores());
-    totalEl.textContent = t === null ? '–/20' : `${t}/20`;
+    totalEl.textContent = `${t ?? '–'}/${maxScore(w.level)}`;
   };
   form.addEventListener('change', () => { updateTotal(); saveDraft(); });
   form.elements.feedback.addEventListener('input', saveDraft);

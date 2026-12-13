@@ -17,7 +17,7 @@ function renderSelector(exercises) {
   const c = document.getElementById('ejercicio-content');
   c.innerHTML = `
     <div class="page-header">
-      <h1 class="page-title">Part 8 — Multiple Matching</h1>
+      <h1 class="page-title">Part ${_part.replace('part', '')} — Multiple Matching</h1>
       <p class="page-subtitle">${exercises.length} exercises available</p>
     </div>
     <div class="skill-grid">
@@ -44,7 +44,7 @@ function renderExercise(exercises) {
   const c = document.getElementById('ejercicio-content');
   c.innerHTML = `
     <div class="page-header">
-      <h1 class="page-title">Part 8 — ${exercise.title}</h1>
+      <h1 class="page-title">Part ${_part.replace('part', '')} — ${exercise.title}</h1>
       <p class="page-subtitle">Read the texts and answer the questions</p>
     </div>
     <div class="card" style="margin-bottom:1.5rem">
@@ -67,13 +67,13 @@ function renderExercise(exercises) {
     const div = document.createElement('div');
     div.className = 'card';
     div.innerHTML = `
-      <div class="card-title">Question ${i + 1}</div>
+      <div class="card-title">Question ${i + (exercise.first_question || 1)}</div>
       <p style="margin-bottom:.75rem"><strong>${q.question}</strong></p>
       <div style="display:flex;flex-wrap:wrap;gap:.75rem">
         ${exercise.texts.map(t => `
           <label style="display:flex;gap:.5rem;cursor:pointer">
             <input type="radio" name="q_${q.id}" value="${t.id}" ${answers[q.id] === t.id ? 'checked' : ''}>
-            <span>${t.id}</span>
+            <span>${t.name || t.id}</span>
           </label>
         `).join('')}
       </div>
@@ -172,7 +172,7 @@ function showReview(exercises) {
 
     div.innerHTML = `
       <div class="card-title" style="color:${ok ? '#22c55e' : '#ef4444'}">
-        Question ${i + 1}: ${ok ? '✅ Correct' : '❌ Incorrect'}
+        Question ${i + (exercise.first_question || 1)}: ${ok ? '✅ Correct' : '❌ Incorrect'}
       </div>
       
       <p style="margin-bottom: 0.5rem"><strong>${q.question}</strong></p>
@@ -180,7 +180,7 @@ function showReview(exercises) {
       <p style="margin-top: 0.5rem;">
         <strong>Your answer:</strong> 
         ${sel 
-          ? `<span style="background: var(--color-border); padding: 2px 6px; border-radius:4px;">Text ${sel}</span><br><em style="color: grey; display: block; margin-top: 4px;">"${userText.content}"</em>` 
+          ? `<span style="background: var(--color-border); padding: 2px 6px; border-radius:4px;">${userText.name || `Text ${sel}`}</span><br><em style="color: grey; display: block; margin-top: 4px;">"${userText.content}"</em>` 
           : '<em>Not answered</em>'
         }
       </p>
@@ -188,7 +188,7 @@ function showReview(exercises) {
       <p style="margin-top: 0.5rem;">
         <strong>Correct:</strong> 
         <span style="color:#22c55e;font-weight:600">
-          <span style="background: #22c55e; color: white; padding: 2px 6px; border-radius:4px;">Text ${q.answer}</span>
+          <span style="background: #22c55e; color: white; padding: 2px 6px; border-radius:4px;">${correctText.name || `Text ${q.answer}`}</span>
         </span><br>
         <em style="color: grey; display: block; margin-top: 4px;">"${correctText.content}"</em>
       </p>

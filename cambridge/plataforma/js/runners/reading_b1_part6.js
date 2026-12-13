@@ -17,7 +17,7 @@ function renderSelector(exercises) {
   const c = document.getElementById('ejercicio-content');
   c.innerHTML = `
     <div class="page-header">
-      <h1 class="page-title">Part 6 — Open Cloze Text</h1>
+      <h1 class="page-title">Part ${_part.replace('part', '')} — Open Cloze Text</h1>
       <p class="page-subtitle">${exercises.length} exercises available</p>
     </div>
     <div class="skill-grid">
@@ -78,7 +78,7 @@ function renderExercise(exercises) {
   const c = document.getElementById('ejercicio-content');
   c.innerHTML = `
     <div class="page-header">
-      <h1 class="page-title">Part 6 — ${exercise.title}</h1>
+      <h1 class="page-title">Part ${_part.replace('part', '')} — ${exercise.title}</h1>
       <p class="page-subtitle">Write a single word in each gap</p>
     </div>
     <div class="card" style="line-height:2.4; margin-bottom:1.5rem">${buildGappedText()}</div>

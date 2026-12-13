@@ -1,4 +1,8 @@
 import { saveResult } from '../auth.js';
+import { audioscript } from './audioscript.js';
+
+// Para comparar: sin mayúsculas, espacios de más, símbolo £ ni punto final
+const clean = (t) => String(t || '').toLowerCase().replace(/[’`´]/g, "'").replace(/£/g, '').replace(/\s+/g, ' ').trim().replace(/\.$/, '');
 
 let exercise = null;
 let answers = {};
@@ -108,8 +112,8 @@ async function finishQuiz(exercises) {
 
   // Lógica de validación (compara el texto en minúsculas)
   exercise.questions.forEach(q => {
-    const uAns = (answers[q.id] || '').toLowerCase();
-    const validAnswers = q.answers.map(a => a.toLowerCase());
+    const uAns = clean(answers[q.id]);
+    const validAnswers = q.answers.map(clean);
     
     if (validAnswers.includes(uAns)) {
       correct++;
@@ -136,14 +140,14 @@ async function finishQuiz(exercises) {
       <div class="stat-card"><div class="stat-label">Correct</div><div class="stat-value">${correct} / ${total}</div></div>
       <div class="stat-card"><div class="stat-label">Score</div><div class="stat-value" style="color:${color}">${pct}%</div></div>
     </div>
-    
+    ${audioscript(exercise.script)}
     <div style="display:flex;flex-direction:column;gap:1.5rem;margin-top:2rem">
   `;
 
   // Renderizamos las correcciones
   exercise.questions.forEach((q) => {
-    const uAns = (answers[q.id] || '').toLowerCase();
-    const validAnswers = q.answers.map(a => a.toLowerCase());
+    const uAns = clean(answers[q.id]);
+    const validAnswers = q.answers.map(clean);
     const isCorrect = validAnswers.includes(uAns);
     const statusColor = isCorrect ? '#22c55e' : '#ef4444'; 
     const displayUserAnswer = answers[q.id] || '(empty)';

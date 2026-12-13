@@ -19,7 +19,7 @@ function renderSelector(exercises) {
   const c = document.getElementById('ejercicio-content');
   c.innerHTML = `
     <div class="page-header">
-      <h1 class="page-title">Part 5 — Multiple Choice Cloze</h1>
+      <h1 class="page-title">Part ${_part.replace('part', '')} — Multiple Choice Cloze</h1>
       <p class="page-subtitle">${exercises.length} exercises available</p>
     </div>
     <div class="skill-grid">
@@ -46,24 +46,24 @@ function renderSelector(exercises) {
 function renderQuestion(exercises) {
   const c       = document.getElementById('ejercicio-content');
   const q       = exercise.questions[questionIndex];
-  const num     = questionIndex + 21;
+  const num     = questionIndex + (exercise.first_question || 21); // 21 en B1, 19 en A2
   // Los datos usan "(21)___" o "(21) ___", con o sin espacio
   const marker  = new RegExp(`\\(${num}\\)\\s*_+`);
   const highlight = `<span style="color:var(--color-primary);font-weight:700">(${num}) ____</span>`;
   const text    = exercise.reading_text
-    .replace(/<\/?(?:h2|p)>/g, '')
+    .replace(/<h2>.*?<\/h2>/, '') // el título ya está en la cabecera
     .replace(marker, highlight);
 
   c.innerHTML = `
     <div class="page-header">
-      <h1 class="page-title">Part 5 — ${exercise.title}</h1>
+      <h1 class="page-title">Part ${_part.replace('part', '')} — ${exercise.title}</h1>
       <p class="page-subtitle">Question ${questionIndex + 1} of ${exercise.questions.length}</p>
     </div>
     <div class="card" style="margin-bottom:1.5rem;line-height:1.8">
-      <p style="text-align:left">${text}</p>
+      <div style="text-align:left">${text}</div>
     </div>
     <div class="card">
-      <div class="card-title">Choose the best word for the gap ${questionIndex + 21}:</div>
+      <div class="card-title">Choose the best word for the gap ${num}:</div>
       <div id="opts" style="display:flex;flex-direction:column;gap:0.75rem;margin-top:1rem"></div>
       <div style="display:flex;gap:1rem;margin-top:1.5rem;flex-wrap:wrap">
         <button class="btn" id="btn-sel">← Selector</button>

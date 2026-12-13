@@ -5,7 +5,7 @@ import { navigate } from './router.js';
 import { initSidebar, setUserUI, closeSidebar, escapeHtml, formatDate } from './ui.js';
 import { renderMyWritings, renderWritingsList, renderWritingDetail, refreshPendingBadge } from './views/writings-view.js';
 import { renderGroups, renderUsers, setAdminUser } from './views/admin-view.js';
-import { PartS, SKILL_NAMES } from './exam-structure.js';
+import { PartS, SKILL_NAMES, hasUseOfEnglish } from './exam-structure.js';
 
 // Runners
 import { initMultipleChoice }          from './runners/multiple-choice.js';
@@ -41,6 +41,7 @@ import { initListeningC1Part1 } from './runners/listening_c1_p1.js';
 import { initListeningC1Part2 } from './runners/listening_c1_p2.js';
 import { initListeningC1Part3 } from './runners/listening_c1_p3.js';
 import { initListeningC1Part4 } from './runners/listening_c1_p4.js';
+import { initListeningA2Part5 } from './runners/listening_a2_p5.js';
 
 
 
@@ -86,6 +87,19 @@ import { EXERCISES_B1_LISTENING_P1 } from './data/B1/listening/part1.js';
 import { EXERCISES_B1_LISTENING_P2 } from './data/B1/listening/part2.js';
 import { EXERCISES_B1_LISTENING_P3 } from './data/B1/listening/part3.js';
 import { EXERCISES_B1_LISTENING_P4 } from './data/B1/listening/part4.js';
+
+// Datos A2
+import { EXERCISES_A2_READING_P1 } from './data/A2/reading/part1.js';
+import { EXERCISES_A2_READING_P2 } from './data/A2/reading/part2.js';
+import { EXERCISES_A2_READING_P3 } from './data/A2/reading/part3.js';
+import { EXERCISES_A2_READING_P4 } from './data/A2/reading/part4.js';
+import { EXERCISES_A2_READING_P5 } from './data/A2/reading/part5.js';
+import { WRITING_PROMPTS_A2 }       from './data/A2/writing/prompts.js';
+import { EXERCISES_A2_LISTENING_P1 } from './data/A2/listening/part1.js';
+import { EXERCISES_A2_LISTENING_P2 } from './data/A2/listening/part2.js';
+import { EXERCISES_A2_LISTENING_P3 } from './data/A2/listening/part3.js';
+import { EXERCISES_A2_LISTENING_P4 } from './data/A2/listening/part4.js';
+import { EXERCISES_A2_LISTENING_P5 } from './data/A2/listening/part5.js';
 
 const DATA = {
   C1: {
@@ -146,7 +160,23 @@ const DATA = {
       part4: EXERCISES_B1_LISTENING_P4
     }
   },
-  
+  A2: {
+    'reading': {
+      part1: EXERCISES_A2_READING_P1,
+      part2: EXERCISES_A2_READING_P2,
+      part3: EXERCISES_A2_READING_P3,
+      part4: EXERCISES_A2_READING_P4,
+      part5: EXERCISES_A2_READING_P5,
+    },
+    'writing': { prompts: WRITING_PROMPTS_A2 },
+    'listening': {
+      part1: EXERCISES_A2_LISTENING_P1,
+      part2: EXERCISES_A2_LISTENING_P2,
+      part3: EXERCISES_A2_LISTENING_P3,
+      part4: EXERCISES_A2_LISTENING_P4,
+      part5: EXERCISES_A2_LISTENING_P5,
+    }
+  },
 };
 
 let currentUser = null;
@@ -222,11 +252,9 @@ const canOpen = (pageId) => !PAGE_ROLES[pageId] || PAGE_ROLES[pageId].includes(c
 // SIDEBAR SEGÚN NIVEL
 // ════════════════════════════════════════════════════════════
 function updateSidebarForLevel() {
-  const isB1 = practiceLevel() === 'B1';
   const uoeItem = document.querySelector('.nav-item[data-skill="use-of-english"]');
   if (uoeItem) {
-    // Si es B1, lo ocultamos. Si es B2 o C1, lo mostramos.
-    uoeItem.style.display = isB1 ? 'none' : '';
+    uoeItem.style.display = hasUseOfEnglish(practiceLevel()) ? '' : 'none';
   }
 }
 
@@ -276,7 +304,7 @@ document.addEventListener('navigate', async ({ detail }) => {
 // Nivel con el que se practica: el del alumno. Teachers y admin no tienen
 // nivel, así que ven B2 para poder revisar los ejercicios.
 // Teachers y admin eligen en Inicio qué nivel quieren ver (se recuerda en su navegador).
-const PREVIEW_LEVELS = ['B1', 'B2', 'C1'];
+const PREVIEW_LEVELS = ['A2', 'B1', 'B2', 'C1'];
 function previewLevel() {
   let saved = null;
   try { saved = localStorage.getItem('previewLevel'); } catch {}
@@ -317,7 +345,6 @@ function renderDashboard() {
 // Tarjetas de destrezas (alumno: su nivel · teacher/admin: el nivel elegido)
 function renderSkillGrid() {
   const level = practiceLevel();
-  const isB1  = level === 'B1';
   if (!hasContent(level)) {
     document.getElementById('skill-grid').innerHTML = comingSoonHtml(level);
     return;
@@ -327,8 +354,7 @@ function renderSkillGrid() {
   // Creamos el array de destrezas vacío para armarlo dinámicamente
   const skills = [];
 
-  // Si NO es B1 (es decir, es B2 o C1), añadimos la tarjeta de Use of English al inicio
-  if (!isB1) {
+  if (hasUseOfEnglish(level)) {
     skills.push({ id: 'use-of-english', icon: '🔤', name: 'Use of English', desc: 'Grammar and vocabulary practice', available: true });
   }
 
@@ -375,7 +401,7 @@ function renderDestreza(params = {}) {
         <div class="skill-card" onclick="navigate('ejercicio', {skill:'writing'})">
           <div class="skill-icon">📝</div>
           <div class="skill-name">Writing Practice</div>
-          <div class="skill-desc">Essay, Article, Review, Report, Letter & Email</div>
+          <div class="skill-desc">${DATA[level].writing.prompts.map(t => t.type).join(', ')}</div>
           <div class="skill-arrow">Start →</div>
         </div>
       </div>
@@ -529,6 +555,26 @@ function launchExercise(params = {}) {
     if (part === 'part2') initListeningB1Part2(exercises, skill, part);
     if (part === 'part3') initListeningB1Part3(exercises, skill, part);
     if (part === 'part4') initListeningB1Part4(exercises, skill, part);
+    return;
+  }
+
+  // ── A2 Reading (mismos runners que otros niveles con el mismo tipo de tarea) ──
+  if (level === 'A2' && skill === 'reading') {
+    if (part === 'part1') initReadingB1Part1(exercises, skill, part);
+    if (part === 'part2') initReadingC1Part8(exercises, skill, part);
+    if (part === 'part3') initReadingMultipleChoice(exercises, skill, part);
+    if (part === 'part4') initReadingB1Part5(exercises, skill, part);
+    if (part === 'part5') initReadingOpenCloze(exercises, skill, part);
+    return;
+  }
+
+  // ── A2 Listening ──
+  if (level === 'A2' && skill === 'listening') {
+    if (part === 'part1') initListeningB1Part1(exercises, skill, part);
+    if (part === 'part2') initListeningB1Part3(exercises, skill, part);
+    if (part === 'part3') initListeningB1Part4(exercises, skill, part);
+    if (part === 'part4') initListeningB1Part4(exercises, skill, part);
+    if (part === 'part5') initListeningA2Part5(exercises, skill, part);
     return;
   }
 }

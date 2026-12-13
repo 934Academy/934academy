@@ -1,5 +1,6 @@
 import { submitWriting } from '../writings.js';
 import { showToast } from '../ui.js';
+import { rubricFor, maxScore } from '../rubric.js';
 
 let _skill = '';
 let _part  = '';
@@ -76,10 +77,15 @@ function renderWritingTask(allPrompts, type, prompt) {
   else if (_level === 'B1') { minWords = 100; maxWords = 120; }
 
   // Extraemos automáticamente los números del texto del prompt (ej. "Write 220-260 words")
+  // En A2 solo hay mínimo: "Write 25 words or more"
+  const minimumMatch = prompt.task.match(/(\d+)\s*words or more/i);
   const rangeMatch = prompt.task.match(/(\d+)[\s\-–]+(\d+)\s*words/i);
   const exactMatch = prompt.task.match(/about\s*(\d+)\s*words/i) || prompt.task.match(/(\d+)\s*words/i);
 
-  if (rangeMatch) {
+  if (minimumMatch) {
+    minWords = parseInt(minimumMatch[1], 10);
+    maxWords = Infinity;
+  } else if (rangeMatch) {
     minWords = parseInt(rangeMatch[1], 10);
     maxWords = parseInt(rangeMatch[2], 10);
   } else if (exactMatch) {
@@ -87,15 +93,25 @@ function renderWritingTask(allPrompts, type, prompt) {
     maxWords = minWords + 30; // Margen superior si solo dan un número
   }
 
+  const wordsLabel = maxWords === Infinity ? `${minWords} words or more` : `${minWords}–${maxWords} words`;
+
   const c = document.getElementById('ejercicio-content');
   c.innerHTML = `
     <div class="page-header">
       <h1 class="page-title">${type.icon} ${prompt.title}</h1>
-      <p class="page-subtitle">${type.type} — ${minWords}–${maxWords} words</p>
+      <p class="page-subtitle">${type.type} — ${wordsLabel}</p>
     </div>
     <div class="card" style="margin-bottom:1.5rem">
       <div class="card-title">📋 Prompt</div>
       <p style="white-space:pre-line;line-height:1.8">${prompt.task}</p>
+      ${prompt.images ? `
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:.75rem;margin-top:1rem">
+          ${prompt.images.map((img, i) => `
+            <figure style="margin:0;text-align:center">
+              <img src="${img.src}" alt="${img.alt}" style="width:100%;display:block;border-radius:8px;border:2px solid var(--color-border)"/>
+              <figcaption style="margin-top:.25rem;font-weight:600">${i + 1}</figcaption>
+            </figure>`).join('')}
+        </div>` : ''}
     </div>
     <div class="card" style="margin-bottom:1.5rem">
       <div class="card-title">💡 Tips</div>
@@ -105,7 +121,7 @@ function renderWritingTask(allPrompts, type, prompt) {
     </div>
     <div class="card" style="margin-bottom:1.5rem">
       <div class="card-title">✍️ Your Answer</div>
-      <textarea id="writing-input" placeholder="Write your text here (${minWords}–${maxWords} words)..."
+      <textarea id="writing-input" placeholder="Write your text here (${wordsLabel})..."
         style="width:100%;min-height:220px;padding:1rem;border-radius:8px;
         border:2px solid var(--color-border);background:var(--color-surface);
         color:var(--color-text);font-size:1rem;line-height:1.7;resize:vertical;
@@ -139,7 +155,7 @@ function renderWritingTask(allPrompts, type, prompt) {
       wcStatus.textContent = `(${words - maxWords} words above the maximum)`;
       wcStatus.style.color = '#f59e0b';
     } else {
-      wcStatus.textContent = '✓ Within the limit';
+      wcStatus.textContent = maxWords === Infinity ? '✓ Enough words' : '✓ Within the limit';
       wcStatus.style.color = '#22c55e';
     }
   });
@@ -169,7 +185,8 @@ function renderWritingTask(allPrompts, type, prompt) {
         taskType:    type.type,
         promptId:    prompt.id,
         promptTitle: prompt.title,
-        promptText:  prompt.task,
+        // Los dibujos no se guardan: su descripción va con el enunciado para quien corrige
+        promptText:  prompt.task + (prompt.images ? `\n\nPictures:\n${prompt.images.map((img, i) => `${i + 1}. ${img.alt}`).join('\n')}` : ''),
         content,
       });
       showToast('Writing sent to your teacher ✓');
@@ -191,7 +208,7 @@ function renderWritingTask(allPrompts, type, prompt) {
         <div style="display:flex;flex-direction:column;gap:1rem;margin-top:1rem">
           ${[
             { label: 'Content', desc: 'Have you answered the prompt? Do you cover all the requested points? Is it relevant and well-developed?' },
-            { label: 'Communicative Achievement', desc: 'Is the register appropriate (formal/informal)? Does it impact the reader? Is it suitable for the type of text?' },
+            ...(rubricFor(_level).some(r => r.key === 'score_communicative') ? [{ label: 'Communicative Achievement', desc: 'Is the register appropriate (formal/informal)? Does it impact the reader? Is it suitable for the type of text?' }] : []),
             { label: 'Organisation', desc: 'Is there an introduction, development, and conclusion? Do you use connectors? Is the structure clear and logical?' },
             { label: 'Language', desc: 'Are you using varied and precise vocabulary? Is the grammar correct? Is there diversity in the structures?' },
           ].map(r => `
@@ -203,7 +220,7 @@ function renderWritingTask(allPrompts, type, prompt) {
           `).join('')}
         </div>
         <p style="margin-top:1rem;font-size:.85rem;color:var(--color-text-muted)">
-          Each criterion is scored from 0 to 5. The maximum grade is 20 points.
+          Each criterion is scored from 0 to 5. The maximum grade is ${maxScore(_level)} points.
         </p>
       </div>
     `;

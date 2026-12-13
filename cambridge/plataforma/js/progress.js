@@ -3,7 +3,7 @@
 // Un "resultado" es { user_id, exam, part, score, completed_at }:
 //   exam = destreza ('reading'…), part = nº de parte, score = % de aciertos
 // ════════════════════════════════════════════════════════════
-import { totalScore } from './rubric.js';
+import { scoreOn20 } from './rubric.js';
 
 const avg = (nums) => nums.length ? Math.round(nums.reduce((a, b) => a + b, 0) / nums.length) : null;
 
@@ -80,7 +80,7 @@ export function partsRanking(summary, minAttempts = 2) {
 // Writings: enviados, corregidos, pendientes y media sobre 20
 export function writingSummary(writings) {
   const reviewed = writings.filter(w => w.status === 'reviewed');
-  const totals   = reviewed.map(totalScore).filter(t => t !== null);
+  const totals   = reviewed.map(scoreOn20).filter(t => t !== null);
   return {
     sent:     writings.length,
     reviewed: reviewed.length,

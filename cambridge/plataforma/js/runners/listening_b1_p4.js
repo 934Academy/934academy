@@ -1,4 +1,5 @@
 import { saveResult } from '../auth.js';
+import { audioscript } from './audioscript.js';
 
 let exercise = null;
 let answers = {};
@@ -79,7 +80,7 @@ function renderExercise(exercises) {
     div.className = 'card';
 
     div.innerHTML = `
-      <div class="card-title">Question ${i + 20}</div>
+      <div class="card-title">Question ${i + (exercise.first_question || 20)}</div>
       ${q.context ? `<p style="font-style: italic; color: var(--color-text-muted); margin-bottom: 0.5rem;">${q.context}</p>` : ''}
       <p style="font-weight: 600; margin-bottom: 1rem;">${q.question}</p>
 
@@ -150,7 +151,7 @@ async function finishQuiz(exercises) {
       <div class="stat-card"><div class="stat-label">Correct</div><div class="stat-value">${correct} / ${total}</div></div>
       <div class="stat-card"><div class="stat-label">Score</div><div class="stat-value" style="color:${color}">${pct}%</div></div>
     </div>
-    
+    ${audioscript(exercise.script)}
     <div style="display:flex;flex-direction:column;gap:1.5rem;margin-top:2rem">
   `;
 
@@ -163,7 +164,7 @@ async function finishQuiz(exercises) {
     html += `
       <div class="card" style="border-left: 4px solid ${statusColor}">
         <div class="card-title" style="color: ${statusColor}; display: flex; align-items: center; gap: 0.5rem;">
-          Question ${i + 20} <span>${isCorrect ? '✓' : '✗'}</span>
+          Question ${i + (exercise.first_question || 20)} <span>${isCorrect ? '✓' : '✗'}</span>
         </div>
         ${q.context ? `<p style="font-style: italic; color: var(--color-text-muted); margin-bottom: 0.5rem;">${q.context}</p>` : ''}
         <p style="font-weight: 600; margin-bottom:1rem">${q.question}</p>
@@ -201,6 +202,7 @@ async function finishQuiz(exercises) {
             <span style="color: var(--color-text-muted);">${q.explanation}</span>
           </div>
         ` : ''}
+        ${audioscript(q.script)}
       </div>
     `;
   });

@@ -59,7 +59,26 @@ export const PartS = {
       { id: 'part4', num: 'Part 4', name: 'Interview', desc: 'Listen to an interview and answer questions' }
     ],
   },
+  A2: {
+    'reading': [
+      { id: 'part1', num: 'Part 1', name: 'Short Texts',           desc: 'Read six signs, notices and messages and choose the correct option' },
+      { id: 'part2', num: 'Part 2', name: 'Matching',              desc: 'Read three short texts and match them with seven questions' },
+      { id: 'part3', num: 'Part 3', name: 'Long Text',             desc: 'Read a long text and answer five multiple-choice questions' },
+      { id: 'part4', num: 'Part 4', name: 'Multiple Choice Cloze', desc: 'Choose the correct word for each gap in the text' },
+      { id: 'part5', num: 'Part 5', name: 'Open Cloze',            desc: 'Complete the gaps in a message with a single word' },
+    ],
+    'listening': [
+      { id: 'part1', num: 'Part 1', name: 'Short Conversations',   desc: 'Listen to five short conversations and choose the correct picture' },
+      { id: 'part2', num: 'Part 2', name: 'Gap Fill',              desc: 'Listen to one person talking and complete five gaps' },
+      { id: 'part3', num: 'Part 3', name: 'Conversation',          desc: 'Listen to a conversation and answer five multiple-choice questions' },
+      { id: 'part4', num: 'Part 4', name: 'Short Recordings',      desc: 'Listen to five short recordings and choose the correct answer' },
+      { id: 'part5', num: 'Part 5', name: 'Matching',              desc: 'Listen to a conversation and match five items with eight options' },
+    ],
+  },
 };
+
+// En A1, A2 y B1 el examen no tiene Use of English
+export const hasUseOfEnglish = (level) => !['A1', 'A2', 'B1'].includes(level);
 
 export const SKILL_NAMES = {
   'use-of-english': 'Use of English',

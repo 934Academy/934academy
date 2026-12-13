@@ -6,9 +6,9 @@
 // ════════════════════════════════════════════════════════════
 import { getAllProfiles, getResultsForUsers } from '../auth.js';
 import { getGroups } from '../groups.js';
-import { listWritings, totalScore } from '../writings.js';
+import { listWritings, maxScore, totalScore } from '../writings.js';
 import { summarize, partsRanking, writingSummary, since, scoreClass, avgOf } from '../progress.js';
-import { SKILL_NAMES, SKILL_ORDER, partLabel } from '../exam-structure.js';
+import { SKILL_NAMES, SKILL_ORDER, hasUseOfEnglish, partLabel } from '../exam-structure.js';
 import { navigate } from '../router.js';
 import { escapeHtml, formatDate, lastSeenBadge } from '../ui.js';
 
@@ -16,8 +16,8 @@ const EXERCISE_SKILLS = SKILL_ORDER.filter(s => s !== 'writing');
 const loading  = '<p style="color:var(--color-text-muted)">Cargando...</p>';
 const errorBox = (err) => `<div class="alert alert-error visible">${escapeHtml(err.message)}</div>`;
 
-// B1 no tiene Use of English
-const skillsForLevel = (level) => EXERCISE_SKILLS.filter(s => !(level === 'B1' && s === 'use-of-english'));
+// Solo las destrezas que tiene el examen de ese nivel
+const skillsForLevel = (level) => EXERCISE_SKILLS.filter(s => s !== 'use-of-english' || hasUseOfEnglish(level));
 
 function pill(pct, extra = '') {
   if (pct === null || pct === undefined) return '<span class="score-pill score-none">—</span>';
@@ -254,7 +254,7 @@ export async function renderStudentReport({ studentId, currentUser, containerId,
                   <td>${escapeHtml(w.task_type)} · ${escapeHtml(w.prompt_title)}</td>
                   <td>${w.word_count}</td>
                   <td>${w.status === 'reviewed' ? '<span class="badge badge-reviewed">Corregido</span>' : '<span class="badge badge-pending">Pendiente</span>'}</td>
-                  <td class="num">${t === null ? '—' : `<strong>${t}</strong>/20`}</td>
+                  <td class="num">${t === null ? '—' : `<strong>${t}</strong>/${maxScore(w.level)}`}</td>
                 </tr>`; }).join('')}
             </tbody>
           </table>

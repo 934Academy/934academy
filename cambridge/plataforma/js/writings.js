@@ -8,7 +8,7 @@ import { supabase } from './supabase.js';
 const LIST_FIELDS = 'id, student_id, level, task_type, prompt_title, word_count, status, submitted_at, reviewed_at, ' +
                     'score_content, score_communicative, score_organisation, score_language';
 
-export { RUBRIC, totalScore } from './rubric.js';
+export { RUBRIC, rubricFor, maxScore, totalScore } from './rubric.js';
 
 // ─────────────────────────────────────────────
 // ALUMNO: enviar writing

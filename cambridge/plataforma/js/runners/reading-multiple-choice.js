@@ -60,7 +60,7 @@ function renderExercise(exercises) {
     const div = document.createElement('div');
     div.className = 'card';
     div.innerHTML = `
-      <div class="card-title">Question ${i + 1}</div>
+      <div class="card-title">Question ${i + (exercise.first_question || 1)}</div>
       <p style="margin-bottom:.75rem">${q.text}</p>
       <div style="display:flex;flex-direction:column;gap:.5rem">
         ${q.options.map((opt, j) => `
@@ -154,7 +154,7 @@ function showReview(exercises) {
     div.style.borderLeft = `4px solid ${ok ? '#22c55e' : '#ef4444'}`;
     div.innerHTML = `
       <div class="card-title" style="color:${ok ? '#22c55e' : '#ef4444'}">
-        Question ${i + 1}: ${ok ? '✅ Correct' : '❌ Incorrect'}
+        Question ${i + (exercise.first_question || 1)}: ${ok ? '✅ Correct' : '❌ Incorrect'}
       </div>
       <p style="margin-bottom:.5rem">${q.text}</p>
       <p><strong>Your answer:</strong> ${userAns !== undefined ? `${String.fromCharCode(65 + userAns)}. ${q.options[userAns]}` : '<em>Not answered</em>'}</p>
