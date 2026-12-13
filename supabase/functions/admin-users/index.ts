@@ -111,7 +111,7 @@ Deno.serve(async (req) => {
     const { error: writingsError } = await admin.from('writings').delete().eq('student_id', userId);
     if (writingsError) return json({ error: writingsError.message }, 400);
 
-    // Si es profesora, sus grupos se quedan sin responsable (groups.teacher_id → null)
+    // Si es profesora, deja de figurar en sus grupos (group_teachers, en cascada)
 
     const { error: profileError } = await admin.from('profiles').delete().eq('id', userId);
     if (profileError) return json({ error: profileError.message }, 400);

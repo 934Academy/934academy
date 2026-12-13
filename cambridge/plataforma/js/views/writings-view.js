@@ -196,7 +196,7 @@ export async function renderWritingDetail(params, currentUser) {
           </details>
         </div>
         <div>
-          ${staff ? reviewFormHtml(w) : feedbackHtml(w, reviewer)}
+          ${staff ? reviewFormHtml(w, reviewer) : feedbackHtml(w, reviewer)}
         </div>
       </div>`;
 
@@ -244,7 +244,7 @@ function feedbackHtml(w, reviewer) {
 }
 
 // Teacher: formulario de corrección
-function reviewFormHtml(w) {
+function reviewFormHtml(w, reviewer) {
   const options = (value) => ['', 0, 1, 2, 3, 4, 5].map(n =>
     `<option value="${n}" ${value !== null && value !== undefined && String(value) === String(n) ? 'selected' : ''}>${n === '' ? '–' : n}</option>`
   ).join('');
@@ -267,7 +267,7 @@ function reviewFormHtml(w) {
       <button type="submit" class="btn btn-primary btn-full" style="margin-top:var(--space-4)">
         ${w.status === 'reviewed' ? 'Actualizar corrección' : 'Guardar corrección'}
       </button>
-      ${w.reviewed_at ? `<p style="font-size:var(--text-xs);color:var(--color-text-faint);margin-top:var(--space-2)">Última corrección: ${formatDate(w.reviewed_at)}</p>` : ''}
+      ${w.reviewed_at ? `<p style="font-size:var(--text-xs);color:var(--color-text-faint);margin-top:var(--space-2)">Última corrección: ${formatDate(w.reviewed_at)}${reviewer ? ` · ${escapeHtml(reviewer.full_name)}` : ''}</p>` : ''}
     </form>`;
 }
 
@@ -335,6 +335,14 @@ function bindReviewForm(w, { textEl, listEl, wrapEl }) {
     const btn = form.querySelector('button[type=submit]');
     btn.disabled = true;
     try {
+      // El grupo puede tener varias teachers: no pisar sin avisar lo que otra
+      // haya corregido mientras este writing estaba abierto
+      const latest = await getWriting(w.id);
+      if (latest.reviewed_at !== w.reviewed_at &&
+          !confirm('Otra persona ha guardado una corrección de este writing mientras lo tenías abierto. ¿Quieres sustituirla por la tuya?')) {
+        btn.disabled = false;
+        return;
+      }
       await reviewWriting(w.id, { feedback: form.elements.feedback.value, scores: readScores(), annotations: annotator.get() });
       clearDraft(w.id);
       showToast('Corrección guardada ✓');

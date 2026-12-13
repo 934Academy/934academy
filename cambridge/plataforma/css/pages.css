@@ -114,6 +114,7 @@
 }
 
 .admin-grid .full-width { grid-column: 1 / -1; }
+.admin-grid > * { min-width: 0; }   /* que la tabla no ensanche la página en el móvil */
 
 .form-row {
   display: grid;
@@ -161,7 +162,7 @@ body:not([data-role="admin"]) .admin-only { display: none !important; }
   text-align: center;
 }
 
-.form-row-3 { grid-template-columns: 2fr 1fr 1fr; }
+.form-row-2-1 { grid-template-columns: 2fr 1fr; }
 
 /* ══════════════════════════════
    WRITINGS
@@ -289,9 +290,35 @@ body:not([data-role="admin"]) .admin-only { display: none !important; }
 
 @media (max-width: 900px) {
   .writing-layout { grid-template-columns: 1fr; }
-  .form-row-3 { grid-template-columns: 1fr; }
+  .form-row-2-1 { grid-template-columns: 1fr; }
   .filter-bar .form-select { width: 100%; min-width: 0; }
 }
+
+/* Teachers de un grupo (uno o varios) */
+.teacher-chips, .check-pills { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.teacher-chip {
+  display: inline-flex; align-items: center; gap: 4px;
+  padding: 2px 4px 2px 12px; border-radius: var(--radius-full);
+  background: #e0f2f1; color: #00796b; font-size: var(--text-sm); font-weight: 600;
+}
+.teacher-chip button {
+  width: 24px; height: 24px; border: 0; border-radius: 50%; background: none;
+  color: inherit; font-size: 16px; line-height: 1; cursor: pointer;
+}
+.teacher-chip button:hover { background: rgba(0,121,107,.15); }
+.check-pill {
+  display: inline-flex; align-items: center; gap: var(--space-2);
+  padding: 6px 12px; border: 1px solid var(--color-border); border-radius: var(--radius-full);
+  font-size: var(--text-sm); cursor: pointer;
+}
+.check-pill:has(input:checked) { border-color: #00796b; background: #e0f2f1; color: #00796b; font-weight: 600; }
+.check-pill input { accent-color: #00796b; }
+
+/* Lista de usuarios: título + filtro */
+.form-hint { font-size: var(--text-xs); color: var(--color-text-muted); }
+.list-head { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: var(--space-3); margin-bottom: var(--space-4); }
+.list-filter { flex-direction: row; align-items: center; }
+.list-filter .form-select { width: auto; min-width: 220px; }
 
 /* Tabla de alumnos dentro de cada grupo */
 .group-students { width: 100%; border-collapse: collapse; font-size: var(--text-sm); }

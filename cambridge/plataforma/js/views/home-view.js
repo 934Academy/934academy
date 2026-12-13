@@ -31,7 +31,7 @@ export async function renderStaffHome(currentUser) {
   try {
     const [profiles, groups] = await Promise.all([getAllProfiles(), getGroups()]);
     const isAdmin  = currentUser.role === 'admin';
-    const myGroups = isAdmin ? groups : groups.filter(g => g.teacher_id === currentUser.id);
+    const myGroups = isAdmin ? groups : groups.filter(g => g.teacher_ids.includes(currentUser.id));
     const groupIds = new Set(myGroups.map(g => g.id));
     const students = profiles.filter(p => p.role === 'student' && (isAdmin || groupIds.has(p.group_id)));
     const byId     = new Map(profiles.map(p => [p.id, p]));
@@ -110,7 +110,7 @@ export async function renderStaffHome(currentUser) {
                   ${groupRows.map(r => `
                     <tr class="row-link" ${go('progreso', { groupId: r.g.id })}>
                       <td><strong>${escapeHtml(r.g.name)}</strong> ${r.g.level ? `<span class="badge badge-level">${escapeHtml(r.g.level)}</span>` : ''}
-                        ${isAdmin ? `<div class="group-username">${escapeHtml(byId.get(r.g.teacher_id)?.full_name || 'Sin teacher')}</div>` : ''}</td>
+                        ${isAdmin ? `<div class="group-username">${escapeHtml(r.g.teacher_ids.map(id => byId.get(id)?.full_name).filter(Boolean).join(', ') || 'Sin teacher')}</div>` : ''}</td>
                       <td class="num">${r.count}</td>
                       <td class="num">${r.active}/${r.count}</td>
                       <td class="num">${r.avg === null ? '<span class="muted">—</span>' : `<span class="score-pill ${scoreClass(r.avg)}">${r.avg}%</span>`}</td>

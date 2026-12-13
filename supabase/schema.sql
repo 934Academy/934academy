@@ -12,13 +12,15 @@
 --
 -- TABLAS
 --   · profiles : un perfil por cuenta de Auth.
---   · groups   : grupos de clase; cada grupo tiene una profesora.
+--   · groups   : grupos de clase.
+--   · group_teachers : qué profesoras lleva cada grupo (una o varias).
 --   · results  : notas de los ejercicios autocorregidos.
 --   · writings : textos que envían los alumnos + feedback de la profesora.
 --
 -- QUIÉN VE QUÉ (RLS)
---   · Alumno    → su perfil, su grupo, su profesora, sus resultados y writings.
---   · Profesora → sus grupos, los alumnos de sus grupos y sus resultados/writings.
+--   · Alumno    → su perfil, su grupo, sus profesoras, sus resultados y writings.
+--   · Profesora → sus grupos, las profesoras con las que los comparte,
+--                 los alumnos de sus grupos y sus resultados/writings.
 --   · Admin     → todo.
 --   · Crear/borrar cuentas: solo la Edge Function "admin-users".
 --   · Enviar y corregir writings: solo con las funciones submit_writing y
@@ -53,8 +55,17 @@ create table if not exists public.groups (
   id          uuid primary key default gen_random_uuid(),
   name        text not null check (char_length(btrim(name)) between 1 and 80),
   level       text check (level in ('A1', 'A2', 'B1', 'B2', 'C1')),
-  teacher_id  uuid references public.profiles(id) on delete set null,
+  teacher_id  uuid references public.profiles(id) on delete set null,  -- antiguo, sin uso: ver group_teachers
   created_at  timestamptz not null default now()
+);
+
+-- Profesoras de cada grupo (puede haber varias). Al borrar el grupo o la
+-- profesora solo desaparece la asignación.
+create table if not exists public.group_teachers (
+  group_id    uuid not null references public.groups(id)   on delete cascade,
+  teacher_id  uuid not null references public.profiles(id) on delete cascade,
+  created_at  timestamptz not null default now(),
+  primary key (group_id, teacher_id)
 );
 
 create table if not exists public.writings (
@@ -88,7 +99,7 @@ declare p record;
 begin
   for p in
     select policyname, tablename from pg_policies
-    where schemaname = 'public' and tablename in ('profiles', 'results', 'groups', 'writings')
+    where schemaname = 'public' and tablename in ('profiles', 'results', 'groups', 'group_teachers', 'writings')
   loop
     execute format('drop policy %I on public.%I', p.policyname, p.tablename);
   end loop;
@@ -134,12 +145,21 @@ alter table public.profiles
 -- Último acceso a la plataforma (lo apunta la web con touch_last_seen)
 alter table public.profiles add column if not exists last_seen_at timestamptz;
 
+-- Antes cada grupo tenía una sola profesora (groups.teacher_id): pasarla a
+-- group_teachers y vaciar la columna, para que al volver a ejecutar este
+-- archivo no reaparezca una profesora que ya se quitó del grupo.
+insert into public.group_teachers (group_id, teacher_id)
+  select id, teacher_id from public.groups where teacher_id is not null
+  on conflict do nothing;
+update public.groups set teacher_id = null where teacher_id is not null;
+
 
 -- ────────────────────────────────────────────────────────────
 -- 4. ÍNDICES (para que las consultas de RLS y listados vayan rápidas)
 -- ────────────────────────────────────────────────────────────
 create index if not exists profiles_group_id_idx        on public.profiles (group_id);
-create index if not exists groups_teacher_id_idx        on public.groups   (teacher_id);
+drop   index if exists public.groups_teacher_id_idx;
+create index if not exists group_teachers_teacher_idx   on public.group_teachers (teacher_id);
 create index if not exists results_user_completed_idx   on public.results  (user_id, completed_at desc);
 create index if not exists writings_student_idx         on public.writings (student_id, submitted_at desc);
 create index if not exists writings_status_idx          on public.writings (status, submitted_at desc);
@@ -159,23 +179,43 @@ returns boolean language sql security definer stable set search_path = '' as $$
   );
 $$;
 
--- ¿Es el usuario actual la profesora del grupo de este alumno?
+-- ¿Es el usuario actual una de las profesoras de este grupo?
+create or replace function public.teaches_group(p_group uuid)
+returns boolean language sql security definer stable set search_path = '' as $$
+  select exists (
+    select 1 from public.group_teachers
+    where group_id = p_group and teacher_id = (select auth.uid())
+  );
+$$;
+
+-- ¿Es el usuario actual una de las profesoras del grupo de este alumno?
+-- (role = 'student': solo da acceso a alumnos, nunca a otras cuentas)
 create or replace function public.is_teacher_of(p_student uuid)
 returns boolean language sql security definer stable set search_path = '' as $$
   select exists (
     select 1 from public.profiles s
-    join public.groups g on g.id = s.group_id
-    where s.id = p_student and g.teacher_id = (select auth.uid())
+    join public.group_teachers gt on gt.group_id = s.group_id
+    where s.id = p_student and s.role = 'student' and gt.teacher_id = (select auth.uid())
   );
 $$;
 
--- ¿Es esta persona la profesora del usuario actual?
+-- ¿Es esta persona una de las profesoras del usuario actual?
 create or replace function public.is_my_teacher(p_teacher uuid)
 returns boolean language sql security definer stable set search_path = '' as $$
   select exists (
     select 1 from public.profiles me
-    join public.groups g on g.id = me.group_id
-    where me.id = (select auth.uid()) and g.teacher_id = p_teacher
+    join public.group_teachers gt on gt.group_id = me.group_id
+    where me.id = (select auth.uid()) and gt.teacher_id = p_teacher
+  );
+$$;
+
+-- ¿Comparte esta profesora algún grupo con el usuario actual (también profesora)?
+create or replace function public.is_co_teacher(p_teacher uuid)
+returns boolean language sql security definer stable set search_path = '' as $$
+  select exists (
+    select 1 from public.group_teachers mine
+    join public.group_teachers other on other.group_id = mine.group_id
+    where mine.teacher_id = (select auth.uid()) and other.teacher_id = p_teacher
   );
 $$;
 
@@ -184,22 +224,25 @@ returns uuid language sql security definer stable set search_path = '' as $$
   select group_id from public.profiles where id = (select auth.uid());
 $$;
 
--- Solo una profesora (o el admin) puede ser responsable de un grupo
-create or replace function public.groups_check_teacher()
+-- Solo una profesora (o el admin) puede llevar un grupo
+drop trigger  if exists groups_check_teacher on public.groups;
+drop function if exists public.groups_check_teacher();
+
+create or replace function public.group_teachers_check()
 returns trigger language plpgsql security definer set search_path = '' as $$
 begin
-  if new.teacher_id is not null and not exists (
+  if not exists (
     select 1 from public.profiles where id = new.teacher_id and role in ('teacher', 'admin')
   ) then
-    raise exception 'La responsable del grupo debe ser una teacher.';
+    raise exception 'Solo una teacher puede llevar un grupo.';
   end if;
   return new;
 end $$;
 
-drop trigger if exists groups_check_teacher on public.groups;
-create trigger groups_check_teacher
-  before insert or update of teacher_id on public.groups
-  for each row execute function public.groups_check_teacher();
+drop trigger if exists group_teachers_check on public.group_teachers;
+create trigger group_teachers_check
+  before insert or update on public.group_teachers
+  for each row execute function public.group_teachers_check();
 
 
 -- ────────────────────────────────────────────────────────────
@@ -208,6 +251,7 @@ create trigger groups_check_teacher
 alter table public.profiles enable row level security;
 alter table public.results  enable row level security;
 alter table public.groups   enable row level security;
+alter table public.group_teachers enable row level security;
 alter table public.writings enable row level security;
 
 -- PROFILES -------------------------------------------------------
@@ -218,6 +262,7 @@ create policy "profiles_select" on public.profiles
     or (select public.is_admin())
     or public.is_teacher_of(id)
     or public.is_my_teacher(id)
+    or public.is_co_teacher(id)
   );
 
 -- El admin puede cambiar perfiles (p. ej. asignar grupo a un alumno).
@@ -232,7 +277,7 @@ create policy "groups_select" on public.groups
   for select to authenticated
   using (
     (select public.is_admin())
-    or teacher_id = (select auth.uid())
+    or public.teaches_group(id)
     or id = (select public.my_group_id())
   );
 
@@ -244,6 +289,21 @@ create policy "groups_update_admin" on public.groups
   using ((select public.is_admin())) with check ((select public.is_admin()));
 
 create policy "groups_delete_admin" on public.groups
+  for delete to authenticated using ((select public.is_admin()));
+
+-- GROUP_TEACHERS --------------------------------------------------
+create policy "group_teachers_select" on public.group_teachers
+  for select to authenticated
+  using (
+    (select public.is_admin())
+    or public.teaches_group(group_id)
+    or group_id = (select public.my_group_id())
+  );
+
+create policy "group_teachers_insert_admin" on public.group_teachers
+  for insert to authenticated with check ((select public.is_admin()));
+
+create policy "group_teachers_delete_admin" on public.group_teachers
   for delete to authenticated using ((select public.is_admin()));
 
 -- RESULTS --------------------------------------------------------
@@ -272,6 +332,7 @@ create policy "writings_select" on public.writings
 revoke insert, update, delete on public.writings from anon, authenticated;
 revoke insert, delete         on public.profiles from anon, authenticated;
 revoke all                    on public.groups   from anon;
+revoke all                    on public.group_teachers from anon;
 revoke all                    on public.writings from anon;
 
 -- Permisos de tabla. Este proyecto NO da permisos automáticamente a las
@@ -281,10 +342,12 @@ grant usage on schema public to authenticated, service_role;
 grant select, update                 on public.profiles to authenticated;
 grant select, insert                 on public.results  to authenticated;
 grant select, insert, update, delete on public.groups   to authenticated;
+grant select, insert, delete         on public.group_teachers to authenticated;
 grant select                         on public.writings to authenticated;
-grant all on public.profiles, public.results, public.groups, public.writings to service_role;  -- Edge Function
+grant all on public.profiles, public.results, public.groups, public.group_teachers, public.writings to service_role;  -- Edge Function
 grant execute on function public.is_admin(), public.is_teacher_of(uuid),
-                          public.is_my_teacher(uuid), public.my_group_id() to authenticated;
+                          public.is_my_teacher(uuid), public.is_co_teacher(uuid),
+                          public.teaches_group(uuid), public.my_group_id() to authenticated;
 
 
 -- ────────────────────────────────────────────────────────────
@@ -433,3 +496,6 @@ revoke execute on function public.submit_writing(text, text, text, text, text)  
 revoke execute on function public.review_writing(uuid, text, integer, integer, integer, integer, jsonb) from public, anon;
 grant  execute on function public.submit_writing(text, text, text, text, text)                       to authenticated;
 grant  execute on function public.review_writing(uuid, text, integer, integer, integer, integer, jsonb) to authenticated;
+
+-- Que la API de Supabase vea ya las tablas y funciones nuevas
+notify pgrst, 'reload schema';

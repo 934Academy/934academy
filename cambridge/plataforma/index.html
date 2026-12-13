@@ -332,7 +332,7 @@
         <div class="card admin-only" style="margin-bottom:var(--space-6)">
           <div class="card-title">Crear grupo</div>
           <form class="add-form" id="add-group-form">
-            <div class="form-row form-row-3">
+            <div class="form-row form-row-2-1">
               <div class="form-field">
                 <label class="form-label" for="new-group-name">Nombre</label>
                 <input class="form-input" id="new-group-name" placeholder="B2 Lunes y miércoles 18:00" required maxlength="80">
@@ -345,10 +345,10 @@
                   <option value="B1">B1</option><option value="B2">B2</option><option value="C1">C1</option>
                 </select>
               </div>
-              <div class="form-field">
-                <label class="form-label" for="new-group-teacher">Teacher</label>
-                <select class="form-select" id="new-group-teacher"></select>
-              </div>
+            </div>
+            <div class="form-field">
+              <div class="form-label" id="new-group-teachers-label">Teachers (puedes marcar varias)</div>
+              <div class="check-pills" id="new-group-teachers" role="group" aria-labelledby="new-group-teachers-label"></div>
             </div>
             <button type="submit" class="btn btn-primary">Crear grupo</button>
           </form>
@@ -363,21 +363,6 @@
           <p class="page-subtitle">Alumnos y teachers de la plataforma</p>
         </div>
         <div class="admin-grid">
-          <div class="card full-width">
-            <div class="card-title">Usuarios registrados</div>
-            <div style="overflow-x:auto">
-              <table class="table">
-                <thead>
-                  <tr>
-                    <th>Usuario</th><th>Nombre</th><th>Rol</th><th>Nivel</th><th>Último acceso</th><th>Grupo</th><th>Acciones</th>
-                  </tr>
-                </thead>
-                <tbody id="students-tbody">
-                  <tr><td colspan="7" style="color:var(--color-text-faint);text-align:center;padding:2rem">Cargando...</td></tr>
-                </tbody>
-              </table>
-            </div>
-          </div>
           <div class="card">
             <div class="card-title">Añadir usuario</div>
             <form class="add-form" id="add-student-form" autocomplete="off">
@@ -419,6 +404,7 @@
                 <div class="form-field">
                   <label class="form-label" for="new-group">Grupo</label>
                   <select class="form-select" id="new-group"></select>
+                  <span class="form-hint">Al elegirlo, la lista de abajo muestra solo ese grupo.</span>
                 </div>
               </div>
               <button type="submit" class="btn btn-primary">Añadir usuario</button>
@@ -431,6 +417,30 @@
               <p>Si alguien olvida su contraseña, <strong>elimínalo y vuelve a crearlo</strong> con una nueva (se borrarán también sus resultados y writings).</p>
               <p>El usuario para entrar es exactamente el que escribes aquí, en minúsculas.</p>
               <p>Las teachers ven los writings y resultados de los alumnos de <strong>sus grupos</strong>. Crea los grupos en <em>Grupos</em> y asigna aquí cada alumno a su grupo.</p>
+            </div>
+          </div>
+          <div class="card full-width">
+            <div class="list-head">
+              <div>
+                <div class="card-title" style="margin:0">Usuarios registrados</div>
+                <div class="group-teacher" id="users-count" style="margin:0"></div>
+              </div>
+              <div class="form-field list-filter">
+                <label class="form-label" for="users-filter">Ver</label>
+                <select class="form-select" id="users-filter"><option value="">Todos los usuarios</option></select>
+              </div>
+            </div>
+            <div style="overflow-x:auto">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th>Usuario</th><th>Nombre</th><th>Rol</th><th>Nivel</th><th>Último acceso</th><th>Grupo</th><th>Acciones</th>
+                  </tr>
+                </thead>
+                <tbody id="students-tbody">
+                  <tr><td colspan="7" style="color:var(--color-text-faint);text-align:center;padding:2rem">Cargando...</td></tr>
+                </tbody>
+              </table>
             </div>
           </div>
         </div>
