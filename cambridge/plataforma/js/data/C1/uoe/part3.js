@@ -178,5 +178,280 @@ export const EXERCISES_C1_READING_UOE_P3 = [
       { id: 23, word: "POWER", answers: ["POWERFUL"], explanation: "El sufijo '-ful' crea el adjetivo (poderosas)." },
       { id: 24, word: "ENJOY", answers: ["ENJOYMENT"], explanation: "Sustantivación del verbo con el sufijo '-ment' (disfrute)." }
     ]
+  },
+  {
+    title: "The Appeal of True Crime",
+    text_preview: "Podcasts and documentaries about real crimes attract enormous audiences...",
+    reading_text: "Podcasts and documentaries about real crimes attract enormous audiences, and their (0) <b>POPULARITY</b> (POPULAR) shows no sign of declining. Psychologists have put forward several (17) ______ for this. One is that such stories allow us to experience fear in complete (18) ______, from the comfort of our own sofa. Another is that they satisfy a natural (19) ______ about why people behave as they do.<br><br>Not everyone is comfortable with the trend. Families of victims have described how (20) ______ it can be to hear strangers discuss their loss as if it were a piece of fiction. Some programmes have also been criticised for being (21) ______, or for presenting mere theories as facts. In a few cases, amateur detectives have (22) ______ accused innocent people, with disastrous consequences.<br><br>Defenders of the genre point out that some programmes have helped to solve cases which the police had abandoned, and have raised (23) ______ of failures in the legal system. Perhaps the (24) ______ lies partly with us, the audience, to ask who is telling the story, and why.",
+    questions: [
+      {
+        id: 17,
+        word: "EXPLAIN",
+        answers: ["EXPLANATIONS"],
+        explanation: "Sustantivo plural tras \"several\"."
+      },
+      {
+        id: 18,
+        word: "SAFE",
+        answers: ["SAFETY"],
+        explanation: "Sustantivo tras \"in complete\": \"in complete safety\"."
+      },
+      {
+        id: 19,
+        word: "CURIOUS",
+        answers: ["CURIOSITY"],
+        explanation: "Sustantivo tras el adjetivo \"natural\"."
+      },
+      {
+        id: 20,
+        word: "DISTRESS",
+        answers: ["DISTRESSING"],
+        explanation: "Adjetivo en -ing: \"how distressing it can be\" = lo angustioso que puede ser."
+      },
+      {
+        id: 21,
+        word: "LEAD",
+        answers: ["MISLEADING"],
+        explanation: "Adjetivo con prefijo: \"misleading\" = engañoso."
+      },
+      {
+        id: 22,
+        word: "WRONG",
+        answers: ["WRONGLY"],
+        explanation: "Adverbio que modifica al verbo \"accused\"."
+      },
+      {
+        id: 23,
+        word: "AWARE",
+        answers: ["AWARENESS"],
+        explanation: "\"Raise awareness of\" = concienciar sobre."
+      },
+      {
+        id: 24,
+        word: "RESPOND",
+        answers: ["RESPONSIBILITY"],
+        explanation: "Sustantivo sujeto de \"lies\": la responsabilidad."
+      }
+    ]
+  },
+  {
+    title: "The Return of the Beaver",
+    text_preview: "After an absence of four hundred years, beavers are once again building dams in British rivers...",
+    reading_text: "After an (0) <b>ABSENCE</b> (ABSENT) of four hundred years, beavers are once again building dams in British rivers. The animals, once hunted almost to (17) ______ for their fur, have been released at a number of carefully chosen sites, and the results have exceeded all (18) ______.<br><br>Beavers are natural engineers. Their dams slow down the flow of water, which makes (19) ______ less likely in towns further down the river. The ponds that they create provide a home for frogs, insects and birds, some of which had become (20) ______ rare. All this work is done free of charge, and with no need for (21) ______!<br><br>Farmers, however, have some (22) ______ concerns. Beavers can cut down valuable trees, and their ponds may cover fields that are needed for crops. Supporters of the project insist that such problems are (23) ______ easy to solve, provided that landowners receive proper advice and financial (24) ______. So far, at least, the beavers themselves seem to be entirely satisfied.",
+    questions: [
+      {
+        id: 17,
+        word: "EXTINCT",
+        answers: ["EXTINCTION"],
+        explanation: "Sustantivo: \"hunted to extinction\" = cazado hasta la extinción."
+      },
+      {
+        id: 18,
+        word: "EXPECT",
+        answers: ["EXPECTATIONS"],
+        explanation: "Sustantivo plural: \"exceed all expectations\" = superar las expectativas."
+      },
+      {
+        id: 19,
+        word: "FLOOD",
+        answers: ["FLOODING"],
+        explanation: "Sustantivo en -ing: \"flooding\" = inundaciones."
+      },
+      {
+        id: 20,
+        word: "INCREASE",
+        answers: ["INCREASINGLY"],
+        explanation: "Adverbio ante el adjetivo \"rare\"."
+      },
+      {
+        id: 21,
+        word: "SUPERVISE",
+        answers: ["SUPERVISION"],
+        explanation: "Sustantivo tras \"need for\"."
+      },
+      {
+        id: 22,
+        word: "UNDERSTAND",
+        answers: ["UNDERSTANDABLE"],
+        explanation: "Adjetivo ante \"concerns\": comprensibles."
+      },
+      {
+        id: 23,
+        word: "RELATIVE",
+        answers: ["RELATIVELY"],
+        explanation: "Adverbio ante el adjetivo \"easy\"."
+      },
+      {
+        id: 24,
+        word: "ASSIST",
+        answers: ["ASSISTANCE"],
+        explanation: "Sustantivo tras \"financial\"."
+      }
+    ]
+  },
+  {
+    title: "What Makes a Good Leader?",
+    text_preview: "It used to be widely believed that leaders were born, not made...",
+    reading_text: "It used to be (0) <b>WIDELY</b> (WIDE) believed that leaders were born, not made. They were expected to be confident, decisive and, above all, loud. Recent studies, however, have cast doubt on this (17) ______.<br><br>In one experiment, groups were asked to solve a series of problems. Those led by quiet people often (18) ______ those led by more dominant personalities, largely because everybody felt free to contribute. The ability to listen, it seems, is (19) ______ more useful than the ability to make speeches. The best leaders were also those who admitted their mistakes, since their (20) ______ encouraged others to do the same.<br><br>This does not mean that a leader should be (21) ______. In a crisis, there may be no time for lengthy discussion, and (22) ______ can be costly. What matters is the (23) ______ to know when to step forward and when to step back. As one retired general put it, 'My job was to make myself (24) ______.'",
+    questions: [
+      {
+        id: 17,
+        word: "ASSUME",
+        answers: ["ASSUMPTION"],
+        explanation: "Sustantivo tras \"this\": suposición."
+      },
+      {
+        id: 18,
+        word: "PERFORM",
+        answers: ["OUTPERFORMED"],
+        explanation: "Verbo con prefijo \"out-\" en pasado: superaron el rendimiento de los otros."
+      },
+      {
+        id: 19,
+        word: "CONSIDER",
+        answers: ["CONSIDERABLY"],
+        explanation: "Adverbio que modifica al comparativo \"more useful\"."
+      },
+      {
+        id: 20,
+        word: "HONEST",
+        answers: ["HONESTY"],
+        explanation: "Sustantivo tras \"their\"."
+      },
+      {
+        id: 21,
+        word: "DECIDE",
+        answers: ["INDECISIVE"],
+        explanation: "Adjetivo negativo: \"indecisive\" = indeciso."
+      },
+      {
+        id: 22,
+        word: "HESITATE",
+        answers: ["HESITATION"],
+        explanation: "Sustantivo, sujeto de \"can be costly\"."
+      },
+      {
+        id: 23,
+        word: "FLEXIBLE",
+        answers: ["FLEXIBILITY"],
+        explanation: "Sustantivo tras \"the\"."
+      },
+      {
+        id: 24,
+        word: "NECESSARY",
+        answers: ["UNNECESSARY"],
+        explanation: "Adjetivo negativo: hacerse innecesario."
+      }
+    ]
+  },
+  {
+    title: "The Smell of Rain",
+    text_preview: "Many people claim that they can smell rain before it arrives, and science suggests that they are right...",
+    reading_text: "Many people claim that they can smell rain before it arrives, and (0) <b>SCIENTIFIC</b> (SCIENCE) research suggests that they are right. The (17) ______ scent that follows a storm after a dry period even has a name: petrichor.<br><br>It is produced by a (18) ______ of plant oils and a substance released by bacteria in the soil. When raindrops hit the ground, they trap tiny bubbles of air, which then rise and burst, rather like those in a glass of champagne. Human beings are (19) ______ sensitive to this smell. We can detect it at a (20) ______ of just a few parts per trillion.<br><br>Nobody can say with (21) ______ why this should be so. One theory is that it was once essential to our (22) ______, since it led our ancestors to water. Whatever the reason, the smell is almost (23) ______ loved. In one Indian village it has been captured in a perfume for centuries, and manufacturers elsewhere have made repeated, though largely (24) ______, attempts to copy it.",
+    questions: [
+      {
+        id: 17,
+        word: "DISTINCT",
+        answers: ["DISTINCTIVE"],
+        explanation: "Adjetivo ante \"scent\": característico."
+      },
+      {
+        id: 18,
+        word: "COMBINE",
+        answers: ["COMBINATION"],
+        explanation: "Sustantivo tras \"a\": \"a combination of\"."
+      },
+      {
+        id: 19,
+        word: "ORDINARY",
+        answers: ["EXTRAORDINARILY"],
+        explanation: "Adverbio ante el adjetivo \"sensitive\"."
+      },
+      {
+        id: 20,
+        word: "CONCENTRATE",
+        answers: ["CONCENTRATION"],
+        explanation: "Sustantivo tras \"a\": concentración."
+      },
+      {
+        id: 21,
+        word: "CERTAIN",
+        answers: ["CERTAINTY"],
+        explanation: "\"With certainty\" = con seguridad."
+      },
+      {
+        id: 22,
+        word: "SURVIVE",
+        answers: ["SURVIVAL"],
+        explanation: "Sustantivo tras el posesivo \"our\"."
+      },
+      {
+        id: 23,
+        word: "UNIVERSE",
+        answers: ["UNIVERSALLY"],
+        explanation: "Adverbio que modifica a \"loved\"."
+      },
+      {
+        id: 24,
+        word: "SUCCESS",
+        answers: ["UNSUCCESSFUL"],
+        explanation: "Adjetivo negativo: el contraste con \"though\" indica que fracasaron."
+      }
+    ]
+  },
+  {
+    title: "Learning from Failure",
+    text_preview: "In a gallery in Sweden, visitors can admire a collection of products that nobody wanted to buy...",
+    reading_text: "In a gallery in Sweden, visitors can admire a (0) <b>COLLECTION</b> (COLLECT) of products that nobody wanted to buy. The Museum of Failure includes coffee-flavoured cola, a pen designed (17) ______ for women, and a frozen lasagne made by a well-known (18) ______ of toothpaste.<br><br>It would be easy to laugh, and most people do. But the museum's founder, a psychologist, has a serious purpose. He grew tired of hearing the same success stories, which in his view give a (19) ______ false picture of how progress is made. The great (20) ______ of new products fail, and companies are often (21) ______ to discuss the reasons.<br><br>Such silence is a missed opportunity. An honest analysis of what went wrong can be a (22) ______ tool, and many (23) ______ have grown out of earlier disasters. What prevents us from learning is not failure itself but the (24) ______ that goes with it. A visit to the museum, its founder hopes, will make people feel a little braver.",
+    questions: [
+      {
+        id: 17,
+        word: "SPECIFY",
+        answers: ["SPECIFICALLY"],
+        explanation: "Adverbio que modifica a \"designed\"."
+      },
+      {
+        id: 18,
+        word: "MANUFACTURE",
+        answers: ["MANUFACTURER"],
+        explanation: "Sustantivo de agente: fabricante."
+      },
+      {
+        id: 19,
+        word: "DANGER",
+        answers: ["DANGEROUSLY"],
+        explanation: "Adverbio ante el adjetivo \"false\"."
+      },
+      {
+        id: 20,
+        word: "MAJOR",
+        answers: ["MAJORITY"],
+        explanation: "\"The great majority of\" = la gran mayoría de."
+      },
+      {
+        id: 21,
+        word: "RELUCTANCE",
+        answers: ["RELUCTANT"],
+        explanation: "Adjetivo tras \"are often\": reacias."
+      },
+      {
+        id: 22,
+        word: "POWER",
+        answers: ["POWERFUL"],
+        explanation: "Adjetivo ante \"tool\"."
+      },
+      {
+        id: 23,
+        word: "BREAK",
+        answers: ["BREAKTHROUGHS"],
+        explanation: "Sustantivo compuesto plural: avances importantes."
+      },
+      {
+        id: 24,
+        word: "EMBARRASS",
+        answers: ["EMBARRASSMENT"],
+        explanation: "Sustantivo tras \"the\": la vergüenza."
+      }
+    ]
   }
 ];

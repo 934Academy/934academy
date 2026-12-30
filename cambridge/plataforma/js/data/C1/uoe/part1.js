@@ -167,5 +167,295 @@ export const EXERCISES_C1_READING_UOE_P1 = [
       { id: 7, options: ["striving", "tackling", "handling", "coping"], answer: 0, explanation: "'Strive to do something' means to try very hard. 'Tackle' and 'handle' need a direct object, and 'cope' needs 'with'." },
       { id: 8, options: ["phenomena", "specimens", "samples", "exhibits"], answer: 0, explanation: "Migrations are 'natural phenomena' (things that happen in nature). 'Specimens', 'samples' and 'exhibits' are objects collected or displayed for study." }
     ]
+  },
+  {
+    title: "The Science of Queuing",
+    text: `Few activities (1) ______ rise to as much irritation as waiting in line, yet the way in which we do it is far from random. Mathematicians have devoted entire careers to the subject, and their findings have been put to good (2) ______ by banks, airports and theme parks.
+
+The central problem is that customers do not arrive at regular (3) ______. Ten may appear at once, followed by nobody for a quarter of an hour. Even if a shop has enough staff to (4) ______ with the average number of people, a queue will inevitably form. Adding one more till at the right moment can cut waiting times dramatically, (5) ______ adding it ten minutes later has hardly any effect.
+
+What the equations cannot (6) ______ for is human behaviour. We tend to (7) ______ to the conclusion that the other queue is moving faster, and switch, only to regret it. We are also, it seems, more concerned with fairness than with speed: most people would sooner wait longer in a single line than run the (8) ______ of seeing somebody who arrived later being served first.`,
+    gaps: [
+      {
+        id: 1,
+        options: ["provide", "make", "give", "bring"],
+        answer: 2,
+        explanation: "\"Give rise to\" = cause. It is a fixed expression; \"bring\" and \"provide\" cannot be used in it."
+      },
+      {
+        id: 2,
+        options: ["value", "profit", "worth", "use"],
+        answer: 3,
+        explanation: "\"Put something to good use\" = use it in an effective way."
+      },
+      {
+        id: 3,
+        options: ["spaces", "intervals", "breaks", "pauses"],
+        answer: 1,
+        explanation: "\"At regular intervals\" = with the same amount of time between each one."
+      },
+      {
+        id: 4,
+        options: ["cope", "tackle", "handle", "bear"],
+        answer: 0,
+        explanation: "\"Cope with\" = deal with successfully. \"Tackle\", \"handle\" and \"bear\" are not followed by \"with\"."
+      },
+      {
+        id: 5,
+        options: ["whereas", "despite", "unlike", "nonetheless"],
+        answer: 0,
+        explanation: "\"Whereas\" contrasts two clauses. \"Despite\" and \"unlike\" are followed by a noun, and \"nonetheless\" cannot join two clauses."
+      },
+      {
+        id: 6,
+        options: ["explain", "justify", "account", "answer"],
+        answer: 2,
+        explanation: "\"Account for\" = explain. The other verbs do not take \"for\" with this meaning."
+      },
+      {
+        id: 7,
+        options: ["dive", "jump", "hop", "skip"],
+        answer: 1,
+        explanation: "\"Jump to the conclusion\" is a fixed expression: decide something too quickly."
+      },
+      {
+        id: 8,
+        options: ["chance", "hazard", "threat", "risk"],
+        answer: 3,
+        explanation: "\"Run the risk of\" + -ing = be in a situation where something bad could happen."
+      }
+    ]
+  },
+  {
+    title: "The Lost Art of Wandering",
+    text: `There was a time when getting lost was simply part of travelling. Today, with satellite navigation in every pocket, it takes a conscious (1) ______ to do so. Some psychologists argue that this convenience has (2) ______ at a price.
+
+Studies suggest that people who rely (3) ______ on their phones to find their way form a far poorer mental map of their surroundings. The part of the brain responsible for navigation appears to work on a 'use it or lose it' (4) ______, and there is some concern that neglecting it may have consequences later in life.
+
+There is also something to be (5) ______ for the discoveries that we make by accident. The tiny bookshop, the unexpected view, the conversation with a stranger who points us in the right direction: none of these can be (6) ______ by typing an address into a screen. Of course, nobody would (7) ______ wandering aimlessly when there is a plane to catch. But the next time that you have an hour to (8) ______, you might consider switching off the voice that tells you to turn left, and turning right instead.`,
+    gaps: [
+      {
+        id: 1,
+        options: ["attempt", "struggle", "effort", "labour"],
+        answer: 2,
+        explanation: "\"It takes a conscious effort\" is the usual collocation."
+      },
+      {
+        id: 2,
+        options: ["arrived", "come", "gone", "stood"],
+        answer: 1,
+        explanation: "\"Come at a price\" = have a negative consequence."
+      },
+      {
+        id: 3,
+        options: ["heavily", "widely", "deeply", "tightly"],
+        answer: 0,
+        explanation: "\"Rely heavily on\" is the strongest collocation. The other adverbs are not used with \"rely\" in this way."
+      },
+      {
+        id: 4,
+        options: ["base", "basis", "ground", "foundation"],
+        answer: 1,
+        explanation: "\"On a ... basis\" describes the way in which something works."
+      },
+      {
+        id: 5,
+        options: ["told", "spoken", "said", "talked"],
+        answer: 2,
+        explanation: "\"There is something to be said for\" = it has some advantages."
+      },
+      {
+        id: 6,
+        options: ["met", "looked", "searched", "found"],
+        answer: 3,
+        explanation: "The passive \"be found\" fits with discoveries. \"Looked\" and \"searched\" would need \"for\"."
+      },
+      {
+        id: 7,
+        options: ["encourage", "persuade", "convince", "recommend"],
+        answer: 3,
+        explanation: "\"Recommend\" can be followed by -ing. \"Encourage\", \"persuade\" and \"convince\" need a person as object."
+      },
+      {
+        id: 8,
+        options: ["spare", "save", "leave", "rest"],
+        answer: 0,
+        explanation: "\"Have time to spare\" = have more than you need."
+      }
+    ]
+  },
+  {
+    title: "A Voice from the Archive",
+    text: `In a basement in Washington, engineers are using lasers to play records that nobody has been able to listen to for over a century. Many of the earliest recordings were made on wax or tinfoil, materials so (1) ______ that a single touch of a needle would destroy them for good. The new technique (2) ______ round this problem by photographing the surface and allowing a computer to work (3) ______ what the sound must have been.
+
+The results are often faint and full of noise, but they can be deeply moving. In 2013, researchers (4) ______ in recovering the voice of Alexander Graham Bell himself, who until then had been known only through his writing. 'Hear my voice,' he says, taking great (5) ______ to pronounce every word.
+
+Not everything that has (6) ______ to light is of historical importance. There are people laughing, singing badly and reciting nursery rhymes. Yet it is precisely these moments that listeners find hard to (7) ______. They remind us that those who lived in the past were not the solemn figures who stare out at us from old photographs, but people who, (8) ______ a new machine to play with, behaved much as we would.`,
+    gaps: [
+      {
+        id: 1,
+        options: ["delicate", "tender", "slight", "gentle"],
+        answer: 0,
+        explanation: "\"Delicate\" = easily damaged. \"Tender\" and \"gentle\" describe people, food or actions."
+      },
+      {
+        id: 2,
+        options: ["goes", "comes", "gets", "does"],
+        answer: 2,
+        explanation: "\"Get round a problem\" = find a way of avoiding it."
+      },
+      {
+        id: 3,
+        options: ["up", "off", "through", "out"],
+        answer: 3,
+        explanation: "\"Work out\" = calculate or find the answer."
+      },
+      {
+        id: 4,
+        options: ["managed", "succeeded", "achieved", "accomplished"],
+        answer: 1,
+        explanation: "\"Succeed in\" + -ing. \"Manage\" is followed by the infinitive, and the others are not used with \"in\" here."
+      },
+      {
+        id: 5,
+        options: ["attention", "notice", "care", "concern"],
+        answer: 2,
+        explanation: "\"Take great care to do something\" = make sure that it is done well."
+      },
+      {
+        id: 6,
+        options: ["gone", "come", "turned", "got"],
+        answer: 1,
+        explanation: "\"Come to light\" = be discovered."
+      },
+      {
+        id: 7,
+        options: ["forget", "omit", "mislay", "undo"],
+        answer: 0,
+        explanation: "\"Hard to forget\" = memorable. \"Mislay\" = lose an object."
+      },
+      {
+        id: 8,
+        options: ["having", "owing", "taking", "given"],
+        answer: 3,
+        explanation: "\"Given a new machine\" = if they were given one."
+      }
+    ]
+  },
+  {
+    title: "The Rise of the Side Hustle",
+    text: `Not so long ago, having two jobs was generally taken as a sign that a person was struggling to make ends (1) ______. These days it is just as likely to be a source of pride. The 'side hustle', a small business run in one's free time, has become almost a badge of (2) ______ among the under-forties.
+
+For some, the motive is (3) ______ financial. With house prices rising far faster than wages, an extra few hundred pounds a month can make all the (4) ______. Others see it as a safety net, or as a chance to do something creative that their day job does not (5) ______.
+
+There are drawbacks, however. Those who spend their evenings packing parcels may find that their health, or their relationships, (6) ______ the price. Critics also point out that we are in (7) ______ of turning every pleasure into a product. If you enjoy baking, must you really sell your cakes? It is perhaps worth (8) ______ in mind that a hobby which earns nothing at all may still be extremely valuable.`,
+    gaps: [
+      {
+        id: 1,
+        options: ["meet", "join", "touch", "reach"],
+        answer: 0,
+        explanation: "\"Make ends meet\" = have just enough money to live on."
+      },
+      {
+        id: 2,
+        options: ["respect", "glory", "fame", "honour"],
+        answer: 3,
+        explanation: "\"A badge of honour\" = something that you are proud of."
+      },
+      {
+        id: 3,
+        options: ["barely", "purely", "scarcely", "roughly"],
+        answer: 1,
+        explanation: "\"Purely financial\" = only financial. \"Barely\" and \"scarcely\" mean \"almost not\"."
+      },
+      {
+        id: 4,
+        options: ["difference", "variation", "contrast", "distinction"],
+        answer: 0,
+        explanation: "\"Make all the difference\" = have a very important effect."
+      },
+      {
+        id: 5,
+        options: ["let", "enable", "allow", "entitle"],
+        answer: 2,
+        explanation: "\"Allow something\". \"Let\" and \"enable\" need a person and a verb."
+      },
+      {
+        id: 6,
+        options: ["cost", "pay", "charge", "spend"],
+        answer: 1,
+        explanation: "\"Pay the price\" = suffer the consequences."
+      },
+      {
+        id: 7,
+        options: ["risk", "threat", "danger", "hazard"],
+        answer: 2,
+        explanation: "\"Be in danger of\" + -ing. We say \"at risk of\", not \"in risk of\"."
+      },
+      {
+        id: 8,
+        options: ["holding", "carrying", "having", "bearing"],
+        answer: 3,
+        explanation: "\"Bear in mind\" = remember. It is a fixed expression."
+      }
+    ]
+  },
+  {
+    title: "Why We Collect Things",
+    text: `Stamps, teapots, vintage cars, airline sick bags: there is hardly an object on Earth that somebody, somewhere, does not collect. What (1) ______ otherwise sensible people to fill their homes with things for which they have no practical use?
+
+According to one school of (2) ______, the habit goes back to our distant ancestors, for whom storing things was a matter of life and (3) ______. Others see it as an attempt to impose order on a chaotic world. A collection, after all, has clear rules, and there is deep satisfaction in filling the final gap on a shelf. For many people, however, the pleasure (4) ______ in the hunt itself, and actually finding the missing item can come as something of a (5) ______.
+
+The line between a passion and a problem is not always easy to (6) ______. Most collectors are well organised, and their hobby brings them into (7) ______ with others who share it. But when the objects begin to take (8) ______, leaving no space to sit down or sleep, it may be time to ask who exactly is the owner and who is being owned.`,
+    gaps: [
+      {
+        id: 1,
+        options: ["makes", "lets", "drives", "has"],
+        answer: 2,
+        explanation: "\"Drive somebody to do something\" = force or motivate them. \"Make\" and \"let\" are followed by the infinitive without \"to\"."
+      },
+      {
+        id: 2,
+        options: ["thinking", "thought", "mind", "belief"],
+        answer: 1,
+        explanation: "\"A school of thought\" = an opinion shared by a group of people."
+      },
+      {
+        id: 3,
+        options: ["loss", "end", "death", "survival"],
+        answer: 2,
+        explanation: "\"A matter of life and death\" = something extremely serious."
+      },
+      {
+        id: 4,
+        options: ["stands", "sits", "falls", "lies"],
+        answer: 3,
+        explanation: "\"The pleasure lies in\" = it is found in."
+      },
+      {
+        id: 5,
+        options: ["boredom", "failure", "sadness", "disappointment"],
+        answer: 3,
+        explanation: "\"Come as something of a disappointment\" = be less exciting than expected. The other nouns do not fit the idea of an anticlimax."
+      },
+      {
+        id: 6,
+        options: ["draw", "make", "write", "do"],
+        answer: 0,
+        explanation: "\"Draw the line between\" two things = decide where one ends and the other begins."
+      },
+      {
+        id: 7,
+        options: ["touch", "contact", "relation", "link"],
+        answer: 1,
+        explanation: "\"Bring into contact with\". We say \"in touch with\", not \"into touch with\"."
+      },
+      {
+        id: 8,
+        options: ["over", "up", "in", "after"],
+        answer: 0,
+        explanation: "\"Take over\" = take control."
+      }
+    ]
   }
 ];

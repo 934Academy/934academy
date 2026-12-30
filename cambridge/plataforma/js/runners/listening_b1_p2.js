@@ -1,4 +1,5 @@
 import { saveResult } from '../auth.js';
+import { audioscript } from './audioscript.js';
 
 let exercise = null;
 let answers = {};
@@ -202,6 +203,7 @@ async function finishQuiz(exercises) {
             <span style="color: var(--color-text-muted);">${q.explanation}</span>
           </div>
         ` : ''}
+        ${audioscript(q.script)}
       </div>
     `;
   });

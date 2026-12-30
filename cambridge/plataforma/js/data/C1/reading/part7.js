@@ -358,5 +358,435 @@ export const EXERCISES_C1_READING_P7 = [
       { id: "p7_s12_q5", gap: 5, answer: "C", explanation: "The text mentions old, refurbished vehicles. Paragraph C describes the resulting problems (broken heating, uncomfortable bunks). The next sentence introduces the solution: newly built trains." },
       { id: "p7_s12_q6", gap: 6, answer: "B", explanation: "Enthusiasts warn that previous comebacks faded. Paragraph B contrasts this ('This time, however, the signs are more encouraging') with government support. 'If they succeed' then refers to these governments and agreements." }
     ]
+  },
+  {
+    title: "Text 13: The Island That Went Silent",
+    text_preview: "Six paragraphs have been removed from an article about the evacuation of a remote island...",
+    reading_text: `<h2>The Island That Went Silent</h2>
+<p>On the morning of 29 August 1930, the thirty-six remaining inhabitants of St Kilda left their homes for the last time. In each house they placed a Bible, open on the table, and a small pile of oats. Then they locked the doors, although there was no one within forty miles who might have come in.</p>
+<p>(1) ____</p>
+<p>They had, by any standards, been there for a long while already. People had lived on this scrap of rock, far out in the Atlantic, for at least two thousand years. They paid no taxes, fought in no wars, and had no use for money until the nineteenth century. What they did have was birds.</p>
+<p>(2) ____</p>
+<p>Such a way of life demanded cooperation. Every morning except Sunday, the men gathered in the village street for what outsiders jokingly called the parliament. There was no chairman and there were no rules. They discussed what needed to be done that day, sometimes until it was too late to do it.</p>
+<p>(3) ____</p>
+<p>But it was the visitors, in the end, who helped to bring it down. From the 1870s onwards, steamships brought tourists, who bought tweed and birds' eggs and took photographs. They also brought coins, tinned food, and coughs to which the islanders had no resistance.</p>
+<p>(4) ____</p>
+<p>The winter of 1929 was a cruel one. Storms cut the island off for months, and a young woman called Mary Gillies fell ill and died. In the spring, the nurse who had been living among them helped the islanders to draft a letter to the government.</p>
+<p>(5) ____</p>
+<p>And so they were taken off. Men who had never seen a tree were given jobs, by some genius in an office, with the Forestry Commission. Some did well enough. Others never settled, and for the rest of their lives would describe themselves, when asked, as being from home.</p>
+<p>(6) ____</p>
+<p>The last of those who had been born there, Rachel Johnson, died in 2016 at the age of ninety-three. She had been eight years old when she stood on the deck of the ship and watched the cliffs grow small. She was asked many times what she remembered. She said that it was the dogs, which could not be taken, and the quiet.</p>`,
+    paragraphs: [
+      {
+        id: "A",
+        text: "The island, meanwhile, was left to the birds, who seem to have managed perfectly well without anybody. Today it is one of the most important breeding sites in the North Atlantic, and scientists stay in a few of the restored cottages each summer. The rest have no roofs."
+      },
+      {
+        id: "B",
+        text: "It is hard to exaggerate how completely they depended on them. They ate the meat fresh in summer and salted in winter, burned the oil in their lamps and stuffed their mattresses with the feathers. To collect the eggs, the men climbed barefoot down some of the highest cliffs in Europe, and it was said that their ankles were half as thick again as those of other people."
+      },
+      {
+        id: "C",
+        text: "Decisions, once made, bound everyone, and the catch was divided according to need rather than skill. A widow with four children received as much as the finest climber on the island. Early visitors, arriving with notebooks and theories, believed that they had stumbled on a perfect society."
+      },
+      {
+        id: "D",
+        text: "Worse than any of these, perhaps, was what they brought without knowing it: a means of comparison. For the first time, young people could see how others lived. One by one, and then family by family, they began to leave for Glasgow or Australia, and there were soon too few strong men to launch the boats."
+      },
+      {
+        id: "E",
+        text: "Such generosity did not go unrewarded. Within a few years the population had doubled, and a second village had been built on the northern side of the bay. A school was opened there, and later a small hotel, whose owner became the richest man on the island."
+      },
+      {
+        id: "F",
+        text: "It was a dignified document, and a heartbreaking one. They did not ask to be kept together, it said, and they would be glad of any work that could be found for them. All but a few signed it. The officials in Edinburgh, who had been wondering for years how to raise the matter, replied with almost indecent haste."
+      },
+      {
+        id: "G",
+        text: "The gesture has puzzled visitors ever since. Some have seen it as an act of faith, others as an apology to the place itself. Those who had been children on that day remembered it differently: it was simply what you did, they said, when you were going to be away for a while."
+      }
+    ],
+    questions: [
+      {
+        id: "p7_s13_q1",
+        gap: 1,
+        answer: "G",
+        explanation: "\"The gesture\" refers to leaving the Bible and the oats on the table. \"They had... been there for a long while already\" picks up \"going to be away for a while\"."
+      },
+      {
+        id: "p7_s13_q2",
+        gap: 2,
+        answer: "B",
+        explanation: "\"Depended on them\" refers to \"birds\" at the end of the paragraph before. \"Such a way of life\" refers to what is described here."
+      },
+      {
+        id: "p7_s13_q3",
+        gap: 3,
+        answer: "C",
+        explanation: "It follows on from the islanders' \"parliament\" (\"decisions\"), and \"But it was the visitors, in the end\" picks up \"early visitors\"."
+      },
+      {
+        id: "p7_s13_q4",
+        gap: 4,
+        answer: "D",
+        explanation: "\"Worse than any of these\" refers to the coins, the tinned food and the coughs that the tourists brought."
+      },
+      {
+        id: "p7_s13_q5",
+        gap: 5,
+        answer: "F",
+        explanation: "\"It was a dignified document\" refers to the letter to the government. \"And so they were taken off\" is the result of the reply."
+      },
+      {
+        id: "p7_s13_q6",
+        gap: 6,
+        answer: "A",
+        explanation: "\"The island, meanwhile\" contrasts with what happened to the islanders on the mainland."
+      }
+    ]
+  },
+  {
+    title: "Text 14: The Man Who Mapped the Invisible",
+    text_preview: "Six paragraphs have been removed from an article about a doctor and an epidemic...",
+    reading_text: `<h2>The Man Who Mapped the Invisible</h2>
+<p>In the last days of August 1854, people in a small area of Soho, in London, began to die. Within ten days there were more than five hundred dead. Whole families were found in rooms with the curtains still drawn. Those who could afford to leave did so, and the streets, normally among the most crowded in the city, fell silent.</p>
+<p>(1) ____</p>
+<p>One man did not believe it. John Snow was a doctor who lived a few streets away, a shy bachelor with a hoarse voice who drank nothing but boiled water. He had been arguing for years that cholera was swallowed, not breathed. Nobody had taken much notice.</p>
+<p>(2) ____</p>
+<p>The answers pointed to a pump in Broad Street. Almost all of the dead had lived closer to it than to any other. But Snow was a careful man, and what interested him most was the cases that did not seem to fit.</p>
+<p>(3) ____</p>
+<p>It was this last detail that convinced him. On the evening of 7 September, he presented his findings to the local authorities. They were not persuaded, but they were desperate, and the following morning they had the handle of the pump removed.</p>
+<p>(4) ____</p>
+<p>So he did something that no one had thought of doing in quite that way before. He took a map of the district, and for each death he drew a small black bar at the address where it had occurred. The bars piled up like bricks around a single point.</p>
+<p>(5) ____</p>
+<p>Snow did not live to see his victory. He died four years later, at the age of forty-five, and the obituary in the leading medical journal ran to two sentences. It did not refer to cholera.</p>
+<p>(6) ____</p>
+<p>There is a pump in Broad Street today, a replica, without a handle. Medical students from all over the world come to have their photographs taken beside it. A few steps away is a pub that bears the doctor's name, which is a curious tribute to a man who, for most of his life, did not drink.</p>`,
+    paragraphs: [
+      {
+        id: "A",
+        text: "Now the evidence was, quite literally, on his doorstep. While others fled, he went from house to house with a notebook, asking the same question at every door. He did not want to know what people had smelled. He wanted to know where they got their water."
+      },
+      {
+        id: "B",
+        text: "You did not need to be a doctor to understand it. That was the beauty of it. A table of figures has to be studied, but this could be taken in at a glance, and it has been reproduced ever since in textbooks on medicine, geography and design. It was one of the first times that anyone had used a picture to make an argument out of data."
+      },
+      {
+        id: "C",
+        text: "It would be satisfying to report that the epidemic ended there and then. In truth, it was already dying down, as Snow himself was the first to point out. And once the danger had passed, the handle was quietly put back. To admit that the doctor had been right would have meant admitting what was in the water, and that was thought too unpleasant to be mentioned in public."
+      },
+      {
+        id: "D",
+        text: "There was a brewery in the next street, for example, where not one of the seventy workers had fallen ill. When he called on the owner, he learned that the men were given free beer, and never touched water at all. Then there was a widow in distant Hampstead who had died, although nobody else in her neighbourhood had. Her son explained that she used to live in Broad Street, and was so fond of the taste of the water that she had a bottle sent to her every day."
+      },
+      {
+        id: "E",
+        text: "His colleagues at the hospital were delighted. They had long suspected that the air was not to blame, and several of them had published articles which said so. With their support, he was soon appointed to an important post in the government, where he remained until he retired."
+      },
+      {
+        id: "F",
+        text: "His ideas had to wait for a hot summer and a bad smell. In 1858 the stench from the Thames became so appalling that Parliament could hardly sit, and money was suddenly found for a vast new system of sewers. They were built to get rid of the odour. They happened to get rid of the disease as well."
+      },
+      {
+        id: "G",
+        text: "The cause was cholera, and everybody knew where it came from. It came from bad air. The theory had the support of the government, of the leading medical journals and of common sense, since the poorest districts, where the disease struck hardest, undeniably smelled the worst."
+      }
+    ],
+    questions: [
+      {
+        id: "p7_s14_q1",
+        gap: 1,
+        answer: "G",
+        explanation: "\"The cause was cholera\" explains the deaths, and \"One man did not believe it\" refers to the theory of bad air."
+      },
+      {
+        id: "p7_s14_q2",
+        gap: 2,
+        answer: "A",
+        explanation: "\"Now the evidence was... on his doorstep\" contrasts with the years in which nobody took notice. \"The answers\" refers to the question in this paragraph."
+      },
+      {
+        id: "p7_s14_q3",
+        gap: 3,
+        answer: "D",
+        explanation: "These are the cases \"that did not seem to fit\", and \"this last detail\" refers to the widow's bottle of water."
+      },
+      {
+        id: "p7_s14_q4",
+        gap: 4,
+        answer: "C",
+        explanation: "It tells us what happened after the handle was removed. \"So he did something\" follows from the fact that he had not been believed."
+      },
+      {
+        id: "p7_s14_q5",
+        gap: 5,
+        answer: "B",
+        explanation: "\"It\" is the map with the black bars."
+      },
+      {
+        id: "p7_s14_q6",
+        gap: 6,
+        answer: "F",
+        explanation: "It explains how his ideas succeeded after his death, following \"Snow did not live to see his victory\"."
+      }
+    ]
+  },
+  {
+    title: "Text 15: Teaching a Machine to Smell a Rose",
+    text_preview: "Six paragraphs have been removed from an article about a scientist who is building an electronic nose...",
+    reading_text: `<h2>Teaching a Machine to Smell a Rose</h2>
+<p>On a shelf in Professor Amara Diallo's laboratory, between a coffee machine and a dying plant, stands a metal box the size of a shoebox. It has cost eleven years and rather more money than she likes to say. She holds a glass of milk in front of it. The box thinks for a moment, and a line of text appears on a screen: 'This will be sour tomorrow.'</p>
+<p>(1) ____</p>
+<p>Machines that see and hear have been with us for so long that we have ceased to marvel at them. The telephone in your pocket can recognise a face and transcribe a conversation. It cannot, however, tell you that your dinner is burning.</p>
+<p>(2) ____</p>
+<p>Diallo's solution was to stop trying to understand the problem and to copy somebody who had already solved it. Her somebody was a dog named Biscuit, who belonged to a hospital in Lyon and had been trained to detect a certain disease from a sample of breath. He was right ninety-four times out of a hundred.</p>
+<p>(3) ____</p>
+<p>By the end, the pupil was almost as good as the master. It was not quite as fast, and it never wagged its tail, but it did not get bored after twenty minutes, either. The first trials with patients began last spring.</p>
+<p>(4) ____</p>
+<p>There are other concerns, too. If a box can tell from your breath that you are ill, it can presumably tell your employer, or the company that sells you insurance. We are accustomed to the idea that we might be watched or overheard. Hardly anyone has considered what it would mean to be smelled.</p>
+<p>(5) ____</p>
+<p>It is late when we finish. As I am putting on my coat, I ask what I should have asked at the beginning: why smell? She doesn't answer immediately. She goes to a cupboard, takes out a scarf in a sealed plastic bag, and looks at it without opening it.</p>
+<p>(6) ____</p>
+<p>She puts the scarf away. Behind us, the box has noticed something. It thinks for a moment, and a line appears on the screen. It says that somebody, not very long ago, has been eating an orange.</p>`,
+    paragraphs: [
+      {
+        id: "A",
+        text: "She takes a cautious sip, pulls a face, and pours the rest down the sink. 'It's always right,' she sighs. 'I'm the one who never listens.' The device can also tell a genuine olive oil from a fake one, and on one occasion it announced, correctly, that a visiting journalist had recently been near a horse."
+      },
+      {
+        id: "B",
+        text: "By then, however, the dog had grown too old to work, and the hospital had decided to replace him with a younger animal. It was a mistake. The new dog showed no interest in the samples at all, and the whole project had to be abandoned until money could be found for another."
+      },
+      {
+        id: "C",
+        text: "The results have been encouraging, though Diallo is wary of the headlines that they have produced. A machine that is right nine times out of ten is wrong once, she points out, and that once is a person. For the time being, it is being used only to decide who should be sent for further tests."
+      },
+      {
+        id: "D",
+        text: "What he could not do, of course, was explain himself. So she let him teach. Over eighteen months, thousands of samples were presented to the dog and to the machine side by side, and each time Biscuit sat down, the machine was told that it was looking at a positive case. Little by little, it began to agree with him."
+      },
+      {
+        id: "E",
+        text: "It was her grandmother's, she tells me, and she has opened the bag four times in twenty years, because each time there is a little less of her inside. One day, she would like the box to be able to tell her what it was, precisely, that she used to run towards when she was five years old. 'And then,' she says, 'I'd like it to make some more.'"
+      },
+      {
+        id: "F",
+        text: "She has, and it has cost her some sleep. Twice she has turned down large sums from firms whose intentions she found unclear. She has also joined a group of lawyers who are trying to write rules for a technology that most politicians have not yet heard of. 'We did it the wrong way round with cameras,' she says. 'First we put them everywhere, and then we had the discussion.'"
+      },
+      {
+        id: "G",
+        text: "The reason is that light and sound are, in a sense, simple. Each can be described by a couple of numbers. Smell has no such scale. There are billions of possible molecules, and nobody has yet been able to look at the shape of one and say with any confidence what it will smell like. Two that are almost identical may remind us of mint in one case and of caraway in the other."
+      }
+    ],
+    questions: [
+      {
+        id: "p7_s15_q1",
+        gap: 1,
+        answer: "A",
+        explanation: "She tastes the milk that the box has just tested. \"The device can also...\" gives further examples."
+      },
+      {
+        id: "p7_s15_q2",
+        gap: 2,
+        answer: "G",
+        explanation: "\"The reason is\" explains why a phone cannot tell you that your dinner is burning, although it can see and hear."
+      },
+      {
+        id: "p7_s15_q3",
+        gap: 3,
+        answer: "D",
+        explanation: "\"What he could not do\" contrasts with Biscuit's success, and \"the pupil\" and \"the master\" refer to the machine and the dog."
+      },
+      {
+        id: "p7_s15_q4",
+        gap: 4,
+        answer: "C",
+        explanation: "\"The results\" are those of the first trials with patients. \"There are other concerns, too\" adds to the ones mentioned here."
+      },
+      {
+        id: "p7_s15_q5",
+        gap: 5,
+        answer: "F",
+        explanation: "\"She has\" answers \"Hardly anyone has considered what it would mean\"."
+      },
+      {
+        id: "p7_s15_q6",
+        gap: 6,
+        answer: "E",
+        explanation: "\"It was her grandmother's\" refers to the scarf in the plastic bag."
+      }
+    ]
+  },
+  {
+    title: "Text 16: The Slowest Race in the World",
+    text_preview: "Six paragraphs have been removed from an article about a very unusual concert...",
+    reading_text: `<h2>The Slowest Race in the World</h2>
+<p>In a small church in the German town of Halberstadt, a piece of music is being played that began in September 2001 and is due to finish in the year 2640. If you were to walk in this afternoon, you would hear a single chord, low and steady, like the sound of a ship a long way out at sea. If you came back in a month, you would hear the same one.</p>
+<p>(1) ____</p>
+<p>An organ, however, does not get hungry. As long as there is air in the pipes, a note will continue. At a conference in the 1990s, a group of musicians and philosophers began to discuss, at first as a kind of joke, what the title really meant. How slow could one go?</p>
+<p>(2) ____</p>
+<p>Finding a home for the project was easier than might have been expected. The church had been in turn a barn, a distillery and a pigsty, and it had no roof to speak of. The town had lost its factories and a good many of its young people. It had nothing to lose, and it had room.</p>
+<p>(3) ____</p>
+<p>Then came the opening, and with it a problem that no one had foreseen. The piece begins with a rest. For the first seventeen months, visitors who had crossed the world to hear it stood in a cold church and listened to the sound of the bellows filling with air.</p>
+<p>(4) ____</p>
+<p>It lasted for a few seconds. There was a silence, then applause, and then everybody went outside and had a glass of wine. The next one was two years away.</p>
+<p>(5) ____</p>
+<p>What he meant, I think, was that he himself had been different each time. It is not the kind of remark that I would normally write down.</p>
+<p>(6) ____</p>
+<p>That, of course, is the point. To plant a tree under which you will never sit is an old idea, but it is not one that we hear very often now. We live by the quarter and the news cycle. And here, in a former pigsty, a few hundred people have made a promise to be kept by strangers. I put my hand on the cold wooden rail and listened for a little longer. Then I went to catch my train, which was nine minutes late, and for once in my life I didn't mind.</p>`,
+    paragraphs: [
+      {
+        id: "A",
+        text: "Unfortunately, the musician who had been hired to play it fell ill after the second week. A replacement was found in Berlin, but she could not start until the spring, and she insisted on being paid by the hour. The organisers were forced to sell the instrument in order to meet her demands."
+      },
+      {
+        id: "B",
+        text: "I had expected to find all this faintly ridiculous, and I had even prepared a joke or two. But it is difficult to be clever in that room. After ten minutes, I stopped waiting for something to happen. After twenty, I noticed that I was breathing more slowly. An old man on the bench beside me told me that he came on the first Tuesday of every month, and that he had never heard the same thing twice."
+      },
+      {
+        id: "C",
+        text: "The answer that they settled on was 639 years. It was not chosen at random. One of the earliest great organs in Europe had been built in this very town in 1361, and at the turn of the millennium it was 639 years old. They would look as far ahead, they decided, as they could look back."
+      },
+      {
+        id: "D",
+        text: "When the first notes were finally heard, in February 2003, people wept. Since then, each change of chord has become an occasion. They may be months or years apart, and the dates are known centuries in advance. In September 2020, after almost seven years without a change, hundreds of people gathered in masks to see two pipes being put into place."
+      },
+      {
+        id: "E",
+        text: "On the wall there is a row of metal plaques, one for each year of the performance, which anyone may buy. Some carry names, and others messages to people who have not yet been born. The money keeps the lights on. Nobody can say whether it will be enough, or whether there will still be a town, or a Germany, or anyone who remembers what an organ is."
+      },
+      {
+        id: "F",
+        text: "Not that everybody was enthusiastic. There were letters to the newspaper asking whether the money might not be better spent on the swimming pool, and the neighbours complained about the hum. A box of clear plastic had to be built around the instrument, so that they could sleep."
+      },
+      {
+        id: "G",
+        text: "The piece is called 'As Slow As Possible', and it was written by the American composer John Cage. When he adapted it for the organ in 1987, he did not say how slow that was. The first performance lasted for twenty-nine minutes. Later musicians stretched it to eight hours, and then to fourteen, until they were defeated by hunger and by the limits of the human body."
+      }
+    ],
+    questions: [
+      {
+        id: "p7_s16_q1",
+        gap: 1,
+        answer: "G",
+        explanation: "It explains what the piece is. \"An organ, however, does not get hungry\" contrasts with the musicians who were \"defeated by hunger\"."
+      },
+      {
+        id: "p7_s16_q2",
+        gap: 2,
+        answer: "C",
+        explanation: "It answers the question \"How slow could one go?\"."
+      },
+      {
+        id: "p7_s16_q3",
+        gap: 3,
+        answer: "F",
+        explanation: "\"Not that everybody was enthusiastic\" qualifies the idea that the town was a good home for the project. \"They\" are the neighbours."
+      },
+      {
+        id: "p7_s16_q4",
+        gap: 4,
+        answer: "D",
+        explanation: "It follows the seventeen months of silence at the beginning. \"It lasted for a few seconds\" refers to the change in 2020."
+      },
+      {
+        id: "p7_s16_q5",
+        gap: 5,
+        answer: "B",
+        explanation: "The writer describes a visit. \"What he meant\" refers to the remark made by the old man."
+      },
+      {
+        id: "p7_s16_q6",
+        gap: 6,
+        answer: "E",
+        explanation: "\"That, of course, is the point\" refers to the uncertainty about the future at the end of this paragraph."
+      }
+    ]
+  },
+  {
+    title: "Text 17: A Village on the Move",
+    text_preview: "Six paragraphs have been removed from an article about a town that had to be relocated...",
+    reading_text: `<h2>A Village on the Move</h2>
+<p>The church came first. It weighed six hundred and seventy-two tonnes, it was made of wood, and it was a hundred and thirteen years old. In August 2025, engineers lifted it whole onto two long lines of trailers and drove it down the hill at a speed of half a kilometre an hour, while the King looked on and thousands of people lined the road.</p>
+<p>(1) ____</p>
+<p>It also owes to it the cracks. As the miners follow the ore deeper and deeper beneath the houses, the ground above slowly gives way. In 2004 the company informed the council, by letter, that the centre of the town would have to be moved.</p>
+<p>(2) ____</p>
+<p>So a new site was chosen, three kilometres to the east, and the architects were called in. Most of the old buildings would be pulled down and replaced with modern ones. A small number, which were judged to be part of the soul of the place, would be taken along.</p>
+<p>(3) ____</p>
+<p>The church, however, was on everybody's list. It had been voted the most beautiful building in Sweden. To allow it to pass, a road had to be widened from nine metres to twenty-four, and a bridge was taken down. Inside, the great altar painting was wrapped up like a parcel.</p>
+<p>(4) ____</p>
+<p>It is not difficult to see why. Whatever is gained by such an operation, a town is more than a collection of its buildings. One woman told me that she had gone to look for the corner where she had been kissed for the first time, and had found a fence.</p>
+<p>(5) ____</p>
+<p>He may have to learn quickly. In the very week of the celebrations, the company announced that the damage would extend further than had been calculated, and that another six thousand people would need to leave their homes over the next ten years.</p>
+<p>(6) ____</p>
+<p>I walked up to the old site on my last evening. Where the church had stood there was a rectangle of bare earth, very neat, with a few birch trees round it. Someone had left a candle there, in a jar. It was past nine, and the light was only just beginning to go. In a few hours, from somewhere far below, as happens at about half past one every night, there would come a dull thud, and the cups in the cupboards would tremble, and nobody in Kiruna would wake up.</p>`,
+    paragraphs: [
+      {
+        id: "A",
+        text: "People who were there at the time recall that it was treated at first as a kind of joke. You could move a family, or a statue. You could not move six thousand people, a railway station and a graveyard. But there were only two alternatives, and neither was attractive: to close the mine, or to wait."
+      },
+      {
+        id: "B",
+        text: "The company, which is owned by the state, has compensated the inhabitants generously, and few would claim that it has behaved badly. The new centre is handsome and warm, and there are shops there that the old one never had. But the rents are higher, and the wind, for some reason, seems to be stronger. 'It's like getting a new sofa,' one shopkeeper remarked. 'It's better. You just don't know how to sit on it yet.'"
+      },
+      {
+        id: "C",
+        text: "For the Sami, who were herding reindeer here long before anyone thought of digging, there is a certain bitter familiarity in all this. Their paths were cut by the first railway, and they will be cut again by the next mine. Nobody has offered to move those on a trailer."
+      },
+      {
+        id: "D",
+        text: "Deciding which was no simple matter. How do you measure the soul of a place? The residents were asked, and their replies were not always what the experts had hoped for. There was less support than expected for the prize-winning town hall, and a great deal of it for a row of plain yellow wooden houses, and for a certain hot-dog stand."
+      },
+      {
+        id: "E",
+        text: "In the end the plan was rejected by a narrow majority. The mine closed the following year, the workers moved away in search of employment, and the church was turned into a museum, where visitors can still see the original altar painting in the place for which it was made."
+      },
+      {
+        id: "F",
+        text: "The journey took two days. Those who were present describe an odd mixture of carnival and funeral. There was a coffee party, there was music, and there were live pictures on television around the clock. There were also a good many people who stood without speaking, and some who had to turn away."
+      },
+      {
+        id: "G",
+        text: "Kiruna, in the far north of Sweden, had been preparing for that day for two decades. The town was built on iron, in the most literal sense. It was founded in 1900 for the workers of what is now the largest underground iron mine in the world, and it owes to that mine its hospital, its school and its existence."
+      }
+    ],
+    questions: [
+      {
+        id: "p7_s17_q1",
+        gap: 1,
+        answer: "G",
+        explanation: "\"That day\" is the day on which the church was moved. \"It also owes to it the cracks\" continues \"it owes to that mine its hospital...\"."
+      },
+      {
+        id: "p7_s17_q2",
+        gap: 2,
+        answer: "A",
+        explanation: "\"It was treated at first as a kind of joke\" refers to the news in the letter, and \"So a new site was chosen\" follows from the lack of alternatives."
+      },
+      {
+        id: "p7_s17_q3",
+        gap: 3,
+        answer: "D",
+        explanation: "\"Deciding which\" refers to the buildings that would be taken along. \"The church, however, was on everybody's list\" follows."
+      },
+      {
+        id: "p7_s17_q4",
+        gap: 4,
+        answer: "F",
+        explanation: "\"The journey\" is that of the church. \"It is not difficult to see why\" refers to the people who turned away."
+      },
+      {
+        id: "p7_s17_q5",
+        gap: 5,
+        answer: "B",
+        explanation: "It gives the advantages and disadvantages of the new centre. \"He may have to learn quickly\" refers to the shopkeeper."
+      },
+      {
+        id: "p7_s17_q6",
+        gap: 6,
+        answer: "C",
+        explanation: "\"All this\" refers to people being forced to leave because of the mine, and it adds the experience of the Sami."
+      }
+    ]
   }
 ];

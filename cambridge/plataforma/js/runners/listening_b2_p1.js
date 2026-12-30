@@ -1,4 +1,5 @@
 import { saveResult } from '../auth.js';
+import { audioscript } from './audioscript.js';
 
 let exercise = null;
 let answers = {};
@@ -172,9 +173,10 @@ function showReview(exercises) {
       <p style="margin-bottom:.5rem"><strong>${q.question}</strong></p>
       <p><strong>Your answer:</strong> ${userAns >= 0 ? `${String.fromCharCode(65 + userAns)}. ${q.options[userAns]}` : '<em>Not answered</em>'}</p>
       <p><strong>Correct answer:</strong> <span style="color:#22c55e;font-weight:600">${String.fromCharCode(65 + q.answer)}. ${q.options[q.answer]}</span></p>
-      <p style="border-top:1px solid var(--color-border);padding-top:.75rem;margin-top:.75rem">
+      ${q.explanation ? `<p style="border-top:1px solid var(--color-border);padding-top:.75rem;margin-top:.75rem">
         <strong>Explanation:</strong> ${q.explanation}
-      </p>
+      </p>` : ''}
+      ${audioscript(q.script)}
     `;
     list.appendChild(div);
   });

@@ -398,5 +398,283 @@ export const EXERCISES_A2_READING_P1 = [
         explanation: "Ben will be at his grandpa's house, so he wants his mum to pick him up there and not at the sports centre."
       }
     ]
+  },
+  {
+    title: "Signs, notices and messages – Set 6",
+    text_preview: "Six short texts: signs, notices and messages. Choose the correct answer for each one",
+    questions: [
+      {
+        id: "a2_r_p1_e6_q1",
+        reading_text: "<div style=\"border:2px solid var(--color-border);border-radius:8px;padding:1rem;background:var(--color-surface);max-width:340px;text-align:center\"><p style=\"font-weight:700\">CASTLE GARDENS</p><p>🐕 Dogs welcome, but keep them on a lead.</p></div>",
+        text: "What does this sign say about dogs?",
+        options: ["They must wait outside the gardens.", "They can run freely in the gardens.", "They can come in if you hold them on a lead."],
+        answer: 2,
+        explanation: "Dogs are welcome, but you have to keep them on a lead."
+      },
+      {
+        id: "a2_r_p1_e6_q2",
+        reading_text: "<div style=\"border:2px solid var(--color-border);border-radius:8px;padding:1rem;background:var(--color-surface);max-width:340px;text-align:left\"><p style=\"font-weight:700\">💬 Marta</p><p>Hi Leo! I left my blue jacket at your house last night. Can you bring it to school tomorrow? I need it for the trip on Friday. Thanks!</p></div>",
+        text: "What does Marta want Leo to do?",
+        options: ["lend her a jacket for the trip", "bring the jacket on Friday", "give her the jacket tomorrow"],
+        answer: 2,
+        explanation: "The jacket is hers and she wants Leo to bring it to school tomorrow. She needs it on Friday."
+      },
+      {
+        id: "a2_r_p1_e6_q3",
+        reading_text: "<div style=\"border:2px solid var(--color-border);border-radius:8px;padding:1rem;background:var(--color-surface);max-width:340px;text-align:center\"><p style=\"font-weight:700\">LIFT NOT WORKING</p><p>Please use the stairs next to the shop.</p></div>",
+        text: "What should you do?",
+        options: ["walk up or down", "wait next to the shop", "take a different lift"],
+        answer: 0,
+        explanation: "The lift is broken, so you have to use the stairs."
+      },
+      {
+        id: "a2_r_p1_e6_q4",
+        reading_text: "<div style=\"border:2px solid var(--color-border);border-radius:8px;padding:1rem;background:var(--color-surface);max-width:340px;text-align:center\"><p style=\"font-weight:700\">BIKES FOR HIRE</p><p>£5 an hour – £20 all day</p><p>Children under 8: half price</p></div>",
+        text: "Which is correct?",
+        options: [
+          "It is cheaper to pay for the day than for six hours.",
+          "Children under eight can hire a bike free.",
+          "You can only hire a bike for one hour."
+        ],
+        answer: 0,
+        explanation: "Six hours at £5 is £30, but the whole day is only £20. Children pay half, so it is not free."
+      },
+      {
+        id: "a2_r_p1_e6_q5",
+        reading_text: "<div style=\"border:2px solid var(--color-border);border-radius:8px;padding:1rem;background:var(--color-surface);max-width:340px;text-align:left\"><p style=\"font-weight:700\">✉️ To: Class 4B</p><p>There is no swimming class this Thursday because the pool is closed. We will play basketball in the gym, so bring your trainers, not your swimming things!</p><p>Mr Reed</p></div>",
+        text: "Why did Mr Reed write this email?",
+        options: [
+          "to say that Thursday's class is at a different time",
+          "to tell students about a change of activity",
+          "to ask students to join the basketball team"
+        ],
+        answer: 1,
+        explanation: "The pool is closed, so they will play basketball in the gym instead of swimming."
+      },
+      {
+        id: "a2_r_p1_e6_q6",
+        reading_text: "<div style=\"border:2px solid var(--color-border);border-radius:8px;padding:1rem;background:var(--color-surface);max-width:340px;text-align:center\"><p style=\"font-weight:700\">LOST</p><p>Small grey cat, white feet. Answers to the name of Smoky. Last seen in Park Street on Sunday.</p><p>Please call Anna: 0555 314 220</p></div>",
+        text: "Who should phone Anna?",
+        options: ["someone who wants to buy a cat", "someone who has seen Smoky", "someone who has lost a cat"],
+        answer: 1,
+        explanation: "Anna has lost her cat and wants to hear from anyone who has seen it."
+      }
+    ]
+  },
+  {
+    title: "Signs, notices and messages – Set 7",
+    text_preview: "Six short texts: signs, notices and messages. Choose the correct answer for each one",
+    questions: [
+      {
+        id: "a2_r_p1_e7_q1",
+        reading_text: "<div style=\"border:2px solid var(--color-border);border-radius:8px;padding:1rem;background:var(--color-surface);max-width:340px;text-align:center\"><p style=\"font-weight:700\">CITY LIBRARY</p><p>New! Borrow up to 6 books for 3 weeks.</p></div>",
+        text: "What is different at the library now?",
+        options: ["the price of the books", "the days when it is open", "the number of books you can take home"],
+        answer: 2,
+        explanation: "The word \"New!\" goes with \"borrow up to 6 books for 3 weeks\"."
+      },
+      {
+        id: "a2_r_p1_e7_q2",
+        reading_text: "<div style=\"border:2px solid var(--color-border);border-radius:8px;padding:1rem;background:var(--color-surface);max-width:340px;text-align:left\"><p style=\"font-weight:700\">💬 Dad</p><p>I'm going to be home late today. There's soup in the fridge. Heat it for you and your sister, and don't forget to walk the dog before dinner. See you at 9!</p></div>",
+        text: "What should the child do first?",
+        options: ["take the dog out", "make some soup", "eat with Dad"],
+        answer: 0,
+        explanation: "Dad says to walk the dog before dinner."
+      },
+      {
+        id: "a2_r_p1_e7_q3",
+        reading_text: "<div style=\"border:2px solid var(--color-border);border-radius:8px;padding:1rem;background:var(--color-surface);max-width:340px;text-align:center\"><p style=\"font-weight:700\">CAFÉ BLU</p><p>Students: show your card and get a free drink with any sandwich.</p></div>",
+        text: "Students can get a free drink if they",
+        options: ["buy a sandwich.", "bring a friend.", "pay by card."],
+        answer: 0,
+        explanation: "The drink is free \"with any sandwich\". The card is the student card, not a bank card."
+      },
+      {
+        id: "a2_r_p1_e7_q4",
+        reading_text: "<div style=\"border:2px solid var(--color-border);border-radius:8px;padding:1rem;background:var(--color-surface);max-width:340px;text-align:center\"><p style=\"font-weight:700\">MUSEUM SHOP</p><p>Please pay here before you go up to the first floor.</p></div>",
+        text: "What do you have to do?",
+        options: ["pay on the first floor", "pay before going upstairs", "leave your shopping here"],
+        answer: 1,
+        explanation: "You must pay here, and then you can go up to the first floor."
+      },
+      {
+        id: "a2_r_p1_e7_q5",
+        reading_text: "<div style=\"border:2px solid var(--color-border);border-radius:8px;padding:1rem;background:var(--color-surface);max-width:340px;text-align:left\"><p style=\"font-weight:700\">✉️ From: Kim</p><p>Hi Ben,</p><p>Thanks for the invitation to your party! I'd love to come, but my football match doesn't finish until six. Is it OK if I get there at about half past six?</p><p>Kim</p></div>",
+        text: "What is Kim asking Ben?",
+        options: ["if the party can start later", "if she can arrive late", "if he can come to her match"],
+        answer: 1,
+        explanation: "Kim wants to come, but she can only get there at about 6.30."
+      },
+      {
+        id: "a2_r_p1_e7_q6",
+        reading_text: "<div style=\"border:2px solid var(--color-border);border-radius:8px;padding:1rem;background:var(--color-surface);max-width:340px;text-align:center\"><p style=\"font-weight:700\">DANGER!</p><p>Ice on path. Walk slowly.</p></div>",
+        text: "What does this sign tell you?",
+        options: ["You can't walk here in winter.", "Take a different path.", "Be careful when you walk here."],
+        answer: 2,
+        explanation: "The path is icy, so you have to walk slowly. It doesn't say that it is closed."
+      }
+    ]
+  },
+  {
+    title: "Signs, notices and messages – Set 8",
+    text_preview: "Six short texts: signs, notices and messages. Choose the correct answer for each one",
+    questions: [
+      {
+        id: "a2_r_p1_e8_q1",
+        reading_text: "<div style=\"border:2px solid var(--color-border);border-radius:8px;padding:1rem;background:var(--color-surface);max-width:340px;text-align:center\"><p style=\"font-weight:700\">FOR SALE</p><p>Boy's bike, red, nearly new. Too small for my son now. £45.</p><p>Tel: 0555 782 116 after 5 p.m.</p></div>",
+        text: "Why is the person selling the bike?",
+        options: ["It is very old.", "It isn't the right size any more.", "Their son wants a different colour."],
+        answer: 1,
+        explanation: "The bike is \"too small for my son now\". It is nearly new."
+      },
+      {
+        id: "a2_r_p1_e8_q2",
+        reading_text: "<div style=\"border:2px solid var(--color-border);border-radius:8px;padding:1rem;background:var(--color-surface);max-width:340px;text-align:left\"><p style=\"font-weight:700\">💬 Priya</p><p>The cinema is full tonight! 😞 But there are tickets for tomorrow at 7. Shall I buy two? Tell me before 5 because the ticket office closes then.</p></div>",
+        text: "What must Priya's friend do before five o'clock?",
+        options: ["buy two tickets", "answer Priya's message", "go to the cinema"],
+        answer: 1,
+        explanation: "Priya will buy the tickets, but she needs an answer before 5."
+      },
+      {
+        id: "a2_r_p1_e8_q3",
+        reading_text: "<div style=\"border:2px solid var(--color-border);border-radius:8px;padding:1rem;background:var(--color-surface);max-width:340px;text-align:center\"><p style=\"font-weight:700\">HILL FARM SHOP</p><p>Fresh eggs every day.<br>Closed for lunch 1–2 p.m.</p></div>",
+        text: "When can't you buy eggs?",
+        options: ["at noon", "at three o'clock", "at half past one"],
+        answer: 2,
+        explanation: "The shop is closed from one to two."
+      },
+      {
+        id: "a2_r_p1_e8_q4",
+        reading_text: "<div style=\"border:2px solid var(--color-border);border-radius:8px;padding:1rem;background:var(--color-surface);max-width:340px;text-align:center\"><p style=\"font-weight:700\">SCHOOL TRIP</p><p>Bring a packed lunch and wear strong shoes. The coach will not wait for late students!</p></div>",
+        text: "What must students do on the day of the trip?",
+        options: ["be on time", "buy lunch at a café", "wait for other students"],
+        answer: 0,
+        explanation: "The coach will not wait, so they have to arrive on time. They must bring their own lunch."
+      },
+      {
+        id: "a2_r_p1_e8_q5",
+        reading_text: "<div style=\"border:2px solid var(--color-border);border-radius:8px;padding:1rem;background:var(--color-surface);max-width:340px;text-align:left\"><p style=\"font-weight:700\">✉️ To: Tom</p><p>Tom,</p><p>Your guitar lesson is on Wednesday this week, not Tuesday, because I have to go to the dentist. Same time, same place!</p><p>Mrs Hall</p></div>",
+        text: "What is different about Tom's lesson?",
+        options: ["the day", "the time", "the room"],
+        answer: 0,
+        explanation: "It is on Wednesday, not Tuesday. The time and the place are the same."
+      },
+      {
+        id: "a2_r_p1_e8_q6",
+        reading_text: "<div style=\"border:2px solid var(--color-border);border-radius:8px;padding:1rem;background:var(--color-surface);max-width:340px;text-align:center\"><p style=\"font-weight:700\">QUIET PLEASE</p><p>Exam in this room until 12.30</p></div>",
+        text: "What does this notice say?",
+        options: ["You can go in quietly now.", "The exam starts at 12.30.", "Don't make a noise before 12.30."],
+        answer: 2,
+        explanation: "The exam finishes at 12.30, so people outside must be quiet until then."
+      }
+    ]
+  },
+  {
+    title: "Signs, notices and messages – Set 9",
+    text_preview: "Six short texts: signs, notices and messages. Choose the correct answer for each one",
+    questions: [
+      {
+        id: "a2_r_p1_e9_q1",
+        reading_text: "<div style=\"border:2px solid var(--color-border);border-radius:8px;padding:1rem;background:var(--color-surface);max-width:340px;text-align:center\"><p style=\"font-weight:700\">BUS 14</p><p>This bus does not stop at the hospital on Sundays.</p></div>",
+        text: "You can use this bus to go to the hospital",
+        options: ["only at the weekend.", "every day.", "from Monday to Saturday."],
+        answer: 2,
+        explanation: "It doesn't stop at the hospital on Sundays, but it does on the other days."
+      },
+      {
+        id: "a2_r_p1_e9_q2",
+        reading_text: "<div style=\"border:2px solid var(--color-border);border-radius:8px;padding:1rem;background:var(--color-surface);max-width:340px;text-align:left\"><p style=\"font-weight:700\">💬 Jack</p><p>Sorry, I can't find your maths book anywhere! I'll look again in my room tonight. If I don't find it, I'll buy you a new one.</p></div>",
+        text: "What does Jack say about the book?",
+        options: ["He has bought a new one.", "He will try to find it again.", "He gave it back."],
+        answer: 1,
+        explanation: "He is going to look again tonight. He will only buy a new one if he doesn't find it."
+      },
+      {
+        id: "a2_r_p1_e9_q3",
+        reading_text: "<div style=\"border:2px solid var(--color-border);border-radius:8px;padding:1rem;background:var(--color-surface);max-width:340px;text-align:center\"><p style=\"font-weight:700\">STAR GYM</p><p>Under 16? You can only use the gym with an adult.</p></div>",
+        text: "Who can't use the gym alone?",
+        options: ["a twenty-year-old", "a sixteen-year-old", "a fifteen-year-old"],
+        answer: 2,
+        explanation: "People under 16 need to be with an adult."
+      },
+      {
+        id: "a2_r_p1_e9_q4",
+        reading_text: "<div style=\"border:2px solid var(--color-border);border-radius:8px;padding:1rem;background:var(--color-surface);max-width:340px;text-align:center\"><p style=\"font-weight:700\">TODAY'S SPECIAL</p><p>Fish and rice £8</p><p>Sorry, no chicken today</p></div>",
+        text: "What does the menu tell customers?",
+        options: ["There is something they can't order.", "The chicken costs £8.", "The fish is finished."],
+        answer: 0,
+        explanation: "There is no chicken today. The fish and rice is £8."
+      },
+      {
+        id: "a2_r_p1_e9_q5",
+        reading_text: "<div style=\"border:2px solid var(--color-border);border-radius:8px;padding:1rem;background:var(--color-surface);max-width:340px;text-align:left\"><p style=\"font-weight:700\">✉️ From: Aunt Rosa</p><p>Dear Lucy,</p><p>I hope you like the scarf! If you don't like the colour, take it back to the shop and change it. The receipt is in the box.</p><p>Love, Aunt Rosa</p></div>",
+        text: "What can Lucy do with the scarf?",
+        options: ["send it back to her aunt", "change it for a different one", "get another one free"],
+        answer: 1,
+        explanation: "She can take it to the shop and change it if she doesn't like the colour."
+      },
+      {
+        id: "a2_r_p1_e9_q6",
+        reading_text: "<div style=\"border:2px solid var(--color-border);border-radius:8px;padding:1rem;background:var(--color-surface);max-width:340px;text-align:center\"><p style=\"font-weight:700\">PHOTO CLUB</p><p>Meeting moved from Room 6 to Room 9. Start time is still 4 p.m.</p></div>",
+        text: "What information is new?",
+        options: ["where the meeting is", "when the meeting starts", "who can come to the meeting"],
+        answer: 0,
+        explanation: "Only the room is different: 9, not 6."
+      }
+    ]
+  },
+  {
+    title: "Signs, notices and messages – Set 10",
+    text_preview: "Six short texts: signs, notices and messages. Choose the correct answer for each one",
+    questions: [
+      {
+        id: "a2_r_p1_e10_q1",
+        reading_text: "<div style=\"border:2px solid var(--color-border);border-radius:8px;padding:1rem;background:var(--color-surface);max-width:340px;text-align:center\"><p style=\"font-weight:700\">SWIMMING POOL</p><p>Please have a shower before you get into the water.</p></div>",
+        text: "When do you have to have a shower?",
+        options: ["before you swim", "after you swim", "before you go home"],
+        answer: 0,
+        explanation: "The sign asks people to have a shower before they get into the water."
+      },
+      {
+        id: "a2_r_p1_e10_q2",
+        reading_text: "<div style=\"border:2px solid var(--color-border);border-radius:8px;padding:1rem;background:var(--color-surface);max-width:340px;text-align:left\"><p style=\"font-weight:700\">💬 Ella</p><p>I'm at the station but my train is 40 minutes late. Don't wait for me outside, it's cold. Go to the café and I'll meet you there!</p></div>",
+        text: "Where does Ella want to meet her friend?",
+        options: ["in the café", "outside the station", "on the train"],
+        answer: 0,
+        explanation: "She tells her friend to go to the café because it is cold outside."
+      },
+      {
+        id: "a2_r_p1_e10_q3",
+        reading_text: "<div style=\"border:2px solid var(--color-border);border-radius:8px;padding:1rem;background:var(--color-surface);max-width:340px;text-align:center\"><p style=\"font-weight:700\">BOOK FAIR</p><p>All children's books £2 each.<br>Buy 3 and get 1 free!</p></div>",
+        text: "How many books can you get if you pay for three?",
+        options: ["three", "two", "four"],
+        answer: 2,
+        explanation: "If you buy three, you get one more free."
+      },
+      {
+        id: "a2_r_p1_e10_q4",
+        reading_text: "<div style=\"border:2px solid var(--color-border);border-radius:8px;padding:1rem;background:var(--color-surface);max-width:340px;text-align:center\"><p style=\"font-weight:700\">PLEASE DO NOT FEED THE DUCKS</p><p>Bread makes them ill.</p></div>",
+        text: "Why shouldn't you give bread to the ducks?",
+        options: ["They aren't hungry.", "It is bad for them.", "It makes the park dirty."],
+        answer: 1,
+        explanation: "Bread makes the ducks ill."
+      },
+      {
+        id: "a2_r_p1_e10_q5",
+        reading_text: "<div style=\"border:2px solid var(--color-border);border-radius:8px;padding:1rem;background:var(--color-surface);max-width:340px;text-align:left\"><p style=\"font-weight:700\">✉️ To: All drama students</p><p>The costumes for the school play are here! Come to the hall at lunchtime on Monday to try yours on. If it doesn't fit, Miss Carter can make it bigger or smaller.</p><p>Mr Diaz</p></div>",
+        text: "Why should students go to the hall on Monday?",
+        options: ["to help Miss Carter make the costumes", "to practise the play", "to see if their costume is the right size"],
+        answer: 2,
+        explanation: "They have to try their costume on. If it doesn't fit, Miss Carter will change it."
+      },
+      {
+        id: "a2_r_p1_e10_q6",
+        reading_text: "<div style=\"border:2px solid var(--color-border);border-radius:8px;padding:1rem;background:var(--color-surface);max-width:340px;text-align:center\"><p style=\"font-weight:700\">MOUNTAIN HOTEL</p><p>Breakfast 7–10.<br>Leaving early? Ask for a breakfast box the night before.</p></div>",
+        text: "Who should ask for a breakfast box?",
+        options: ["guests who get up late", "guests who leave before seven", "guests who arrive at night"],
+        answer: 1,
+        explanation: "Breakfast starts at 7, so people who leave earlier can ask for a box."
+      }
+    ]
   }
 ];

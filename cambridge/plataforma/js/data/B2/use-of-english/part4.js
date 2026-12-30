@@ -755,5 +755,300 @@ export const EXERCISES_B2_UOE_P4 = [
         "explanation": "Indirect reported question using 'if'. The past simple changes back to a past perfect form."
       }
     ]
+  },
+  {
+    title: "Key Word Transformations — Set 13",
+    questions: [
+      {
+        id: "b2_uoe_p4_e13_q25",
+        original: "It was such a boring lecture that half the audience left.",
+        keyword: "SO",
+        gapped: "The lecture _____________ that half the audience left.",
+        answer: "WAS SO BORING",
+        full_answer: "The lecture WAS SO BORING that half the audience left.",
+        explanation: "\"Such a + adjective + noun + that\" becomes \"so + adjective + that\"."
+      },
+      {
+        id: "b2_uoe_p4_e13_q26",
+        original: "I regret selling my old guitar.",
+        keyword: "WISH",
+        gapped: "I _____________ my old guitar.",
+        answer: "WISH I HADN'T SOLD / WISH I HAD NOT SOLD / WISH THAT I HADN'T SOLD",
+        full_answer: "I WISH I HADN'T SOLD my old guitar.",
+        explanation: "\"Wish + past perfect\" expresses regret about the past."
+      },
+      {
+        id: "b2_uoe_p4_e13_q27",
+        original: "They will open the new sports centre in May.",
+        keyword: "BE",
+        gapped: "The new sports centre _____________ in May.",
+        answer: "WILL BE OPENED / IS GOING TO BE OPENED / IS TO BE OPENED",
+        full_answer: "The new sports centre WILL BE OPENED in May.",
+        explanation: "Passive with a future meaning."
+      },
+      {
+        id: "b2_uoe_p4_e13_q28",
+        original: "\"Did you lock the door?\" my mother asked me.",
+        keyword: "IF",
+        gapped: "My mother asked me _____________ the door.",
+        answer: "IF I HAD LOCKED",
+        full_answer: "My mother asked me IF I HAD LOCKED the door.",
+        explanation: "Reported yes/no question: \"if\" + past perfect, with the word order of a statement."
+      },
+      {
+        id: "b2_uoe_p4_e13_q29",
+        original: "Nobody in my class is taller than Hugo.",
+        keyword: "THE",
+        gapped: "Hugo _____________ in my class.",
+        answer: "IS THE TALLEST PERSON / IS THE TALLEST STUDENT / IS THE TALLEST BOY / IS THE TALLEST",
+        full_answer: "Hugo IS THE TALLEST PERSON in my class.",
+        explanation: "A comparative with \"nobody\" becomes a superlative."
+      },
+      {
+        id: "b2_uoe_p4_e13_q30",
+        original: "Laura started working here six years ago.",
+        keyword: "FOR",
+        gapped: "Laura _____________ six years.",
+        answer: "HAS WORKED HERE FOR / HAS BEEN WORKING HERE FOR",
+        full_answer: "Laura HAS WORKED HERE FOR six years.",
+        explanation: "Present perfect + \"for\" + a period of time for an action that continues."
+      }
+    ]
+  },
+  {
+    title: "Key Word Transformations — Set 14",
+    questions: [
+      {
+        id: "b2_uoe_p4_e14_q25",
+        original: "I'm sure it was Peter who left this message.",
+        keyword: "MUST",
+        gapped: "It _____________ Peter who left this message.",
+        answer: "MUST HAVE BEEN",
+        full_answer: "It MUST HAVE BEEN Peter who left this message.",
+        explanation: "\"Must have + past participle\" expresses a logical deduction about the past."
+      },
+      {
+        id: "b2_uoe_p4_e14_q26",
+        original: "The film was so confusing that I couldn't follow the story.",
+        keyword: "TOO",
+        gapped: "The film was _____________ to follow.",
+        answer: "TOO CONFUSING FOR ME",
+        full_answer: "The film was TOO CONFUSING FOR ME to follow.",
+        explanation: "\"Too + adjective + for somebody + to do\" expresses a negative result."
+      },
+      {
+        id: "b2_uoe_p4_e14_q27",
+        original: "We had to cancel the picnic because of the rain.",
+        keyword: "CALL",
+        gapped: "We had to _____________ because of the rain.",
+        answer: "CALL OFF THE PICNIC / CALL THE PICNIC OFF",
+        full_answer: "We had to CALL OFF THE PICNIC because of the rain.",
+        explanation: "\"Call off\" = cancel."
+      },
+      {
+        id: "b2_uoe_p4_e14_q28",
+        original: "Would you mind turning the music down?",
+        keyword: "COULD",
+        gapped: "I _____________ turn the music down.",
+        answer: "WAS WONDERING IF YOU COULD",
+        full_answer: "I WAS WONDERING IF YOU COULD turn the music down.",
+        explanation: "\"I was wondering if you could...\" is a polite way of asking for something."
+      },
+      {
+        id: "b2_uoe_p4_e14_q29",
+        original: "Although he was ill, Omar took the exam.",
+        keyword: "SPITE",
+        gapped: "Omar took the exam _____________ ill.",
+        answer: "IN SPITE OF BEING / IN SPITE OF HIS BEING",
+        full_answer: "Omar took the exam IN SPITE OF BEING ill.",
+        explanation: "\"In spite of + -ing\" expresses contrast."
+      },
+      {
+        id: "b2_uoe_p4_e14_q30",
+        original: "It isn't necessary for you to bring any food to the party.",
+        keyword: "NEED",
+        gapped: "You _____________ any food to the party.",
+        answer: "DON'T NEED TO BRING / DO NOT NEED TO BRING / NEED NOT BRING / NEEDN'T BRING",
+        full_answer: "You DON'T NEED TO BRING any food to the party.",
+        explanation: "\"Don't need to\" expresses that something isn't necessary."
+      }
+    ]
+  },
+  {
+    title: "Key Word Transformations — Set 15",
+    questions: [
+      {
+        id: "b2_uoe_p4_e15_q25",
+        original: "My brother can't cook as well as I can.",
+        keyword: "BETTER",
+        gapped: "I am _____________ my brother.",
+        answer: "BETTER AT COOKING THAN / A BETTER COOK THAN",
+        full_answer: "I am BETTER AT COOKING THAN my brother.",
+        explanation: "\"Be good at + -ing\" in the comparative form: \"better at\"."
+      },
+      {
+        id: "b2_uoe_p4_e15_q26",
+        original: "It's possible that Sara didn't get your email.",
+        keyword: "MIGHT",
+        gapped: "Sara _____________ your email.",
+        answer: "MIGHT NOT HAVE GOT / MIGHT NOT HAVE RECEIVED / MIGHT NOT HAVE GOTTEN",
+        full_answer: "Sara MIGHT NOT HAVE GOT your email.",
+        explanation: "\"Might not have + past participle\" expresses a possibility about the past."
+      },
+      {
+        id: "b2_uoe_p4_e15_q27",
+        original: "The last time I saw Daniel was at his wedding.",
+        keyword: "NOT",
+        gapped: "I _____________ his wedding.",
+        answer: "HAVE NOT SEEN DANIEL SINCE",
+        full_answer: "I HAVE NOT SEEN DANIEL SINCE his wedding.",
+        explanation: "\"The last time I saw...\" becomes the present perfect negative with \"since\"."
+      },
+      {
+        id: "b2_uoe_p4_e15_q28",
+        original: "They say the actor is living in Portugal.",
+        keyword: "SAID",
+        gapped: "The actor _____________ living in Portugal.",
+        answer: "IS SAID TO BE",
+        full_answer: "The actor IS SAID TO BE living in Portugal.",
+        explanation: "Passive with a reporting verb: \"is said to be + -ing\"."
+      },
+      {
+        id: "b2_uoe_p4_e15_q29",
+        original: "\"I'm sorry I broke the window,\" said Tom.",
+        keyword: "APOLOGISED",
+        gapped: "Tom _____________ the window.",
+        answer: "APOLOGISED FOR BREAKING / APOLOGISED FOR HAVING BROKEN",
+        full_answer: "Tom APOLOGISED FOR BREAKING the window.",
+        explanation: "\"Apologise for + -ing\"."
+      },
+      {
+        id: "b2_uoe_p4_e15_q30",
+        original: "I would only lend him money if he promised to give it back.",
+        keyword: "UNLESS",
+        gapped: "I wouldn't lend him money _____________ to give it back.",
+        answer: "UNLESS HE PROMISED",
+        full_answer: "I wouldn't lend him money UNLESS HE PROMISED to give it back.",
+        explanation: "\"Unless\" = if not: \"wouldn't... unless he promised\"."
+      }
+    ]
+  },
+  {
+    title: "Key Word Transformations — Set 16",
+    questions: [
+      {
+        id: "b2_uoe_p4_e16_q25",
+        original: "It's a waste of time trying to persuade her.",
+        keyword: "POINT",
+        gapped: "There's _____________ to persuade her.",
+        answer: "NO POINT IN TRYING / NO POINT TRYING / NO POINT IN YOUR TRYING",
+        full_answer: "There's NO POINT IN TRYING to persuade her.",
+        explanation: "\"There's no point in + -ing\" = it isn't useful."
+      },
+      {
+        id: "b2_uoe_p4_e16_q26",
+        original: "The hairdresser cut my hair yesterday.",
+        keyword: "HAD",
+        gapped: "I _____________ yesterday.",
+        answer: "HAD MY HAIR CUT",
+        full_answer: "I HAD MY HAIR CUT yesterday.",
+        explanation: "\"Have something done\" = another person does it for you."
+      },
+      {
+        id: "b2_uoe_p4_e16_q27",
+        original: "I haven't got enough money, so I can't travel this summer.",
+        keyword: "IF",
+        gapped: "I would travel this summer _____________ money.",
+        answer: "IF I HAD ENOUGH / IF I HAD GOT ENOUGH",
+        full_answer: "I would travel this summer IF I HAD ENOUGH money.",
+        explanation: "Second conditional for an unreal situation in the present."
+      },
+      {
+        id: "b2_uoe_p4_e16_q28",
+        original: "We were surprised to see so few people at the concert.",
+        keyword: "EXPECTED",
+        gapped: "We _____________ people at the concert.",
+        answer: "HAD EXPECTED TO SEE MORE / EXPECTED TO SEE MORE",
+        full_answer: "We HAD EXPECTED TO SEE MORE people at the concert.",
+        explanation: "They saw few people, but they \"had expected to see more\"."
+      },
+      {
+        id: "b2_uoe_p4_e16_q29",
+        original: "The teacher made us write the essay again.",
+        keyword: "WERE",
+        gapped: "We _____________ the essay again.",
+        answer: "WERE MADE TO WRITE",
+        full_answer: "We WERE MADE TO WRITE the essay again.",
+        explanation: "\"Make somebody do\" becomes \"be made to do\" in the passive."
+      },
+      {
+        id: "b2_uoe_p4_e16_q30",
+        original: "Anna doesn't find it difficult to get up early any more.",
+        keyword: "USED",
+        gapped: "Anna _____________ up early now.",
+        answer: "IS USED TO GETTING / HAS GOT USED TO GETTING / HAS BECOME USED TO GETTING",
+        full_answer: "Anna IS USED TO GETTING up early now.",
+        explanation: "\"Be/get used to + -ing\" = be or become accustomed to something."
+      }
+    ]
+  },
+  {
+    title: "Key Word Transformations — Set 17",
+    questions: [
+      {
+        id: "b2_uoe_p4_e17_q25",
+        original: "Could you look after my cat while I'm away?",
+        keyword: "CARE",
+        gapped: "Could you _____________ my cat while I'm away?",
+        answer: "TAKE CARE OF",
+        full_answer: "Could you TAKE CARE OF my cat while I'm away?",
+        explanation: "\"Look after\" = \"take care of\"."
+      },
+      {
+        id: "b2_uoe_p4_e17_q26",
+        original: "There weren't any tickets left when we arrived.",
+        keyword: "SOLD",
+        gapped: "All the tickets _____________ when we arrived.",
+        answer: "HAD BEEN SOLD / HAD ALREADY BEEN SOLD / HAD BEEN SOLD OUT",
+        full_answer: "All the tickets HAD BEEN SOLD when we arrived.",
+        explanation: "Past perfect passive: the action was complete before they arrived."
+      },
+      {
+        id: "b2_uoe_p4_e17_q27",
+        original: "Joe drove slowly because he didn't want to have an accident.",
+        keyword: "ORDER",
+        gapped: "Joe drove slowly _____________ an accident.",
+        answer: "IN ORDER NOT TO HAVE / IN ORDER TO AVOID HAVING / IN ORDER TO AVOID",
+        full_answer: "Joe drove slowly IN ORDER NOT TO HAVE an accident.",
+        explanation: "\"In order (not) to\" expresses purpose."
+      },
+      {
+        id: "b2_uoe_p4_e17_q28",
+        original: "Being famous doesn't interest me at all.",
+        keyword: "INTERESTED",
+        gapped: "I _____________ famous at all.",
+        answer: "AM NOT INTERESTED IN BEING / 'M NOT INTERESTED IN BEING",
+        full_answer: "I AM NOT INTERESTED IN BEING famous at all.",
+        explanation: "\"Be interested in + -ing\"."
+      },
+      {
+        id: "b2_uoe_p4_e17_q29",
+        original: "It was wrong of you to speak to her like that.",
+        keyword: "SHOULD",
+        gapped: "You _____________ to her like that.",
+        answer: "SHOULD NOT HAVE SPOKEN / SHOULDN'T HAVE SPOKEN",
+        full_answer: "You SHOULD NOT HAVE SPOKEN to her like that.",
+        explanation: "\"Should not have + past participle\" criticises a past action."
+      },
+      {
+        id: "b2_uoe_p4_e17_q30",
+        original: "Nick is too young to vote.",
+        keyword: "OLD",
+        gapped: "Nick _____________ to vote.",
+        answer: "IS NOT OLD ENOUGH / ISN'T OLD ENOUGH",
+        full_answer: "Nick IS NOT OLD ENOUGH to vote.",
+        explanation: "\"Too young\" = \"not old enough\"."
+      }
+    ]
   }
 ];

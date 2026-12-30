@@ -1,4 +1,5 @@
 import { saveResult } from '../auth.js';
+import { audioscript } from './audioscript.js';
 
 let exercise = null;
 let answers = {};
@@ -141,6 +142,7 @@ function showReview(exercises) {
   let reviewHtml = `<div class="page-header"><h1 class="page-title">Review</h1></div><button class="btn" id="btn-back" style="margin-bottom:1.5rem">← Return</button><div style="display:flex;flex-direction:column;gap:1rem">`;
   
   exercise.extracts.forEach(ext => {
+    reviewHtml += `<h3 style="margin:1rem 0 0">${ext.title}</h3>`;
     ext.questions.forEach(q => {
       const sel = answers[q.id];
       const ok = sel === q.answer;
@@ -149,11 +151,12 @@ function showReview(exercises) {
           <p style="font-weight:bold">${q.question}</p>
           <p><strong>Your answer:</strong> ${sel !== -1 && sel !== undefined ? q.options[sel] : '<em>Not answered</em>'}</p>
           <p><strong>Correct:</strong> <span style="color:#22c55e;font-weight:600">${q.options[q.answer]}</span></p>
-          <p style="border-top:1px solid var(--color-border);padding-top:.75rem;margin-top:.75rem;font-size:0.9rem;">
+          ${q.explanation ? `<p style="border-top:1px solid var(--color-border);padding-top:.75rem;margin-top:.75rem;font-size:0.9rem;">
             <strong>Explanation:</strong> ${q.explanation}
-          </p>
+          </p>` : ''}
         </div>`;
     });
+    reviewHtml += audioscript(ext.script);
   });
 
   c.innerHTML = reviewHtml + '</div>';

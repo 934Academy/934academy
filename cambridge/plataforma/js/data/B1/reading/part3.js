@@ -877,5 +877,350 @@ export const EXERCISES_B1_READING_P3 = [
         explanation: "'I used to be quite shy at school, but now I'm happy to speak up in class and I'm not afraid to give my opinion.'"
       }
     ]
+  },
+  {
+    title: "Lighthouse volunteer Erin Walsh",
+    text_preview: "Erin Walsh describes the six months she spent looking after a lighthouse on a remote island...",
+    reading_text: `<h2>Lighthouse volunteer Erin Walsh</h2>
+<p>When I told people that I was going to spend six months on an island with no shops, no roads and only one other person, most of them thought I'd had an argument with my family. In fact, I'd simply seen an advertisement. An organisation that protects old lighthouses needed two volunteers, and I'd just finished university without the slightest idea of what to do next. I applied because I wanted time to think.</p>
+<p>The other volunteer was Callum, a retired engineer of sixty-eight. I must admit that my heart sank when we met on the boat. What would we talk about for half a year? But Callum turned out to be the best thing about the whole experience. He taught me how to repair almost anything, and I taught him how to cook something other than beans. We didn't spend every minute together, and I think that's why it worked.</p>
+<p>I had imagined long afternoons with a book, but there was always something that needed doing. We painted walls, checked the weather instruments three times a day and counted seabirds for a group of scientists. In good weather, visitors came by boat, and I showed them round. I'm quite a shy person, and at first I used to practise my speech in front of the seals! By August I was actually looking forward to the boats.</p>
+<p>The storms were another matter. In October the wind was so strong that we couldn't open the door for two days, and the supply boat didn't come for three weeks. We had enough food, but I missed fresh fruit so much that I dreamed about oranges. Strangely, I didn't miss my phone at all.</p>
+<p>People often ask whether I'd go back. I would, but not for so long, and not in winter. What I brought home with me isn't a love of islands. It's the knowledge that when something breaks, I can probably fix it. I've just started training as an engineer, and Callum has promised to help me with the maths.</p>`,
+    questions: [
+      {
+        id: "b1_r_p3_e13_q11",
+        text: "Why did Erin decide to go to the island?",
+        options: [
+          "She didn't know what to do with her future.",
+          "She had argued with her family.",
+          "She had always loved lighthouses.",
+          "She needed to earn some money."
+        ],
+        answer: 0,
+        explanation: "She had just finished university \"without the slightest idea of what to do next\" and wanted time to think."
+      },
+      {
+        id: "b1_r_p3_e13_q12",
+        text: "How did Erin feel when she first met Callum?",
+        options: [
+          "pleased that he had so much experience",
+          "worried that they would have nothing in common",
+          "surprised that he could cook",
+          "annoyed that she wouldn't be alone"
+        ],
+        answer: 1,
+        explanation: "Her \"heart sank\" and she wondered what they would talk about for half a year."
+      },
+      {
+        id: "b1_r_p3_e13_q13",
+        text: "What does Erin say about her daily life on the island?",
+        options: [
+          "She had plenty of time to read.",
+          "She enjoyed counting birds more than painting.",
+          "She found the work boring.",
+          "She was busier than she had expected."
+        ],
+        answer: 3,
+        explanation: "She had imagined long afternoons with a book, but there was always something to do."
+      },
+      {
+        id: "b1_r_p3_e13_q14",
+        text: "What changed for Erin during the summer?",
+        options: [
+          "She got used to being alone.",
+          "She learned to look after the seals.",
+          "She stopped wanting people to come.",
+          "She became more confident with visitors."
+        ],
+        answer: 3,
+        explanation: "She is shy and practised her speech in front of the seals, but by August she was looking forward to the boats."
+      },
+      {
+        id: "b1_r_p3_e13_q15",
+        text: "What would Erin say to a friend about her time on the island?",
+        options: [
+          "I discovered that I'm good at practical things, and that has changed my plans.",
+          "I loved the storms, so I'd like to go back next winter.",
+          "I missed my phone so much that I'd never do it again.",
+          "I've realised that I want to live on an island one day."
+        ],
+        answer: 0,
+        explanation: "She found out that she can fix things, and she is now training as an engineer."
+      }
+    ]
+  },
+  {
+    title: "Young inventor Kofi Mensah",
+    text_preview: "Kofi Mensah, 17, talks about the invention that helps his grandmother and thousands of others...",
+    reading_text: `<h2>Young inventor Kofi Mensah</h2>
+<p>My grandmother has always been the strongest person in our family, so it was hard to watch her struggle with something as small as a bottle top. She has a disease that affects her hands. One evening she spent ten minutes trying to open her medicine, and when I offered to help, she got angry. It wasn't really with me. She just hated having to ask.</p>
+<p>I went to my room and started drawing. I wasn't a genius at science. In fact, my teacher was astonished when I stayed after class to ask for help. My first idea was a kind of electric machine, but it was heavy and it cost too much. My second one broke the bottles. The seventh was a simple piece of rubber and plastic, the size of a hand, with no battery at all. My grandmother opened her medicine in three seconds and then opened every jar in the kitchen, one after another. I've never seen her laugh so much.</p>
+<p>I thought that was the end of it. Then my teacher entered my invention in a national competition without telling me. I was furious for about five minutes, until she explained that the final was in the capital, which I had never visited. I didn't win. I came third. But a man who owned a small factory was in the audience, and he offered to produce the first thousand.</p>
+<p>Since then we have sold over twenty thousand. Newspapers love to write that I'm a millionaire, which makes my friends laugh, because I still borrow money from them for the bus. Most of what we earn goes back into the company, and we give the product free to hospitals in poor areas. That was my grandmother's condition when I asked if I could use her name on the box.</p>
+<p>Next year I'm going to university, but not to study engineering, as everyone expects. I've chosen medicine. Inventing something was exciting, but what I enjoyed most was sitting with people and asking what they found difficult. I have a feeling that doctors need to do more of that.</p>`,
+    questions: [
+      {
+        id: "b1_r_p3_e14_q11",
+        text: "Why was Kofi's grandmother angry?",
+        options: [
+          "Kofi had broken her medicine bottle.",
+          "Kofi hadn't offered to help her.",
+          "The medicine wasn't working.",
+          "She didn't like needing other people's help."
+        ],
+        answer: 3,
+        explanation: "Kofi says that \"she just hated having to ask\"."
+      },
+      {
+        id: "b1_r_p3_e14_q12",
+        text: "What was special about Kofi's seventh design?",
+        options: ["It used less electricity.", "It was the largest one.", "It was simpler than the earlier ones.", "It was designed by his teacher."],
+        answer: 2,
+        explanation: "It was a simple piece of rubber and plastic with no battery. The first was heavy and electric."
+      },
+      {
+        id: "b1_r_p3_e14_q13",
+        text: "How did Kofi feel when he first heard about the competition?",
+        options: ["excited about winning a prize", "angry that nobody had asked him", "nervous about speaking in public", "proud of his teacher"],
+        answer: 1,
+        explanation: "He was \"furious for about five minutes\" because his teacher entered him without telling him."
+      },
+      {
+        id: "b1_r_p3_e14_q14",
+        text: "What does Kofi say about money?",
+        options: [
+          "He gave his grandmother most of it.",
+          "He isn't as rich as people think.",
+          "He has lent a lot to his friends.",
+          "He wishes the company earned more."
+        ],
+        answer: 1,
+        explanation: "Newspapers say he is a millionaire, but he still borrows money for the bus."
+      },
+      {
+        id: "b1_r_p3_e14_q15",
+        text: "Why has Kofi chosen to study medicine?",
+        options: [
+          "His grandmother wants him to be a doctor.",
+          "He wasn't accepted on an engineering course.",
+          "He wants to invent new medicines.",
+          "He likes finding out about people's problems."
+        ],
+        answer: 3,
+        explanation: "What he enjoyed most was \"sitting with people and asking what they found difficult\"."
+      }
+    ]
+  },
+  {
+    title: "Moving to the country",
+    text_preview: "Teenager Jamal Reid writes about moving from a big city to a tiny village...",
+    reading_text: `<h2>Moving to the country</h2>
+<p>The day my parents told us that we were moving to a village with 214 people, my sister cried and I laughed. I honestly thought it was a joke. We had lived in the middle of the city all my life, and the longest walk I ever took was to the lift. But Mum had been offered a job as the village doctor, and Dad, who writes for magazines, said that he could work anywhere.</p>
+<p>For the first month I counted the days. There was one bus in the morning and one in the evening, and if you missed it, you stayed at home. The silence kept me awake at night. At my new school everybody had known each other since they were babies. They weren't unkind, just curious. By the end of the first week, people I had never spoken to knew my shoe size and what my mother had bought at the shop.</p>
+<p>What changed things was the snow. In January the village was cut off for five days. Our neighbour, Mr Pugh, knocked on the door and handed me a shovel without a word. We cleared the paths for all the older people in our street, and at every house somebody gave us soup, cake or tea. I've never eaten so much in my life. Somewhere between the third and the fourth house, I stopped being 'the boy from the city'.</p>
+<p>I don't want to pretend that it's perfect. I still miss the cinema, and I'd give anything for a pizza that arrives while it's hot. When my old friends come to stay, they love it for a day and a half, and then they start looking for something to do. But I've learned to drive a tractor, I play in the only football team in the area, and I know the names of the stars.</p>
+<p>My sister, by the way, is now desperate to go back to the city and leaves for university in September. As for me, I'm not sure. I used to think that a place was interesting if there was a lot going on. Now I think it depends on how well you know the people.</p>`,
+    questions: [
+      {
+        id: "b1_r_p3_e15_q11",
+        text: "Why did Jamal laugh when he heard the news?",
+        options: [
+          "He was happy to leave the city.",
+          "He wanted to make his sister feel better.",
+          "He thought that the village had a funny name.",
+          "He didn't believe that it was true."
+        ],
+        answer: 3,
+        explanation: "He says: \"I honestly thought it was a joke.\""
+      },
+      {
+        id: "b1_r_p3_e15_q12",
+        text: "What surprised Jamal about the people at his new school?",
+        options: [
+          "They were unfriendly to him.",
+          "They didn't ask him any questions.",
+          "They knew a lot about him and his family.",
+          "They had only just met each other."
+        ],
+        answer: 2,
+        explanation: "People he had never spoken to knew his shoe size and what his mother had bought."
+      },
+      {
+        id: "b1_r_p3_e15_q13",
+        text: "Why was the snow important for Jamal?",
+        options: [
+          "He didn't have to go to school.",
+          "He learned how to cook for other people.",
+          "He realised how much he missed the city.",
+          "He began to feel part of the village."
+        ],
+        answer: 3,
+        explanation: "While he was helping the neighbours, he \"stopped being the boy from the city\"."
+      },
+      {
+        id: "b1_r_p3_e15_q14",
+        text: "What does Jamal say about his old friends' visits?",
+        options: [
+          "They get bored quite quickly.",
+          "They prefer the village to the city.",
+          "They never stay for more than a day.",
+          "They bring him things that he misses."
+        ],
+        answer: 0,
+        explanation: "They love it for a day and a half and then look for something to do."
+      },
+      {
+        id: "b1_r_p3_e15_q15",
+        text: "What might Jamal write in a message to a friend?",
+        options: [
+          "I can't wait to go to the city with my sister in September.",
+          "I still miss some things, but I care more about people than places now.",
+          "Village life is perfect. I don't miss anything at all.",
+          "There's nothing to do here, so I spend all my time alone."
+        ],
+        answer: 1,
+        explanation: "He misses the cinema and pizza, but he thinks a place is interesting if you know the people well."
+      }
+    ]
+  },
+  {
+    title: "Film stunt performer Lucy Tran",
+    text_preview: "Lucy Tran explains what it is really like to do dangerous scenes in films...",
+    reading_text: `<h2>Film stunt performer Lucy Tran</h2>
+<p>If you've seen an action film in the last ten years, you've probably seen me, although you wouldn't recognise my face. That's rather the point. I'm a stunt performer, which means that when the star jumps through a window, it isn't the star.</p>
+<p>I didn't plan this career. I was a gymnast until I was nineteen, when I grew too tall to compete at the top level. I was miserable for months. Then a friend who worked at a riding school told me that a film company was looking for people who could fall off a horse without getting hurt. I'd never been on a horse, but I knew a great deal about falling. I learned to ride in two weeks.</p>
+<p>People always want to hear about the dangerous moments, and they're usually disappointed by my answers. The truth is that we spend about ninety-five per cent of our time preparing. For a fall that lasts three seconds in the film, we might practise for a month. We check every rope and every mat, and then somebody else checks them again. I've had more accidents in my own kitchen than at work. The performers who worry me are the ones who say that they're never afraid. Fear is useful. It makes you look twice.</p>
+<p>What nobody tells you about is the waiting. I once spent eleven hours in a wet dress, in November, in order to fall into a river at sunset. We had one chance because of the light. It went perfectly, and in the end the director cut the scene. I was upset, of course, but it's part of the job.</p>
+<p>I sometimes get asked whether I'd like to be a real actor. No, thank you! I love going to the supermarket without anyone looking at me. My ambition is to plan the stunts for a whole film. There are still very few women who do that, and I'd like to be one of them before my knees tell me to stop. My mother, who can't watch any of my films without closing her eyes, hopes that it will be soon.</p>`,
+    questions: [
+      {
+        id: "b1_r_p3_e16_q11",
+        text: "How did Lucy get her first film job?",
+        options: [
+          "She was already an experienced rider.",
+          "She heard about it from a friend.",
+          "She was famous as a gymnast.",
+          "She worked at a riding school."
+        ],
+        answer: 1,
+        explanation: "A friend who worked at a riding school told her about it. Lucy had never been on a horse."
+      },
+      {
+        id: "b1_r_p3_e16_q12",
+        text: "What does Lucy say about the dangers of her work?",
+        options: [
+          "They are greater than people imagine.",
+          "They are the best part of the job.",
+          "They are reduced by careful preparation.",
+          "They have caused her several bad accidents."
+        ],
+        answer: 2,
+        explanation: "She says they spend 95% of the time preparing and check everything twice."
+      },
+      {
+        id: "b1_r_p3_e16_q13",
+        text: "What is Lucy's opinion of performers who are never afraid?",
+        options: [
+          "She would like to be more like them.",
+          "She believes they aren't telling the truth.",
+          "She thinks they make better films.",
+          "She thinks they may not be careful enough."
+        ],
+        answer: 3,
+        explanation: "They \"worry\" her, because fear is useful and \"makes you look twice\"."
+      },
+      {
+        id: "b1_r_p3_e16_q14",
+        text: "Why does Lucy mention the day by the river?",
+        options: [
+          "to explain how she caught a cold",
+          "to show that hard work isn't always used",
+          "to describe her most dangerous stunt",
+          "to complain about working in winter"
+        ],
+        answer: 1,
+        explanation: "She waited for eleven hours and it went perfectly, but the director cut the scene."
+      },
+      {
+        id: "b1_r_p3_e16_q15",
+        text: "What would Lucy like to do in the future?",
+        options: [
+          "become an actor in her own right",
+          "make a film with her mother",
+          "stop working because of her knees",
+          "be in charge of the stunts in a film"
+        ],
+        answer: 3,
+        explanation: "Her ambition is to plan the stunts for a whole film."
+      }
+    ]
+  },
+  {
+    title: "The repair café",
+    text_preview: "Student Beth Lowry describes a café where people mend things instead of buying new ones...",
+    reading_text: `<h2>The repair café</h2>
+<p>On the first Saturday of every month, the old church hall near my house fills up with broken things. There are toasters, bicycles, dolls with one arm and radios older than my parents. The people who bring them sit down, have a cup of coffee, and wait for somebody to help them. It's called a repair café, and the idea is simple: we don't mend things for you, we mend them with you.</p>
+<p>I first went because of a lamp. It wasn't valuable, but it had belonged to my grandfather, and a shop had told me that it wasn't worth repairing. At the café, a woman called Jean showed me what was wrong in about five minutes. It was one tiny wire. Then she gave me the screwdriver. I remember that my hands were shaking, but when the light came on, I felt like a scientist. The next month I went back, without anything to repair, and asked if I could help.</p>
+<p>I'm the youngest volunteer by about thirty years. I thought that the others might not take me seriously, but they've been incredibly patient. I'm not good with electrical things yet, so I'm usually at the clothes table, sewing buttons and closing holes. You hear wonderful stories there. Last month a man brought a jumper that his wife had made before she died. He didn't want it to look new. He just wanted to be able to wear it again.</p>
+<p>Of course, we can't save everything. About one thing in three goes home still broken, and some modern products are actually designed so that you can't open them. That makes Jean really angry. She has written to several companies and even to the government. I used to buy a new phone every year without thinking, but I've had this one for three years now, and I've changed the battery myself.</p>
+<p>People sometimes say that a few volunteers in a church hall won't save the planet. They're probably right. But nobody leaves the café in a bad mood, even when we can't help them. I think that's because, for a couple of hours, somebody has given them their full attention.</p>`,
+    questions: [
+      {
+        id: "b1_r_p3_e17_q11",
+        text: "What is unusual about the café?",
+        options: [
+          "Visitors can sell their old things there.",
+          "It is only for things that are valuable.",
+          "People pay for repairs by buying coffee.",
+          "Visitors take part in the repairs."
+        ],
+        answer: 3,
+        explanation: "\"We don't mend things for you, we mend them with you.\""
+      },
+      {
+        id: "b1_r_p3_e17_q12",
+        text: "How did Beth feel while she was repairing the lamp?",
+        options: ["nervous at first, but then proud", "annoyed with the shop", "bored because it took a long time", "sad about her grandfather"],
+        answer: 0,
+        explanation: "Her hands were shaking, but when the light came on she felt like a scientist."
+      },
+      {
+        id: "b1_r_p3_e17_q13",
+        text: "Why does Beth usually work at the clothes table?",
+        options: [
+          "She is the only person who can sew.",
+          "She needs to learn more about electrical repairs.",
+          "The other volunteers don't trust her.",
+          "She likes it because it is quiet."
+        ],
+        answer: 1,
+        explanation: "She says that she isn't good with electrical things yet."
+      },
+      {
+        id: "b1_r_p3_e17_q14",
+        text: "What does Beth say about modern products?",
+        options: [
+          "They break more often than old ones.",
+          "They are easier to mend than people think.",
+          "Some of them are made in a way that prevents repairs.",
+          "Companies have started to change them because of Jean."
+        ],
+        answer: 2,
+        explanation: "Some products are \"designed so that you can't open them\"."
+      },
+      {
+        id: "b1_r_p3_e17_q15",
+        text: "What is the best description of Beth's opinion of the café?",
+        options: [
+          "It should open more often because it saves the planet.",
+          "It may not change the world, but it makes people feel better.",
+          "It is a good place for old people to make friends.",
+          "It would be better if more things were successfully repaired."
+        ],
+        answer: 1,
+        explanation: "She agrees that they won't save the planet, but nobody leaves in a bad mood."
+      }
+    ]
   }
 ];

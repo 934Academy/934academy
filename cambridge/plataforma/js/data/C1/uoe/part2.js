@@ -177,5 +177,240 @@ export const EXERCISES_C1_READING_UOE_P2 = [
       { id: 15, answers: ["WHICH", "THAT"], explanation: "Pronombre relativo que hace referencia a 'phenomenon'." },
       { id: 16, answers: ["MIND"], explanation: "La expresión fija 'keep in mind' o 'bear in mind' significa 'tener en cuenta' o 'recordar'." }
     ]
+  },
+  {
+    title: "The Invention of the Weekend",
+    text_preview: "It is easy to assume that the weekend has always existed...",
+    reading_text: "Most of us look forward to the weekend (0) <b>SO</b> much that it is easy to assume it has always existed. In fact, it is a surprisingly recent invention, and one (9) ______ was by no means inevitable.<br><br>In nineteenth-century Britain, factory workers were officially free only on Sundays. (10) ______ was the popularity of that single day, however, that many of them simply failed to turn (11) ______ on Mondays, either because they were tired or because they were still enjoying themselves. The custom became so widespread that it was given a name of its (12) ______: 'Saint Monday'.<br><br>Employers eventually came up (13) ______ a solution. They offered to close their factories at lunchtime on Saturdays, (14) ______ that their employees agreed to come in on Monday mornings. It was not (15) ______ the 1930s that the full two-day weekend became common. Today, a number of countries are experimenting with a four-day week. Critics say that it will never work, which is, of course, precisely (16) ______ people said about the weekend.",
+    questions: [
+      {
+        id: 9,
+        answers: ["THAT", "WHICH"],
+        explanation: "Oración de relativo: \"one that/which was by no means inevitable\"."
+      },
+      {
+        id: 10,
+        answers: ["SUCH"],
+        explanation: "Inversión con \"such\": \"Such was the popularity of that day... that...\"."
+      },
+      {
+        id: 11,
+        answers: ["UP"],
+        explanation: "\"Turn up\" = presentarse, aparecer."
+      },
+      {
+        id: 12,
+        answers: ["OWN"],
+        explanation: "\"A name of its own\" = un nombre propio."
+      },
+      {
+        id: 13,
+        answers: ["WITH"],
+        explanation: "\"Come up with a solution\" = dar con una solución."
+      },
+      {
+        id: 14,
+        answers: ["PROVIDED", "PROVIDING", "IF"],
+        explanation: "\"Provided that\" = siempre que, con la condición de que."
+      },
+      {
+        id: 15,
+        answers: ["UNTIL"],
+        explanation: "\"It was not until... that\" = no fue hasta... cuando."
+      },
+      {
+        id: 16,
+        answers: ["WHAT"],
+        explanation: "\"Precisely what people said\" = exactamente lo que se decía."
+      }
+    ]
+  },
+  {
+    title: "The Language of Trees",
+    text_preview: "For a long time, trees were thought to live entirely separate lives...",
+    reading_text: "For a long time, trees (0) <b>WERE</b> thought to live entirely separate lives, each one competing with its neighbours for light and water. Recent research has led scientists to call this view (9) ______ question. Beneath the forest floor lies a network of tiny fungi which connects the roots of one tree to (10) ______ of another.<br><br>Through this network, trees seem to be able to exchange not (11) ______ water and nutrients but also information. When a tree is attacked by insects, (12) ______ neighbours may start to produce chemicals to defend themselves, in (13) ______ of never having been attacked.<br><br>Some researchers go (14) ______ far as to describe the oldest individuals as 'mother trees', which feed the young ones growing in their shade. Others urge caution. The experiments, they say, are extremely difficult to carry (15) ______ in a real forest, and we should beware (16) ______ attributing human intentions to plants. What nobody disputes is that a forest is far more than a collection of trees.",
+    questions: [
+      {
+        id: 9,
+        answers: ["INTO"],
+        explanation: "\"Call something into question\" = poner en duda."
+      },
+      {
+        id: 10,
+        answers: ["THOSE"],
+        explanation: "\"Those of another\" evita repetir \"the roots\"."
+      },
+      {
+        id: 11,
+        answers: ["ONLY"],
+        explanation: "\"Not only... but also\"."
+      },
+      {
+        id: 12,
+        answers: ["ITS", "THE"],
+        explanation: "Posesivo: los vecinos del árbol atacado."
+      },
+      {
+        id: 13,
+        answers: ["SPITE"],
+        explanation: "\"In spite of\" + -ing = a pesar de."
+      },
+      {
+        id: 14,
+        answers: ["SO", "AS"],
+        explanation: "\"Go so/as far as to\" = llegar al extremo de."
+      },
+      {
+        id: 15,
+        answers: ["OUT"],
+        explanation: "\"Carry out an experiment\" = realizar."
+      },
+      {
+        id: 16,
+        answers: ["OF"],
+        explanation: "\"Beware of\" + -ing = tener cuidado con."
+      }
+    ]
+  },
+  {
+    title: "In Praise of Handmade Things",
+    text_preview: "There is a small workshop in the north of Italy where shoes are still made entirely by hand...",
+    reading_text: "There is a small workshop in the north of Italy (0) <b>WHERE</b> shoes are still made entirely by hand. A single pair takes about forty hours, and customers may have to wait for as (9) ______ as six months. You might expect that a business like this would have disappeared long ago. On the (10) ______, it has never been busier.<br><br>The owner, Paolo Ferri, puts this down (11) ______ a change in attitudes. People have grown tired of products that fall (12) ______ after a season, he believes, and are willing to pay for something that will last. (13) ______ you to bring him a pair that he made thirty years ago, he would be able to repair it in an afternoon.<br><br>What worries him is the future. (14) ______ having received dozens of applications, he has yet (15) ______ find an apprentice who will stay for longer than a year. 'They want to design shoes,' he says. 'Nobody wants to spend three years learning how to hold a knife. But without the knife, there (16) ______ no design.'",
+    questions: [
+      {
+        id: 9,
+        answers: ["LONG"],
+        explanation: "\"As long as six months\" = hasta seis meses."
+      },
+      {
+        id: 10,
+        answers: ["CONTRARY"],
+        explanation: "\"On the contrary\" = al contrario."
+      },
+      {
+        id: 11,
+        answers: ["TO"],
+        explanation: "\"Put something down to\" = atribuir algo a."
+      },
+      {
+        id: 12,
+        answers: ["APART"],
+        explanation: "\"Fall apart\" = romperse, deshacerse."
+      },
+      {
+        id: 13,
+        answers: ["WERE"],
+        explanation: "Condicional con inversión: \"Were you to bring\" = si trajeras."
+      },
+      {
+        id: 14,
+        answers: ["DESPITE"],
+        explanation: "\"Despite\" + -ing = a pesar de haber recibido."
+      },
+      {
+        id: 15,
+        answers: ["TO"],
+        explanation: "\"Have yet to do something\" = todavía no haberlo hecho."
+      },
+      {
+        id: 16,
+        answers: ["IS"],
+        explanation: "\"There is no design\" = no hay diseño."
+      }
+    ]
+  },
+  {
+    title: "Living at the Bottom of the World",
+    text_preview: "Every winter, about a dozen people are left alone at a research station in Antarctica...",
+    reading_text: "Every winter, about a dozen people are left alone at a research station in Antarctica. From February to November, there is no way in or out, (0) <b>HOWEVER</b> serious the emergency. For more than three months they do not see the sun at (9) ______.<br><br>Applicants are chosen with great care. Being an excellent scientist is not (10) ______: candidates must also show that they can get (11) ______ with other people in extremely difficult conditions. A colleague's way of drinking coffee, (12) ______ would hardly be noticed at home, can become unbearable after two hundred days.<br><br>Those who have done it say that routine is the key. Everybody takes (13) ______ to cook, and they always eat together, no matter (14) ______ busy they are. Birthdays are celebrated with enormous enthusiasm. Strangely enough, the most difficult moment is often the end. After months of longing for fresh fruit and new faces, people find themselves hiding in their rooms (15) ______ the first plane lands. It is (16) ______ though the outside world had arrived too soon.",
+    questions: [
+      {
+        id: 9,
+        answers: ["ALL"],
+        explanation: "\"Not... at all\" = en absoluto."
+      },
+      {
+        id: 10,
+        answers: ["ENOUGH", "SUFFICIENT"],
+        explanation: "\"Be enough\" = ser suficiente."
+      },
+      {
+        id: 11,
+        answers: ["ON", "ALONG"],
+        explanation: "\"Get on/along with\" = llevarse bien con."
+      },
+      {
+        id: 12,
+        answers: ["WHICH"],
+        explanation: "Oración de relativo explicativa: \"which would hardly be noticed\"."
+      },
+      {
+        id: 13,
+        answers: ["TURNS"],
+        explanation: "\"Take turns to do something\" = turnarse."
+      },
+      {
+        id: 14,
+        answers: ["HOW"],
+        explanation: "\"No matter how busy\" = por muy ocupados que estén."
+      },
+      {
+        id: 15,
+        answers: ["WHEN", "ONCE", "AS"],
+        explanation: "Conjunción de tiempo: \"when/once/as the first plane lands\"."
+      },
+      {
+        id: 16,
+        answers: ["AS"],
+        explanation: "\"As though\" = como si."
+      }
+    ]
+  },
+  {
+    title: "The Puzzle of Left-Handedness",
+    text_preview: "Roughly one person in ten is left-handed, and nobody knows exactly why...",
+    reading_text: "Roughly one person in ten is left-handed, (0) <b>AND</b> nobody knows exactly why. The proportion has remained remarkably stable: judging (9) ______ the paintings that our ancestors left on the walls of caves, it was much the (10) ______ ten thousand years ago.<br><br>If being left-handed were a serious disadvantage, it ought (11) ______ have disappeared by now. If it were an advantage, on the (12) ______ hand, there should be far more left-handers than there are. One theory is that it is useful precisely because it is rare. In sports such as tennis or boxing, left-handers do unusually well, since their opponents are not used to playing (13) ______ them.<br><br>In the past, many children were forced to change hands, for (14) ______ that they would be considered awkward or even dangerous. Thankfully, such attitudes are now (15) ______ thing of the past, although left-handed people still have to put (16) ______ with scissors, tin openers and university desks that were clearly designed by somebody else.",
+    questions: [
+      {
+        id: 9,
+        answers: ["BY", "FROM"],
+        explanation: "\"Judging by/from\" = a juzgar por."
+      },
+      {
+        id: 10,
+        answers: ["SAME"],
+        explanation: "\"Much the same\" = prácticamente igual."
+      },
+      {
+        id: 11,
+        answers: ["TO"],
+        explanation: "\"Ought to have disappeared\" = debería haber desaparecido."
+      },
+      {
+        id: 12,
+        answers: ["OTHER"],
+        explanation: "\"On the other hand\" = por otra parte."
+      },
+      {
+        id: 13,
+        answers: ["AGAINST"],
+        explanation: "\"Play against\" = jugar contra."
+      },
+      {
+        id: 14,
+        answers: ["FEAR"],
+        explanation: "\"For fear that\" = por miedo a que."
+      },
+      {
+        id: 15,
+        answers: ["A"],
+        explanation: "\"A thing of the past\" = cosa del pasado."
+      },
+      {
+        id: 16,
+        answers: ["UP"],
+        explanation: "\"Put up with\" = aguantar, soportar."
+      }
+    ]
   }
 ];

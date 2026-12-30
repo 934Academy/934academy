@@ -356,5 +356,362 @@ export const EXERCISES_A2_LISTENING_P4 = [
         ]
       }
     ]
+  },
+  {
+    title: "Five short recordings – Set 6",
+    text_preview: "Listen to five short recordings and choose the correct answer for each one",
+    audio: "js/data/A2/listening/audio/p4_6.mp3",
+    first_question: 16,
+    questions: [
+      {
+        id: "a2_l_p4_e6_q16",
+        context: "You will hear a girl talking to her friend.",
+        question: "What does the girl want to borrow?",
+        options: ["a dictionary", "a laptop", "some headphones"],
+        answer: 0,
+        explanation: "She has a laptop. She left her dictionary at school and wants to use his.",
+        script: [
+          ["G", "Girl", "Hi, Alex. Are you using your laptop this afternoon?"],
+          ["B", "Alex", "Yes, I'm doing my history project. Why? Do you need it?"],
+          ["G", "Girl", "No, I've got mine. But I left my dictionary at school. Can I have yours for an hour?"],
+          ["B", "Alex", "Sure. It's in my bag, next to the headphones."]
+        ]
+      },
+      {
+        id: "a2_l_p4_e6_q17",
+        context: "You will hear a man talking about his weekend.",
+        question: "What did he enjoy most?",
+        options: ["playing a sport", "working in the house", "having a special meal"],
+        answer: 2,
+        explanation: "He painted and played tennis, but the wonderful thing was the dinner that his daughter cooked.",
+        script: [
+          ["M", "Man", "It was a busy weekend. On Saturday I painted the kitchen, which took all day. On Sunday morning I played tennis and lost, as usual. But then my daughter cooked dinner for the family for the first time. It was wonderful! I was so proud of her."]
+        ]
+      },
+      {
+        id: "a2_l_p4_e6_q18",
+        context: "You will hear an announcement at a station.",
+        question: "What should passengers for London do?",
+        options: ["go to a different platform", "wait for a later train", "buy a new ticket"],
+        answer: 0,
+        explanation: "The train will leave from platform five, not two. It is on time.",
+        script: [
+          ["F", "Woman", "This is an announcement for passengers going to London. The ten fifteen train will not leave from platform two today. Please go to platform five. The train will leave on time. There is no café on this train, so if you want food or drink, please buy it before you get on."]
+        ]
+      },
+      {
+        id: "a2_l_p4_e6_q19",
+        context: "You will hear two friends talking about a computer game.",
+        question: "What does the boy say about the game?",
+        options: ["It is hard to play.", "It doesn't last long.", "It is boring."],
+        answer: 1,
+        explanation: "He liked it, but it was too short: he finished it in one afternoon.",
+        script: [
+          ["G", "Girl", "Is that the new game, Ryan? Is it difficult?"],
+          ["B", "Ryan", "Not at all. I finished it in one afternoon!"],
+          ["G", "Girl", "So you didn't like it?"],
+          ["B", "Ryan", "I did like it, but it was too short. And it cost forty pounds!"]
+        ]
+      },
+      {
+        id: "a2_l_p4_e6_q20",
+        context: "You will hear a woman talking to a shop assistant.",
+        question: "Why is she taking the shoes back?",
+        options: ["They hurt her feet.", "There is something wrong with them.", "She doesn't like the colour."],
+        answer: 1,
+        explanation: "They are comfortable and she loves the colour, but one has a hole in it.",
+        script: [
+          ["W", "Woman", "Hello. I bought these shoes yesterday, and I'd like to change them."],
+          ["M", "Assistant", "Are they the wrong size?"],
+          ["W", "Woman", "No, they're very comfortable, and I love the colour. But look, there's a hole in this one."],
+          ["M", "Assistant", "Oh dear! I'll get you another pair."]
+        ]
+      }
+    ]
+  },
+  {
+    title: "Five short recordings – Set 7",
+    text_preview: "Listen to five short recordings and choose the correct answer for each one",
+    audio: "js/data/A2/listening/audio/p4_7.mp3",
+    first_question: 16,
+    questions: [
+      {
+        id: "a2_l_p4_e7_q16",
+        context: "You will hear a boy leaving a message for his mum.",
+        question: "Where is he going now?",
+        options: ["to the library", "to the park", "to Finn's house"],
+        answer: 0,
+        explanation: "He is going to the library first. They will go to the park after that.",
+        script: [
+          ["B", "Boy", "Hi, Mum, it's me. I've finished school, but I'm not coming home yet. I need a book for my project, so I'm going to the library with Finn. After that we'll play football in the park for a bit. I'll be home at six. Bye!"]
+        ]
+      },
+      {
+        id: "a2_l_p4_e7_q17",
+        context: "You will hear two people talking in a restaurant.",
+        question: "What will the woman have to drink?",
+        options: ["water", "orange juice", "apple juice"],
+        answer: 0,
+        explanation: "There is no orange juice and she doesn't like apple juice, so she will have water.",
+        script: [
+          ["M", "Waiter", "Would you like some wine with your meal?"],
+          ["F", "Woman", "No, thank you. I'm driving. Do you have orange juice?"],
+          ["M", "Waiter", "I'm sorry, we don't have any left. We've got apple juice."],
+          ["F", "Woman", "I don't like apple juice. I'll just have some water, please."]
+        ]
+      },
+      {
+        id: "a2_l_p4_e7_q18",
+        context: "You will hear a teacher talking about homework.",
+        question: "What do the students have to do?",
+        options: ["write about a story", "watch a film", "read part of a book"],
+        answer: 2,
+        explanation: "They don't have to write, and they shouldn't watch the film. They have to read chapter four.",
+        script: [
+          ["W", "Teacher", "OK, everyone. For homework, I don't want you to write anything this time. Read chapter four of the book and think about it. On Monday, you'll talk about it in groups. And please don't watch the film, because it's very different from the book!"]
+        ]
+      },
+      {
+        id: "a2_l_p4_e7_q19",
+        context: "You will hear two friends talking about a holiday.",
+        question: "How long was the girl's holiday?",
+        options: ["ten days", "seven days", "fourteen days"],
+        answer: 1,
+        explanation: "They wanted to stay for ten days, but it was only a week.",
+        script: [
+          ["B", "Boy", "You look great! Were you on holiday for two weeks?"],
+          ["G", "Girl", "I wish! We wanted to stay for ten days, but my dad had to go back to work, so it was only a week."],
+          ["B", "Boy", "Well, a week in the sun is better than nothing!"]
+        ]
+      },
+      {
+        id: "a2_l_p4_e7_q20",
+        context: "You will hear a man phoning a friend.",
+        question: "Why can't he play tennis today?",
+        options: ["He has hurt his arm.", "He has a problem with his car.", "He has to work."],
+        answer: 1,
+        explanation: "His arm is better and he finished work early, but his car won't start.",
+        script: [
+          ["M", "Man", "Hi, Rob. I'm really sorry, but I can't play tennis this afternoon."],
+          ["D", "Rob", "Is your arm still bad?"],
+          ["M", "Man", "No, that's better now, thanks. And I finished work early. But my car won't start, and there's no bus to the tennis club."],
+          ["D", "Rob", "Don't worry. I'll come and get you!"]
+        ]
+      }
+    ]
+  },
+  {
+    title: "Five short recordings – Set 8",
+    text_preview: "Listen to five short recordings and choose the correct answer for each one",
+    audio: "js/data/A2/listening/audio/p4_8.mp3",
+    first_question: 16,
+    questions: [
+      {
+        id: "a2_l_p4_e8_q16",
+        context: "You will hear a girl talking about her brother.",
+        question: "What is her brother like?",
+        options: ["He is noisy.", "He is unkind.", "He is shy."],
+        answer: 2,
+        explanation: "He is very quiet when he meets new people, but he isn't unfriendly.",
+        script: [
+          ["G", "Girl", "My brother Jake starts at our school tomorrow. He's twelve. Everybody thinks he's like me, because I talk to everyone! But Jake is very quiet when he meets new people. He isn't unfriendly, he just needs time. Please say hello to him if you see him."]
+        ]
+      },
+      {
+        id: "a2_l_p4_e8_q17",
+        context: "You will hear a man asking for information.",
+        question: "Where is the bank?",
+        options: ["opposite the school", "next to the post office", "behind the hospital"],
+        answer: 0,
+        explanation: "The one next to the post office closed. There is another one opposite the school.",
+        script: [
+          ["D", "Man", "Excuse me, is there a bank near here?"],
+          ["F", "Woman", "Yes. There was one next to the post office, but it closed. There's another one opposite the school."],
+          ["D", "Man", "Is that far?"],
+          ["F", "Woman", "No, just walk past the hospital and you'll see it."]
+        ]
+      },
+      {
+        id: "a2_l_p4_e8_q18",
+        context: "You will hear two friends talking about a film.",
+        question: "What kind of film did they see?",
+        options: ["a love story", "a science fiction film", "a comedy"],
+        answer: 2,
+        explanation: "The poster had a spaceship, but they laughed from beginning to end, so it was a comedy.",
+        script: [
+          ["G", "Girl", "Well, I didn't expect that! The poster had a spaceship on it."],
+          ["B", "Boy", "I know! I thought it was going to be science fiction, but I laughed from beginning to end."],
+          ["G", "Girl", "Me too. The bit with the dog was so funny!"],
+          ["B", "Boy", "My sister thought it was a love story!"]
+        ]
+      },
+      {
+        id: "a2_l_p4_e8_q19",
+        context: "You will hear a woman talking to her neighbour.",
+        question: "What does she ask him to do?",
+        options: ["take a parcel", "feed the cat", "drive her to the airport"],
+        answer: 0,
+        explanation: "Her sister will look after the cat. She wants him to take a parcel on Friday.",
+        script: [
+          ["F", "Woman", "Hi, Mr Cole. I'm going away for a few days tomorrow. My sister is going to look after the cat, but she can't come on Friday, and that's when a parcel is arriving. Could you take it for me, please?"],
+          ["M", "Mr Cole", "Of course. Have a good trip!"]
+        ]
+      },
+      {
+        id: "a2_l_p4_e8_q20",
+        context: "You will hear a boy talking about his Saturday job.",
+        question: "What does he like about it?",
+        options: ["the money", "being with a friend", "starting early"],
+        answer: 1,
+        explanation: "The money isn't great and he hates getting up at six, but he works with his best friend.",
+        script: [
+          ["B", "Boy", "I work in a garden centre on Saturdays. I have to get up at six, which is terrible, and the money isn't great. But I work with my best friend, and we have a really good time together. I carry heavy things all day, so I'm always tired in the evening!"]
+        ]
+      }
+    ]
+  },
+  {
+    title: "Five short recordings – Set 9",
+    text_preview: "Listen to five short recordings and choose the correct answer for each one",
+    audio: "js/data/A2/listening/audio/p4_9.mp3",
+    first_question: 16,
+    questions: [
+      {
+        id: "a2_l_p4_e9_q16",
+        context: "You will hear two friends talking about a school test.",
+        question: "How does the girl feel?",
+        options: ["unhappy with her work", "surprised by her mark", "angry with the teacher"],
+        answer: 0,
+        explanation: "She studied all weekend, but she didn't understand three questions, so she is sad.",
+        script: [
+          ["B", "Boy", "That maths test was easy, wasn't it?"],
+          ["G", "Girl", "Easy? I didn't understand the last three questions. I studied all weekend, so I'm quite sad about it."],
+          ["B", "Boy", "Don't be. I'm sure you did well."],
+          ["G", "Girl", "I don't think so."]
+        ]
+      },
+      {
+        id: "a2_l_p4_e9_q17",
+        context: "You will hear an announcement in a swimming pool.",
+        question: "What is closed today?",
+        options: ["the café", "the small pool", "some of the showers"],
+        answer: 2,
+        explanation: "The small pool is still open for ten minutes and the café is open. The first-floor showers are closed all day.",
+        script: [
+          ["M", "Man", "Good afternoon, swimmers. The small pool will close today at four o'clock, in ten minutes, and open again at five after the children's class. The café is open until eight as usual, but the showers on the first floor are not working, so they're closed all day. Please use the ones on the ground floor."]
+        ]
+      },
+      {
+        id: "a2_l_p4_e9_q18",
+        context: "You will hear a father and daughter talking.",
+        question: "What are they going to make?",
+        options: ["a cake", "a box", "a card"],
+        answer: 1,
+        explanation: "Her aunt is bringing a cake, and she made a card last year. They will make a box for photos.",
+        script: [
+          ["G", "Daughter", "Dad, can we make a cake for Mum's birthday?"],
+          ["M", "Dad", "Your aunt is bringing one. Why don't we make her a card?"],
+          ["G", "Daughter", "I made her a card last year. I know! She needs a box for all her photos. We've got some wood in the garage."],
+          ["M", "Dad", "That's a lovely idea. Let's start now, before she gets home."]
+        ]
+      },
+      {
+        id: "a2_l_p4_e9_q19",
+        context: "You will hear a girl talking on the phone.",
+        question: "When will she meet her friend?",
+        options: ["at 6.30", "at 6.45", "at 7.00"],
+        answer: 1,
+        explanation: "Her lesson finishes at half past six, so they will meet at a quarter to seven.",
+        script: [
+          ["G", "Girl", "Hi, Meg! I'm so happy that you can come. The film starts at seven, but I'd like to buy some popcorn, so shall we meet at half past six? No, wait, my piano lesson finishes at half past six. Is a quarter to seven OK? Great! See you outside the cinema."]
+        ]
+      },
+      {
+        id: "a2_l_p4_e9_q20",
+        context: "You will hear a man talking about his new flat.",
+        question: "What doesn't he like about it?",
+        options: ["It is noisy.", "It is small.", "It is high up."],
+        answer: 0,
+        explanation: "The size is fine and he loves the view, but the people upstairs play loud music.",
+        script: [
+          ["D", "Man", "I moved into my new flat last week. It's not very big, but that's fine because I live alone. It's on the sixth floor, and I love the view. The only problem is the people upstairs. They play loud music every night! My street is really quiet, but I can't sleep."]
+        ]
+      }
+    ]
+  },
+  {
+    title: "Five short recordings – Set 10",
+    text_preview: "Listen to five short recordings and choose the correct answer for each one",
+    audio: "js/data/A2/listening/audio/p4_10.mp3",
+    first_question: 16,
+    questions: [
+      {
+        id: "a2_l_p4_e10_q16",
+        context: "You will hear a woman talking to a taxi driver.",
+        question: "Where does she want to go?",
+        options: ["to the hospital", "to the airport", "to the theatre"],
+        answer: 0,
+        explanation: "She is a nurse and she is late for work at the children's hospital.",
+        script: [
+          ["W", "Woman", "Good morning. Can you take me to Hill Street, please?"],
+          ["M", "Driver", "Hill Street? Is that near the airport?"],
+          ["W", "Woman", "No, it's in the centre, next to the theatre. I'm late for work. I'm a nurse at the children's hospital there."],
+          ["M", "Driver", "Oh, I know it. We'll be there in ten minutes."]
+        ]
+      },
+      {
+        id: "a2_l_p4_e10_q17",
+        context: "You will hear two friends talking about a cat.",
+        question: "Why is the boy sad?",
+        options: ["His cat is ill.", "He has lost his cat.", "He can't take his cat with him."],
+        answer: 2,
+        explanation: "He is moving to another country and his cat can't go with him.",
+        script: [
+          ["G", "Girl", "What's the matter, Olly? Is your cat ill again?"],
+          ["B", "Olly", "No, she's very well, thanks. But we're going to live in another country next month, and she can't come with us. My grandparents are going to look after her."],
+          ["G", "Girl", "Oh, I'm sorry. But you can see her when you visit them."]
+        ]
+      },
+      {
+        id: "a2_l_p4_e10_q18",
+        context: "You will hear a man talking on the radio.",
+        question: "What can people win?",
+        options: ["a short holiday", "concert tickets", "a radio"],
+        answer: 0,
+        explanation: "Concert tickets were last week's prize. This week it is a weekend in a hotel.",
+        script: [
+          ["D", "Man", "And now it's time for our Friday quiz! Last week, Sandra from Leeds won two concert tickets. This week we have something different: a weekend for two in a lovely hotel by the sea! To win, just answer this question. Which singer recorded this song? Phone us now. The first ten callers get a radio T-shirt too."]
+        ]
+      },
+      {
+        id: "a2_l_p4_e10_q19",
+        context: "You will hear a girl talking to a shop assistant.",
+        question: "What does the girl buy?",
+        options: ["a notebook", "a pencil case", "two pens"],
+        answer: 1,
+        explanation: "The notebook is too expensive. She takes the pencil case, which has a pen inside.",
+        script: [
+          ["G", "Girl", "Excuse me, how much is this notebook?"],
+          ["W", "Assistant", "It's six pounds."],
+          ["G", "Girl", "Oh, that's too much for me. What about these pens?"],
+          ["W", "Assistant", "They're two pounds each, but if you buy the pencil case for four pounds, you get a pen inside."],
+          ["G", "Girl", "That's perfect. I'll have that, please."]
+        ]
+      },
+      {
+        id: "a2_l_p4_e10_q20",
+        context: "You will hear a mother and son talking about dinner.",
+        question: "What is the boy going to do?",
+        options: ["wash the salad", "clean the dishes", "put things on the table"],
+        answer: 2,
+        explanation: "He has already washed the salad. Now he will put the plates on the table.",
+        script: [
+          ["F", "Mum", "Dinner's nearly ready, Theo. Can you wash the salad?"],
+          ["B", "Theo", "I've already done that, Mum."],
+          ["F", "Mum", "Oh, thank you! Then can you put the plates on the table?"],
+          ["B", "Theo", "OK. And Dad can wash the dishes after dinner!"]
+        ]
+      }
+    ]
   }
 ];

@@ -1227,5 +1227,255 @@ export const EXERCISES_B1_READING_P1 = [
         explanation: "During quiet hours (11:00 PM to 7:00 AM), making loud sounds like loud music or shouting is completely banned."
       }
     ]
+  },
+  {
+    title: "Signs & Notices – Set 16",
+    text_preview: "Five short texts: notices, emails and messages. Choose the correct meaning for each one...",
+    questions: [
+      {
+        id: "b1_r_p1_e16_q1",
+        reading_text: "<div style=\"border:2px solid var(--color-border);border-radius:8px;padding:1rem;background:var(--color-surface);max-width:320px;text-align:left\"><p style=\"font-weight:700\">Notice in a changing room</p><p>Lockers are emptied every night at 10 p.m.</p><p>Anything left inside is taken to reception.</p></div>",
+        text: "What happens to things that people leave in the lockers?",
+        options: ["They are thrown away at 10 p.m.", "They stay there until the next day.", "They are moved to another place."],
+        answer: 2,
+        explanation: "Staff empty the lockers every night and take the things to reception."
+      },
+      {
+        id: "b1_r_p1_e16_q2",
+        reading_text: "<div style=\"border:2px solid var(--color-border);border-radius:8px;padding:1rem;background:var(--color-surface);max-width:320px;text-align:left\"><p style=\"font-weight:700\">Email from: Dana</p><p>Hi Joe,</p><p>The band can't rehearse at mine on Saturday after all – my neighbours have complained about the noise again! Any chance we could use your garage? I'll bring the drums over in my dad's van.</p><p>Dana</p></div>",
+        text: "Why is Dana writing to Joe?",
+        options: ["to complain about her neighbours", "to ask for the use of a space", "to cancel Saturday's rehearsal"],
+        answer: 1,
+        explanation: "She wants to rehearse in Joe's garage because they can't use her house. The rehearsal isn't cancelled."
+      },
+      {
+        id: "b1_r_p1_e16_q3",
+        reading_text: "<div style=\"border:2px solid var(--color-border);border-radius:8px;padding:1rem;background:var(--color-surface);max-width:320px;text-align:left\"><p style=\"font-weight:700\">Sign in a shop window</p><p>SALE ENDS SUNDAY</p><p>Items bought in the sale can be exchanged but we cannot give your money back.</p></div>",
+        text: "If you buy something in the sale and it doesn't fit,",
+        options: ["you can swap it for something else.", "you can get your money back by Sunday.", "you have to keep it."],
+        answer: 0,
+        explanation: "Sale items can be exchanged, but there are no refunds."
+      },
+      {
+        id: "b1_r_p1_e16_q4",
+        reading_text: "<div style=\"border:2px solid var(--color-border);border-radius:8px;padding:1rem;background:var(--color-surface);max-width:320px;text-align:left\"><p style=\"font-weight:700\">Message from: Coach Evans</p><p>The under-16s are two players short for tomorrow's match. If you played last week you're still tired, I know, but could anybody who didn't play let me know tonight whether they're free?</p></div>",
+        text: "Coach Evans wants to hear from players who",
+        options: ["were not in last week's match.", "are too tired to play tomorrow.", "played well last week."],
+        answer: 0,
+        explanation: "He asks \"anybody who didn't play\" to tell him if they are free."
+      },
+      {
+        id: "b1_r_p1_e16_q5",
+        reading_text: "<div style=\"border:2px solid var(--color-border);border-radius:8px;padding:1rem;background:var(--color-surface);max-width:320px;text-align:left\"><p style=\"font-weight:700\">Notice on a train</p><p>This carriage is a quiet zone.</p><p>If you need to make a call, please move to carriages C to F.</p></div>",
+        text: "Passengers in this carriage",
+        options: [
+          "must switch off their phones and laptops.",
+          "can only sit here if they have a ticket for the quiet zone.",
+          "should go somewhere else to use their phones."
+        ],
+        answer: 2,
+        explanation: "It is a quiet zone, so people who want to make a call should go to another carriage."
+      }
+    ]
+  },
+  {
+    title: "Signs & Notices – Set 17",
+    text_preview: "Five short texts: notices, emails and messages. Choose the correct meaning for each one...",
+    questions: [
+      {
+        id: "b1_r_p1_e17_q1",
+        reading_text: "<div style=\"border:2px solid var(--color-border);border-radius:8px;padding:1rem;background:var(--color-surface);max-width:320px;text-align:left\"><p style=\"font-weight:700\">Email from: City Theatre</p><p>Dear Ms Porter,</p><p>We're sorry, but tonight's performance is cancelled because the lead actor is ill. Your tickets are valid for any other night this month. If you prefer a refund, please call the box office.</p></div>",
+        text: "What should Ms Porter do if she wants her money back?",
+        options: ["come on another night", "phone the theatre", "send the tickets back"],
+        answer: 1,
+        explanation: "She can use the tickets on another night, or call the box office if she prefers a refund."
+      },
+      {
+        id: "b1_r_p1_e17_q2",
+        reading_text: "<div style=\"border:2px solid var(--color-border);border-radius:8px;padding:1rem;background:var(--color-surface);max-width:320px;text-align:left\"><p style=\"font-weight:700\">Notice at a campsite</p><p>Hot water is available from 7 to 10 a.m. and from 6 to 9 p.m.</p><p>Please keep showers under five minutes.</p></div>",
+        text: "Campers are asked",
+        options: ["to pay for hot water.", "not to spend too long in the shower.", "to have a shower before 7 a.m."],
+        answer: 1,
+        explanation: "Showers should last less than five minutes."
+      },
+      {
+        id: "b1_r_p1_e17_q3",
+        reading_text: "<div style=\"border:2px solid var(--color-border);border-radius:8px;padding:1rem;background:var(--color-surface);max-width:320px;text-align:left\"><p style=\"font-weight:700\">Message from: Lily</p><p>I've just realised I've got your house keys! They must have been in the jacket you lent me. I'm at my cousin's till late, but my brother's going past your house at six and can drop them off.</p></div>",
+        text: "What does Lily say about the keys?",
+        options: ["Someone else will return them.", "She will bring them later tonight.", "She left them at her cousin's house."],
+        answer: 0,
+        explanation: "Her brother is going to take the keys to her friend's house at six."
+      },
+      {
+        id: "b1_r_p1_e17_q4",
+        reading_text: "<div style=\"border:2px solid var(--color-border);border-radius:8px;padding:1rem;background:var(--color-surface);max-width:320px;text-align:left\"><p style=\"font-weight:700\">Sign at a swimming lake</p><p>No lifeguard on duty between October and April.</p><p>Swimmers enter the water at their own risk.</p></div>",
+        text: "What does this sign tell people?",
+        options: [
+          "Nobody is watching swimmers during the winter months.",
+          "Swimming is not allowed between October and April.",
+          "The lake is only dangerous in winter."
+        ],
+        answer: 0,
+        explanation: "There is no lifeguard from October to April. People can swim, but it is their own responsibility."
+      },
+      {
+        id: "b1_r_p1_e17_q5",
+        reading_text: "<div style=\"border:2px solid var(--color-border);border-radius:8px;padding:1rem;background:var(--color-surface);max-width:320px;text-align:left\"><p style=\"font-weight:700\">Notice in a school corridor</p><p>Student Council elections</p><p>Want to be a candidate? Give your name to Mrs Shah by Friday.<br>Voting takes place the following Wednesday.</p></div>",
+        text: "What must students do before the end of the week?",
+        options: ["vote for the person they prefer", "ask Mrs Shah who the candidates are", "tell Mrs Shah if they want to take part in the election"],
+        answer: 2,
+        explanation: "Friday is the last day to give your name if you want to be a candidate. Voting is on the next Wednesday."
+      }
+    ]
+  },
+  {
+    title: "Signs & Notices – Set 18",
+    text_preview: "Five short texts: notices, emails and messages. Choose the correct meaning for each one...",
+    questions: [
+      {
+        id: "b1_r_p1_e18_q1",
+        reading_text: "<div style=\"border:2px solid var(--color-border);border-radius:8px;padding:1rem;background:var(--color-surface);max-width:320px;text-align:left\"><p style=\"font-weight:700\">Email from: Uncle Pete</p><p>Hi Sam,</p><p>Your mum says you're looking for a second-hand camera. I hardly ever use mine now that I've got a good phone. I don't want any money for it – just promise you'll send me some photos!</p><p>Pete</p></div>",
+        text: "What does Uncle Pete want in exchange for his camera?",
+        options: ["some pictures taken by Sam", "a better phone", "a small amount of money"],
+        answer: 0,
+        explanation: "He doesn't want money. He just wants Sam to send him some photos."
+      },
+      {
+        id: "b1_r_p1_e18_q2",
+        reading_text: "<div style=\"border:2px solid var(--color-border);border-radius:8px;padding:1rem;background:var(--color-surface);max-width:320px;text-align:left\"><p style=\"font-weight:700\">Sign in a car park</p><p>Customers only.</p><p>Free for the first two hours if you spend £10 or more in the store.</p></div>",
+        text: "To park here for nothing, you need to",
+        options: ["stay for more than two hours.", "buy a ticket for £10.", "spend enough money in the shop."],
+        answer: 2,
+        explanation: "Parking is free for two hours if you spend at least £10 in the store."
+      },
+      {
+        id: "b1_r_p1_e18_q3",
+        reading_text: "<div style=\"border:2px solid var(--color-border);border-radius:8px;padding:1rem;background:var(--color-surface);max-width:320px;text-align:left\"><p style=\"font-weight:700\">Message from: Nina</p><p>The book you recommended is brilliant! It took me ages to get into it, but once I reached chapter three I couldn't stop. Has the author written anything else? If so, can I borrow it?</p></div>",
+        text: "What does Nina say about the book?",
+        options: ["It was too long.", "It was slow at the beginning.", "It is not as good as the author's other books."],
+        answer: 1,
+        explanation: "It took her ages to get into it, but after chapter three she couldn't stop."
+      },
+      {
+        id: "b1_r_p1_e18_q4",
+        reading_text: "<div style=\"border:2px solid var(--color-border);border-radius:8px;padding:1rem;background:var(--color-surface);max-width:320px;text-align:left\"><p style=\"font-weight:700\">Notice in a hotel room</p><p>Help us save water.</p><p>Towels on the floor will be washed.<br>Towels on the rail mean you are happy to use them again.</p></div>",
+        text: "What should guests do if they want clean towels?",
+        options: ["hang them on the rail", "ask at reception", "leave the used ones on the floor"],
+        answer: 2,
+        explanation: "Towels on the floor will be washed. Towels on the rail will not."
+      },
+      {
+        id: "b1_r_p1_e18_q5",
+        reading_text: "<div style=\"border:2px solid var(--color-border);border-radius:8px;padding:1rem;background:var(--color-surface);max-width:320px;text-align:left\"><p style=\"font-weight:700\">Notice at a sports centre</p><p>The climbing wall is closed for repairs until further notice.</p><p>All other activities are running as normal.</p></div>",
+        text: "What does the notice say?",
+        options: [
+          "The sports centre will close while it is repaired.",
+          "It isn't known when the climbing wall will open.",
+          "The climbing wall will open again soon."
+        ],
+        answer: 1,
+        explanation: "\"Until further notice\" means that they don't say when it will open again."
+      }
+    ]
+  },
+  {
+    title: "Signs & Notices – Set 19",
+    text_preview: "Five short texts: notices, emails and messages. Choose the correct meaning for each one...",
+    questions: [
+      {
+        id: "b1_r_p1_e19_q1",
+        reading_text: "<div style=\"border:2px solid var(--color-border);border-radius:8px;padding:1rem;background:var(--color-surface);max-width:320px;text-align:left\"><p style=\"font-weight:700\">Email from: Riverside College</p><p>Dear students,</p><p>The photography course is now full. However, places often become available in the first week. If you would like to join the waiting list, reply to this email with your full name.</p></div>",
+        text: "Students who want to do the course should",
+        options: ["come back in a week.", "choose a different course.", "ask to be put on a list."],
+        answer: 2,
+        explanation: "The course is full, but they can reply to join the waiting list."
+      },
+      {
+        id: "b1_r_p1_e19_q2",
+        reading_text: "<div style=\"border:2px solid var(--color-border);border-radius:8px;padding:1rem;background:var(--color-surface);max-width:320px;text-align:left\"><p style=\"font-weight:700\">Sign outside a bakery</p><p>Yesterday's bread – half price!</p><p>Perfect for toast. Only while it lasts.</p></div>",
+        text: "What does the bakery say about this bread?",
+        options: ["It will be sold again tomorrow.", "It is cheaper because it isn't fresh.", "It is only for people who buy toast."],
+        answer: 1,
+        explanation: "It was made yesterday, so it costs half the usual price."
+      },
+      {
+        id: "b1_r_p1_e19_q3",
+        reading_text: "<div style=\"border:2px solid var(--color-border);border-radius:8px;padding:1rem;background:var(--color-surface);max-width:320px;text-align:left\"><p style=\"font-weight:700\">Message from: Omar</p><p>Don't rush! I'm stuck in traffic too, so I won't be at the restaurant before half past eight either. I've called them and they'll keep our table until nine.</p></div>",
+        text: "Why has Omar written this message?",
+        options: ["to tell his friend not to worry about being late", "to suggest a different restaurant", "to say that he has lost their table"],
+        answer: 0,
+        explanation: "Both of them are late, but the restaurant will keep the table until nine."
+      },
+      {
+        id: "b1_r_p1_e19_q4",
+        reading_text: "<div style=\"border:2px solid var(--color-border);border-radius:8px;padding:1rem;background:var(--color-surface);max-width:320px;text-align:left\"><p style=\"font-weight:700\">Notice in a laboratory</p><p>Report any broken glass to the teacher at once.</p><p>Do not try to pick it up yourself.</p></div>",
+        text: "If a student breaks something made of glass, they must",
+        options: ["tell the teacher immediately.", "clean it up quickly.", "pay for a new one."],
+        answer: 0,
+        explanation: "\"At once\" means immediately. Students shouldn't touch the glass."
+      },
+      {
+        id: "b1_r_p1_e19_q5",
+        reading_text: "<div style=\"border:2px solid var(--color-border);border-radius:8px;padding:1rem;background:var(--color-surface);max-width:320px;text-align:left\"><p style=\"font-weight:700\">Notice on a museum door</p><p>The Egyptian room has moved upstairs while we redecorate.</p><p>The entrance fee stays the same.</p></div>",
+        text: "What is different at the museum?",
+        options: [
+          "You can't see the Egyptian objects at the moment.",
+          "You pay less because of the work.",
+          "You have to go to another floor to see one of the exhibitions."
+        ],
+        answer: 2,
+        explanation: "The Egyptian room is now upstairs. The price has not changed."
+      }
+    ]
+  },
+  {
+    title: "Signs & Notices – Set 20",
+    text_preview: "Five short texts: notices, emails and messages. Choose the correct meaning for each one...",
+    questions: [
+      {
+        id: "b1_r_p1_e20_q1",
+        reading_text: "<div style=\"border:2px solid var(--color-border);border-radius:8px;padding:1rem;background:var(--color-surface);max-width:320px;text-align:left\"><p style=\"font-weight:700\">Email from: Grandma</p><p>Dear Ollie,</p><p>Thank you for showing me how to make video calls. I spoke to your aunt in Australia for an hour yesterday! Now, could you explain how to send photos? Come on Sunday and I'll make your favourite pie.</p></div>",
+        text: "What does Grandma want Ollie to do?",
+        options: ["call his aunt in Australia", "help her to cook", "teach her something new"],
+        answer: 2,
+        explanation: "She already knows how to make video calls. Now she wants to learn how to send photos."
+      },
+      {
+        id: "b1_r_p1_e20_q2",
+        reading_text: "<div style=\"border:2px solid var(--color-border);border-radius:8px;padding:1rem;background:var(--color-surface);max-width:320px;text-align:left\"><p style=\"font-weight:700\">Notice at a bus stop</p><p>From 1 March the number 9 will run every 10 minutes instead of every 20.</p><p>The last bus will still be at 11.15 p.m.</p></div>",
+        text: "From 1 March, passengers will",
+        options: ["be able to travel later at night.", "have more buses to choose from.", "wait longer for a bus."],
+        answer: 1,
+        explanation: "There will be a bus every 10 minutes, not every 20. The last bus is at the same time."
+      },
+      {
+        id: "b1_r_p1_e20_q3",
+        reading_text: "<div style=\"border:2px solid var(--color-border);border-radius:8px;padding:1rem;background:var(--color-surface);max-width:320px;text-align:left\"><p style=\"font-weight:700\">Message from: Jess</p><p>Bad news about the hike: rain all day Saturday! Sunday looks dry but really cold. I vote we still go on Sunday and just wear extra layers. What does everybody else think?</p></div>",
+        text: "What does Jess suggest?",
+        options: ["going on the hike in the rain", "changing the day of the hike", "staying at home because of the cold"],
+        answer: 1,
+        explanation: "It is going to rain on Saturday, so she wants to go on Sunday."
+      },
+      {
+        id: "b1_r_p1_e20_q4",
+        reading_text: "<div style=\"border:2px solid var(--color-border);border-radius:8px;padding:1rem;background:var(--color-surface);max-width:320px;text-align:left\"><p style=\"font-weight:700\">Label on a jacket</p><p>Wash separately the first time, as the colour may come out.</p><p>Do not iron the logo.</p></div>",
+        text: "The label warns people that",
+        options: [
+          "the jacket must only be washed once.",
+          "the logo will come off in the washing machine.",
+          "the jacket could change the colour of other clothes."
+        ],
+        answer: 2,
+        explanation: "The colour may come out, so you should wash it alone the first time."
+      },
+      {
+        id: "b1_r_p1_e20_q5",
+        reading_text: "<div style=\"border:2px solid var(--color-border);border-radius:8px;padding:1rem;background:var(--color-surface);max-width:320px;text-align:left\"><p style=\"font-weight:700\">Sign at a farm park</p><p>Children love our baby animals, but the animals need a rest too!</p><p>Feeding only at 11 and 3, with a member of staff.</p></div>",
+        text: "Visitors can",
+        options: ["feed the animals at certain times.", "feed the animals if they ask first.", "bring food for the animals."],
+        answer: 0,
+        explanation: "Feeding is only possible at 11 and 3, when a member of staff is there."
+      }
+    ]
   }
 ];

@@ -87,6 +87,12 @@ const frontOfHouse = (windowArt) => `<rect x="92" y="38" width="140" height="92"
   <rect x="186" y="80" width="28" height="50" fill="#7c4a21"/><circle cx="208" cy="106" r="2" fill="#fbbf24"/>${windowArt}`;
 const brokenGlass = '<path d="M130 78 L118 66 M130 78 L143 64 M130 78 L117 90 M130 78 L146 88 M130 78 L131 62" stroke="#1e293b" stroke-width="2"/><path d="M122 74 L130 68 L139 74 L137 85 L124 85 Z" fill="#1e293b"/>';
 
+const ladder = (x, y0, y1) => { let rungs = ''; for (let y = y0 + 12; y < y1; y += 14) rungs += `M${x} ${y} h20 `; return `<path d="M${x} ${y0} V${y1} M${x + 20} ${y0} V${y1} ${rungs}" stroke="#a16207" stroke-width="4" fill="none"/>`; };
+const redBag = (x, y) => `<path d="M${x - 9} ${y - 26} q9 -12 18 0" fill="none" stroke="#7f1d1d" stroke-width="4"/><rect x="${x - 16}" y="${y - 26}" width="32" height="26" rx="5" fill="#dc2626"/><rect x="${x - 10}" y="${y - 14}" width="20" height="10" rx="2" fill="#991b1b"/>`;
+const goal = (x, y, s = 1) => { let net = ''; for (let i = 8; i < 48; i += 8) net += `M${i} 0 V44 M0 ${i} H48 `; return `<g transform="translate(${x} ${y}) scale(${s})"><path d="${net.replace('M0 48 H48', '')}" stroke="#cbd5e1" stroke-width="1"/><path d="M0 46 V0 H48 V46" fill="none" stroke="#fff" stroke-width="4"/></g>`; };
+const board = (score, time) => `<rect x="72" y="12" width="96" height="44" rx="5" fill="#0f172a"/>${label(score, 120, 34, 20, '#fff')}${label(time, 120, 50, 12, '#facc15')}`;
+const mountains = (color = '#8aa1b8') => `<path d="M0 122 L58 44 L104 122 Z M78 122 L150 30 L226 122 Z" fill="${color}"/><path d="M58 44 L46 60 L58 66 L69 62 Z M150 30 L134 50 L150 58 L166 49 Z" fill="#fff"/>`;
+
 export const STORIES = {
   lostDog: [
     scene(outdoor(), tree(34, 130), girl({ x: 100, y: 165 }), emoji('🐕', 165, 165, 44), '<circle cx="206" cy="158" r="7" fill="#facc15" stroke="#a16207"/>'),
@@ -112,6 +118,31 @@ export const STORIES = {
     scene(outdoor(), frontOfHouse('<rect x="112" y="62" width="38" height="32" fill="#9ed8f5" stroke="#fff" stroke-width="4"/>'), boy({ x: 36, y: 168, pose: 'run' }), girl({ x: 130, y: 172 }), emoji('⚽', 82, 170, 22)),
     scene(outdoor(), frontOfHouse(`<rect x="112" y="62" width="38" height="32" fill="#9ed8f5" stroke="#fff" stroke-width="4"/>${brokenGlass}`), emoji('⚽', 131, 84, 17), '<path d="M72 138 Q84 84 116 78" fill="none" stroke="#475569" stroke-width="2" stroke-dasharray="4 5"/>', boy({ x: 32, y: 168, pose: 'up', mood: 'surprised' }), girl({ x: 84, y: 172, pose: 'up', mood: 'surprised' })),
     scene(outdoor(), frontOfHouse(`<rect x="112" y="62" width="38" height="32" fill="#9ed8f5" stroke="#fff" stroke-width="4"/>${brokenGlass}`), older({ x: 192, y: 160, long: true, skirt: true }), boy({ x: 40, y: 168 }), girl({ x: 92, y: 170, pose: 'hold' }), emoji('💐', 120, 144, 34)),
+  ],
+  kite: [
+    scene(outdoor(), tree(206, 126), boy({ x: 62, y: 168, pose: 'up' }), '<path d="M82 100 Q104 82 116 60" fill="none" stroke="#475569" stroke-width="1.5"/>', emojiRight('🪁', 128, 66, 46)),
+    scene(outdoor(), tree(178, 150, 1.5), emojiRight('🪁', 178, 78, 38), boy({ x: 70, y: 170, pose: 'up', mood: 'sad' })),
+    scene(outdoor(), tree(196, 150, 1.5), ladder(150, 66, 168), person({ x: 116, y: 170, hair: '#475569', shirt: '#ea580c', pose: 'hold' }), emojiRight('🪁', 84, 128, 36), boy({ x: 46, y: 170, pose: 'up' })),
+  ],
+  bag: [
+    scene(indoor('#dbeafe'), windowBox(24, 30), windowBox(94, 30), windowBox(164, 30), '<rect x="40" y="112" width="160" height="14" rx="4" fill="#0f766e"/><rect x="40" y="126" width="160" height="30" rx="4" fill="#115e59"/>', girl({ x: 78, y: 166 }), redBag(140, 152), redBag(180, 152)),
+    scene(indoor(), windowBox(164, 26), table(92, 118, 124), redBag(120, 118), emoji('🧸', 162, 116, 34), emoji('🍌', 196, 116, 22), girl({ x: 52, y: 168, pose: 'up', mood: 'surprised' })),
+    scene(outdoor(), '<rect x="62" y="30" width="120" height="98" fill="#fde68a" stroke="#92400e" stroke-width="2"/><rect x="62" y="30" width="120" height="24" fill="#92400e"/>', label('STATION', 122, 47, 15, '#fff'), clockFace(122, 74, 14, 4, 0), girl({ x: 58, y: 172 }), boy({ x: 186, y: 172 }), redBag(96, 172), redBag(148, 172), '<path d="M112 146 h20 m-5 -4 l6 4 l-6 4 M132 154 h-20 m5 -4 l-6 4 l6 4" stroke="#1e293b" stroke-width="2" fill="none"/>'),
+  ],
+  cat: [
+    scene(indoor('#c7d2fe'), windowBox(150, 30, '#1e293b'), '<circle cx="188" cy="44" r="5" fill="#fde68a"/>', '<rect x="8" y="112" width="70" height="30" rx="6" fill="#4338ca"/><rect x="4" y="92" width="7" height="60" fill="#8a5a2b"/><rect x="10" y="102" width="24" height="14" rx="5" fill="#fff"/>', boy({ x: 122, y: 166, mood: 'surprised' }), '<path d="M214 40 q8 12 0 24 M222 34 q12 18 0 36" fill="none" stroke="#dc2626" stroke-width="3" stroke-linecap="round"/>'),
+    scene('<rect width="240" height="180" fill="#1e3a5f"/><circle cx="206" cy="30" r="15" fill="#fde68a"/><g fill="#fff"><circle cx="40" cy="24" r="1.5"/><circle cx="90" cy="38" r="1.5"/><circle cx="140" cy="20" r="1.5"/></g><rect y="120" width="240" height="60" fill="#3c6b45"/>', tree(210, 126, .9), boy({ x: 72, y: 168, pose: 'up', mood: 'surprised' }), emoji('🐈', 146, 146, 34), '<path d="M118 142 h56 l-5 28 h-46 Z" fill="#b7844e" stroke="#7c5227" stroke-width="2"/>'),
+    scene(indoor('#e2f1f8'), windowBox(24, 26, '#1e293b'), table(150, 96, 80), emoji('🥛', 190, 95, 26), mum({ x: 50, y: 166 }), boy({ x: 98, y: 166, pose: 'hold' }), emoji('🐈', 164, 168, 34), '<ellipse cx="132" cy="166" rx="14" ry="5" fill="#fff" stroke="#64748b" stroke-width="2"/>'),
+  ],
+  match: [
+    scene(outdoor(), board('1 - 1', '89:00'), goal(182, 84), girl({ x: 50, y: 170, pose: 'run', skirt: false, shirt: '#dc2626' }), boy({ x: 128, y: 166, pose: 'run', shirt: '#2563eb' }), emoji('⚽', 88, 172, 20)),
+    scene(outdoor(), goal(150, 66, 1.5), girl({ x: 48, y: 170, pose: 'run', skirt: false, shirt: '#dc2626' }), emoji('⚽', 190, 110, 20), '<path d="M80 160 Q130 90 176 104" fill="none" stroke="#475569" stroke-width="2" stroke-dasharray="4 5"/>', label('GOAL!', 74, 40, 26, '#dc2626')),
+    scene(outdoor(), board('2 - 1', 'END'), boy({ x: 44, y: 170, pose: 'up', shirt: '#dc2626' }), girl({ x: 120, y: 172, pose: 'up', skirt: false, shirt: '#dc2626' }), girl({ x: 196, y: 170, pose: 'up', skirt: false, shirt: '#dc2626', hair: '#1f2937' }), emoji('🏆', 120, 82, 25)),
+  ],
+  rain: [
+    scene(outdoor(), mountains(), mum({ x: 78, y: 168 }), emoji('🎒', 52, 142, 22), girl({ x: 138, y: 170 })),
+    scene(outdoor({ dark: true }), mountains('#64748b'), mum({ x: 82, y: 168, pose: 'run', mood: 'surprised' }), girl({ x: 160, y: 170, pose: 'run', mood: 'surprised' }), rain(6, 240, 46, 170)),
+    scene(indoor(), '<rect x="70" y="8" width="100" height="24" fill="#7c2d12"/>', label('CAFÉ', 120, 26, 16, '#fff'), windowBox(16, 34, '#8fa3b5'), rain(22, 66, 40, 70), mum({ x: 60, y: 162 }), girl({ x: 184, y: 164 }), table(82, 116, 78), emoji('☕', 106, 114, 26), emoji('☕', 140, 114, 26)),
   ],
 };
 

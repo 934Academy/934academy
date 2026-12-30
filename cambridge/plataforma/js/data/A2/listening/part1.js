@@ -360,5 +360,368 @@ export const EXERCISES_A2_LISTENING_P1 = [
         ]
       }
     ]
+  },
+  {
+    title: "Short conversations – Set 6",
+    text_preview: "Listen to five short conversations and choose the correct picture",
+    audio: "js/data/A2/listening/audio/p1_6.mp3",
+    questions: [
+      {
+        id: "a2_l_p1_e6_q1",
+        question: "What did the girl eat for breakfast?",
+        images: [icon('🍞'), icon('🥣'), icon('🍌')],
+        answer: 2,
+        explanation: "There was no bread and no milk, so she just had a banana.",
+        script: [
+          ["M", "Dad", "Did you have some toast this morning, Anna?"],
+          ["G", "Anna", "There wasn't any bread, Dad. I looked in the kitchen."],
+          ["M", "Dad", "What about cereal?"],
+          ["G", "Anna", "There was no milk for the cereal, so I just had a banana. I'm still hungry!"]
+        ]
+      },
+      {
+        id: "a2_l_p1_e6_q2",
+        question: "How will they travel to the beach?",
+        images: [icon('🚗'), icon('🚆'), icon('🚌')],
+        answer: 1,
+        explanation: "It is difficult to park and the bus takes two hours, so they will get the train.",
+        script: [
+          ["F", "Woman", "Shall we drive to the beach tomorrow?"],
+          ["M", "Man", "It's always impossible to park there in August. What about the bus?"],
+          ["F", "Woman", "The bus takes two hours. Let's get the train. It's faster and we can read."],
+          ["M", "Man", "Good idea."]
+        ]
+      },
+      {
+        id: "a2_l_p1_e6_q3",
+        question: "What time does the swimming lesson start?",
+        images: [clock(4,0), clock(5,0), clock(4,30)],
+        answer: 2,
+        explanation: "It was at four last term, but now it starts at half past four.",
+        script: [
+          ["G", "Girl", "Mum, is my swimming lesson at four today?"],
+          ["W", "Mum", "It was at four last term. Now it starts at half past four."],
+          ["G", "Girl", "And when does it finish?"],
+          ["W", "Mum", "I'll come and get you at a quarter past five."]
+        ]
+      },
+      {
+        id: "a2_l_p1_e6_q4",
+        question: "Which is Mr Brown?",
+        images: [
+          someone({glasses:true,hair:'#5b3a1e',shirt:'#16a34a'}),
+          someone({hair:'#5b3a1e',shirt:'#16a34a'}),
+          someone({glasses:true,hair:'#5b3a1e',long:true,shirt:'#16a34a'})
+        ],
+        answer: 0,
+        explanation: "Mr Brown has short hair and wears glasses.",
+        script: [
+          ["B", "Boy", "Excuse me, I'm looking for Mr Brown. Is he the man with long hair?"],
+          ["F", "Woman", "No, Mr Brown's hair is short."],
+          ["B", "Boy", "Does he wear glasses?"],
+          ["F", "Woman", "Yes, he does. And he always wears a green shirt."]
+        ]
+      },
+      {
+        id: "a2_l_p1_e6_q5",
+        question: "What will they buy for the party?",
+        images: [icon('🎈'), icon('🍿'), icon('🌹')],
+        answer: 0,
+        explanation: "They already have popcorn and the flowers are too expensive, so they will buy balloons.",
+        script: [
+          ["G", "Girl", "What do we still need for the party? My mum has already bought popcorn."],
+          ["B", "Boy", "Perhaps we could get some flowers for the table?"],
+          ["G", "Girl", "They're too expensive. Let's buy some balloons."],
+          ["B", "Boy", "OK. We can put them near the door."]
+        ]
+      }
+    ]
+  },
+  {
+    title: "Short conversations – Set 7",
+    text_preview: "Listen to five short conversations and choose the correct picture",
+    audio: "js/data/A2/listening/audio/p1_7.mp3",
+    questions: [
+      {
+        id: "a2_l_p1_e7_q1",
+        question: "What is the boy's homework about?",
+        images: [icon('🐝'), icon('🐟'), icon('🐦')],
+        answer: 0,
+        explanation: "Birds are for Lily and fish are for Tom. Harry's homework is about bees.",
+        script: [
+          ["W", "Teacher", "Have you finished your homework about birds, Harry?"],
+          ["B", "Harry", "My homework isn't about birds, Miss. That's Lily's homework. Mine is about bees."],
+          ["W", "Teacher", "Oh yes, of course. And who is writing about fish?"],
+          ["B", "Harry", "I think that's Tom."]
+        ]
+      },
+      {
+        id: "a2_l_p1_e7_q2",
+        question: "How much are the trainers?",
+        images: [price("£14"), price("£50"), price("£40")],
+        answer: 2,
+        explanation: "The black ones are £50, and the white ones, which he buys, are ten pounds less.",
+        script: [
+          ["B", "Boy", "Excuse me. Are these trainers fifty pounds?"],
+          ["F", "Assistant", "The black ones are fifty. The white ones are ten pounds less."],
+          ["B", "Boy", "So the white ones are forty pounds?"],
+          ["F", "Assistant", "That's right."],
+          ["B", "Boy", "Great. I'll take the white ones, please."]
+        ]
+      },
+      {
+        id: "a2_l_p1_e7_q3",
+        question: "Where is the cat?",
+        images: [iconOn("🐈","🛏️"), iconOn("🐈","🌳"), iconOn("🐈","🚗")],
+        answer: 1,
+        explanation: "She isn't on the bed or on the car. The woman can hear her in the tree.",
+        script: [
+          ["F", "Woman", "Have you seen the cat? She isn't on my bed."],
+          ["M", "Man", "She was on the car this morning."],
+          ["F", "Woman", "I've just looked there. Oh, wait! I can hear her. Look, she's in the tree!"],
+          ["M", "Man", "Not again! I'll get the ladder."]
+        ]
+      },
+      {
+        id: "a2_l_p1_e7_q4",
+        question: "What did Jack break?",
+        images: [icon('🪞'), icon('🏺'), icon('🪑')],
+        answer: 2,
+        explanation: "He was standing on a chair, and it broke. The mirror and the vase are fine.",
+        script: [
+          ["W", "Mum", "What was that noise, Jack? Did you break the mirror?"],
+          ["B", "Jack", "No, Mum, the mirror's fine. I was standing on a chair, and it broke."],
+          ["W", "Mum", "Are you all right?"],
+          ["B", "Jack", "Yes, and I didn't hit your vase. It's still on the table."]
+        ]
+      },
+      {
+        id: "a2_l_p1_e7_q5",
+        question: "When is the football match?",
+        images: [calendar("OCT","SUN",42), calendar("OCT","SAT",42), calendar("OCT","WED",42)],
+        answer: 0,
+        explanation: "They usually play on Saturdays, but this week the match is on Sunday.",
+        script: [
+          ["B", "Boy", "Are you coming to the match on Saturday?"],
+          ["G", "Girl", "I thought it was on Sunday."],
+          ["B", "Boy", "Oh, you're right! They changed it. We usually play on Saturdays, but this week it's on Sunday."],
+          ["G", "Girl", "OK. And I'll see you at practice on Wednesday."]
+        ]
+      }
+    ]
+  },
+  {
+    title: "Short conversations – Set 8",
+    text_preview: "Listen to five short conversations and choose the correct picture",
+    audio: "js/data/A2/listening/audio/p1_8.mp3",
+    questions: [
+      {
+        id: "a2_l_p1_e8_q1",
+        question: "What will the girl wear to the wedding?",
+        images: [icon('👖'), icon('👗'), icon('👚')],
+        answer: 1,
+        explanation: "It is going to be hot, so she will wear her dress.",
+        script: [
+          ["F", "Mum", "Are you going to wear your new trousers to the wedding, Molly?"],
+          ["G", "Molly", "I wanted to, Mum, but it's going to be very hot. I'll wear my yellow dress."],
+          ["F", "Mum", "You could wear your pink blouse."],
+          ["G", "Molly", "I don't like that one. The dress is better."]
+        ]
+      },
+      {
+        id: "a2_l_p1_e8_q2",
+        question: "What is the man's job?",
+        images: [icon('👨‍✈️'), icon('👨‍🚒'), icon('👨‍⚕️')],
+        answer: 0,
+        explanation: "His brother is the doctor. He is a pilot.",
+        script: [
+          ["F", "Woman", "You must be tired. Do you work at the hospital?"],
+          ["M", "Man", "No, my brother is the doctor. I'm a pilot. I got home from Japan last night."],
+          ["F", "Woman", "How interesting! My son wants to be a firefighter."],
+          ["M", "Man", "That's a great job too."]
+        ]
+      },
+      {
+        id: "a2_l_p1_e8_q3",
+        question: "What did they see at the zoo?",
+        images: [icon('🐻'), icon('🦒'), icon('🐧')],
+        answer: 2,
+        explanation: "The bears were inside and there are no giraffes. They saw the penguins.",
+        script: [
+          ["M", "Dad", "How was the zoo, Ben? Did you see the bears?"],
+          ["B", "Ben", "They were sleeping inside, so we couldn't see them. And there aren't any giraffes at that zoo."],
+          ["M", "Dad", "So what did you see?"],
+          ["B", "Ben", "The penguins! It was their lunch time, and we watched them eat."]
+        ]
+      },
+      {
+        id: "a2_l_p1_e8_q4",
+        question: "Which bus goes to the hospital?",
+        images: [digital("16"), digital("60"), digital("6")],
+        answer: 0,
+        explanation: "The number six goes to the station. She needs the sixteen.",
+        script: [
+          ["W", "Woman", "Excuse me, does the number six go to the hospital?"],
+          ["M", "Man", "No, the six goes to the station. You need the sixteen."],
+          ["W", "Woman", "Did you say sixty?"],
+          ["M", "Man", "No, sixteen. One, six. Look, it's coming now."],
+          ["W", "Woman", "Thank you!"]
+        ]
+      },
+      {
+        id: "a2_l_p1_e8_q5",
+        question: "What does Sofia want to do this evening?",
+        images: [icon('🎳'), icon('📺'), icon('🎨')],
+        answer: 2,
+        explanation: "She wants to finish the picture that she is painting.",
+        script: [
+          ["B", "Boy", "Do you want to go bowling tonight, Sofia?"],
+          ["G", "Sofia", "Sorry, I'm really tired."],
+          ["B", "Boy", "We could watch TV at my house."],
+          ["G", "Sofia", "Thanks, but I want to finish the picture that I'm painting. It's for my art class tomorrow."]
+        ]
+      }
+    ]
+  },
+  {
+    title: "Short conversations – Set 9",
+    text_preview: "Listen to five short conversations and choose the correct picture",
+    audio: "js/data/A2/listening/audio/p1_9.mp3",
+    questions: [
+      {
+        id: "a2_l_p1_e9_q1",
+        question: "What did the boy forget?",
+        images: [icon('🎒'), icon('☂️'), icon('👟')],
+        answer: 0,
+        explanation: "He has his umbrella and his trainers, but he left his school bag at his grandma's.",
+        script: [
+          ["F", "Mum", "Have you got everything for school, Dan? It's raining, so take your umbrella."],
+          ["B", "Dan", "It's here. And I've got my trainers for sport in this bag."],
+          ["F", "Mum", "But where's your school bag?"],
+          ["B", "Dan", "Oh no! I left it at Grandma's house!"]
+        ]
+      },
+      {
+        id: "a2_l_p1_e9_q2",
+        question: "What will they eat at the café?",
+        images: [icon('🍦'), icon('🍰'), icon('🥪')],
+        answer: 1,
+        explanation: "It is too cold for ice cream and she had a sandwich for lunch. They will both have cake.",
+        script: [
+          ["G", "Girl", "I'd like an ice cream, please."],
+          ["M", "Dad", "In this weather? It's too cold. Have a sandwich."],
+          ["G", "Girl", "I had a sandwich for lunch. Can we have some chocolate cake?"],
+          ["M", "Dad", "All right. Let's both have some."]
+        ]
+      },
+      {
+        id: "a2_l_p1_e9_q3",
+        question: "Where did the family stay on holiday?",
+        images: [icon('🏨'), icon('⛺'), icon('🚢')],
+        answer: 1,
+        explanation: "The hotel was full and the ship cost too much, so they took a tent.",
+        script: [
+          ["B", "Boy", "Did you stay in the same hotel this year, Kim?"],
+          ["G", "Kim", "No, it was full. My dad wanted to go on a ship, but it cost too much."],
+          ["B", "Boy", "So what did you do?"],
+          ["G", "Kim", "We took a tent! It was the best holiday ever."]
+        ]
+      },
+      {
+        id: "a2_l_p1_e9_q4",
+        question: "What time will the woman arrive?",
+        images: [clock(9,0), clock(8,45), clock(9,15)],
+        answer: 2,
+        explanation: "She should be there at nine, but the train is fifteen minutes late, so she will arrive at 9.15.",
+        script: [
+          ["W", "Woman", "Hi, Paul. I'm sorry, my train is late."],
+          ["M", "Paul", "No problem. Will you be here at nine?"],
+          ["W", "Woman", "I should be there at nine, but the train left fifteen minutes late."],
+          ["M", "Paul", "So, a quarter past nine. That's fine. I'll wait in the car."]
+        ]
+      },
+      {
+        id: "a2_l_p1_e9_q5",
+        question: "Which present did Tim like best?",
+        images: [icon('🚲'), icon('⌚'), icon('🎮')],
+        answer: 0,
+        explanation: "He got a game and a watch, but the best present was his grandpa's old bike.",
+        script: [
+          ["F", "Aunt", "Did you get some nice presents, Tim?"],
+          ["B", "Tim", "Yes! My sister gave me a video game, and Mum and Dad gave me a watch."],
+          ["F", "Aunt", "And what about Grandpa?"],
+          ["B", "Tim", "He gave me his old bike. He painted it red for me! That was the best one."]
+        ]
+      }
+    ]
+  },
+  {
+    title: "Short conversations – Set 10",
+    text_preview: "Listen to five short conversations and choose the correct picture",
+    audio: "js/data/A2/listening/audio/p1_10.mp3",
+    questions: [
+      {
+        id: "a2_l_p1_e10_q1",
+        question: "What is wrong with the kitchen?",
+        images: [icon('🚪'), icon('💡'), icon('🪟')],
+        answer: 2,
+        explanation: "The light is fine. She can't close the window.",
+        script: [
+          ["M", "Man", "Is there a problem with the light in the kitchen?"],
+          ["F", "Woman", "No, the light is fine now. It's the window. I can't close it."],
+          ["M", "Man", "Is that why it's so cold in here?"],
+          ["F", "Woman", "Yes. So please keep the door closed tonight."]
+        ]
+      },
+      {
+        id: "a2_l_p1_e10_q2",
+        question: "What does the girl want to be?",
+        images: [icon('👩‍🏫'), icon('👩‍🌾'), icon('👩‍🔬')],
+        answer: 0,
+        explanation: "She loves science, but she wants to teach it in a school.",
+        script: [
+          ["M", "Man", "Your mum's a scientist, isn't she, Eva? Do you want to be one too?"],
+          ["G", "Eva", "I love science, but I'd like to teach it. I want to work in a school."],
+          ["M", "Man", "And what about your sister?"],
+          ["G", "Eva", "She wants to live on a farm with lots of animals!"]
+        ]
+      },
+      {
+        id: "a2_l_p1_e10_q3",
+        question: "What will the weather be like on Saturday?",
+        images: [icon('☀️'), icon('🌬️'), icon('🌧️')],
+        answer: 1,
+        explanation: "It will rain on Friday and be sunny on Sunday. Saturday will be windy.",
+        script: [
+          ["F", "Woman", "And now the weather for the weekend. It will rain all day on Friday, so take an umbrella. On Saturday the rain will stop, but it will be very windy. Sunday will be the best day, with lots of sunshine."]
+        ]
+      },
+      {
+        id: "a2_l_p1_e10_q4",
+        question: "What did the boy do last night?",
+        images: [icon('🎬'), icon('♟️'), icon('🏀')],
+        answer: 1,
+        explanation: "There were no cinema tickets and it was too late for basketball, so he played chess.",
+        script: [
+          ["G", "Girl", "Did you go to the cinema last night, Will?"],
+          ["B", "Will", "I wanted to, but there were no tickets."],
+          ["G", "Girl", "So did you play basketball?"],
+          ["B", "Will", "No, it was too late. I stayed at home and played chess with my dad. I won!"]
+        ]
+      },
+      {
+        id: "a2_l_p1_e10_q5",
+        question: "How many people are coming to dinner?",
+        images: [digital("8"), digital("6"), digital("10")],
+        answer: 0,
+        explanation: "She says six, but his parents are coming too, so that is eight.",
+        script: [
+          ["W", "Woman", "We need six plates for dinner tonight."],
+          ["M", "Man", "Six? What about my parents? They're coming too."],
+          ["W", "Woman", "Oh yes! So that's eight. Do we have ten chairs?"],
+          ["M", "Man", "Yes, we do. We only need eight."]
+        ]
+      }
+    ]
   }
 ];

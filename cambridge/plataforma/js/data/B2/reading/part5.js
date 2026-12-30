@@ -984,5 +984,427 @@ export const EXERCISES_B2_READING_P5 = [
         "explanation": "The final paragraph states minimalism shifts focus to the experiential: 'our time and energy are better spent developing deep relationships, pursuing creative passions...'."
       }
     ]
+  },
+  {
+    title: "The Lighthouse Keeper's Daughter",
+    text_preview: "An extract from a novel about a girl who grows up on a remote island...",
+    reading_text: `<h2>The Lighthouse Keeper's Daughter</h2>
+<p>The boat came on Thursdays, if it came at all. My father would stand on the rocks with his hand above his eyes, and I would stand beside him with my hand above mine, although I had no idea what I was supposed to be looking for. To me, the sea was simply the thing that was always there, like the wallpaper in other people's houses.</p>
+<p>I was eleven that winter, and I had lived on Carrow Island for all but three weeks of my life. There were four of us: my father, who looked after the light; my mother, who looked after my father; my brother Euan; and me. I had never been lonely, because nobody had ever told me that I ought to be. It was only when the new teacher, Miss Adair, began to arrive on the boat every second Thursday that I started to see our life through somebody else's eyes. 'But what do you do all day?' she asked me, and her voice was so full of pity that I looked behind me to see who she was talking to.</p>
+<p>The truth was that I never had enough hours. I knew where the seals slept and which of them would let me come close. I had a map of the island, drawn by me and corrected every year, with names that appeared on no other map in the world. At night I climbed the hundred and twelve steps with my father, and he let me clean the great glass lamp with a cloth that was used for nothing else. He never praised me. He would hold up his own lamp, examine the glass and give a small nod, and I would go down to bed feeling as if I had been given a medal.</p>
+<p>Euan was different. He was fifteen and he counted things: days until the boat, weeks until the spring, years until he could leave. He had covered the wall over his bed with pictures of cities cut from old magazines, and when he thought that nobody was listening he practised saying the names of the streets. I used to laugh at him for it. It did not occur to me that a person could be homesick for a place where he had never been.</p>
+<p>Then, one Thursday in February, the boat brought a letter with a government stamp on it. My father read it standing up, folded it along its original lines and put it in his pocket. He said that the wind was changing. My mother looked at him, and then she went into the kitchen and began to wash plates that were already clean. Nobody told Euan and me anything, so naturally we understood that it was serious.</p>
+<p>It was Euan who found the letter, of course, and read it to me under a blanket by the light of a torch. From the first of September, it said, the light at Carrow would be operated by a machine. It thanked my father for his nineteen years of service. I waited for my brother to cheer. This was, after all, the news that he had been counting towards for as long as I could remember. But he read it through a second time, very slowly, as though he hoped that he had made a mistake, and then he switched off the torch. We sat there in the dark. Above us, every twelve seconds, the light went round, and for the first time in my life I noticed the darkness in between.</p>`,
+    questions: [
+      {
+        id: "b2_r_p5_e13_q1",
+        text: "What does the narrator suggest about the sea in the first paragraph?",
+        options: [
+          "She was afraid of what it might bring.",
+          "She was so used to it that she hardly noticed it.",
+          "She wished that she could see something else.",
+          "She understood it better than her father did."
+        ],
+        answer: 1,
+        explanation: "She compares it to wallpaper: something that is always there and that nobody looks at."
+      },
+      {
+        id: "b2_r_p5_e13_q2",
+        text: "How did the narrator react to Miss Adair's question?",
+        options: [
+          "She felt ashamed of the way her family lived.",
+          "She was angry that the teacher had been so rude.",
+          "She didn't realise that she was the one being pitied.",
+          "She was pleased that somebody was interested in her."
+        ],
+        answer: 2,
+        explanation: "She looked behind her \"to see who she was talking to\", because she had never thought that anyone should feel sorry for her."
+      },
+      {
+        id: "b2_r_p5_e13_q3",
+        text: "How did the narrator feel when her father nodded?",
+        options: [
+          "proud that her work had met his standards",
+          "annoyed that he didn't say anything",
+          "relieved that she could finally go to bed",
+          "worried that she had done something wrong"
+        ],
+        answer: 0,
+        explanation: "She felt \"as if I had been given a medal\", although he never praised her in words."
+      },
+      {
+        id: "b2_r_p5_e13_q4",
+        text: "What does the narrator now understand about Euan's behaviour?",
+        options: [
+          "He was longing for a life that he had only imagined.",
+          "He was trying to make her laugh.",
+          "He was preparing for a trip that the family had planned.",
+          "He was hiding his real feelings about the island from her."
+        ],
+        answer: 0,
+        explanation: "She says that she hadn't realised \"that a person could be homesick for a place where he had never been\"."
+      },
+      {
+        id: "b2_r_p5_e13_q5",
+        text: "How did the parents behave after the letter arrived?",
+        options: [
+          "They argued about it in private.",
+          "They explained the situation calmly to the children.",
+          "They acted as if nothing important had happened.",
+          "They asked the children not to mention it."
+        ],
+        answer: 2,
+        explanation: "The father talks about the wind and the mother washes clean plates. They say nothing, and that shows the children it is serious."
+      },
+      {
+        id: "b2_r_p5_e13_q6",
+        text: "Why was the narrator surprised in the final paragraph?",
+        options: [
+          "Her father had kept the letter.",
+          "Her brother didn't welcome the news.",
+          "The light had stopped working.",
+          "Her brother couldn't understand the letter."
+        ],
+        answer: 1,
+        explanation: "She \"waited for my brother to cheer\", but he read it again as though he hoped it was a mistake."
+      }
+    ]
+  },
+  {
+    title: "Confessions of a Restaurant Critic",
+    text_preview: "A journalist describes the reality of being paid to eat...",
+    reading_text: `<h2>Confessions of a Restaurant Critic</h2>
+<p>Tell people at a party that you are a dentist and they will show you their teeth. Tell them that you are a restaurant critic and they will show you their envy. 'You mean somebody pays you to eat?' they say, and I can see them imagining a life of white tablecloths and endless desserts. I have stopped trying to correct them. Complaining about my job, I have discovered, is a quick way to lose friends.</p>
+<p>But let me be honest, just this once. I eat out about two hundred times a year, and most of those meals are neither wonderful nor terrible. They are fine. A wonderful meal is easy to write about, and a terrible one is, I am ashamed to say, a pleasure to write about. It is the great grey ocean of 'fine' that keeps me awake at three in the morning, looking for another way to say that the chicken was nicely cooked.</p>
+<p>Then there is the question of disguise. A critic who is recognised is a critic who gets the best table, the biggest portion and the chef's full attention, and that is no use to a reader who will get none of these things. So I book under false names. I have been Mr Potter, Mr Lamb and, on one unfortunate evening, Mr Fish. A colleague of mine wears wigs. I once sat next to her for an entire dinner without realising who she was, although it is possible that she was simply trying to avoid me.</p>
+<p>What nobody warns you about is the arithmetic. Behind every restaurant there is a person who has borrowed money from the bank, and probably from an aunt as well. When I started, at twenty-six, I didn't think about that at all. I thought about jokes. I wrote that one soup tasted 'like the water in which a better soup had been washed', and I was extremely pleased with myself. Eight weeks later the place had closed. I was assured by everyone that it had been in trouble for a long time, and that my article had made no difference. Perhaps that is true. I walked past the empty window every day on my way to work, and in the end I changed my route.</p>
+<p>I didn't stop writing bad reviews after that. If I only wrote about what I liked, my praise would be worth nothing, and readers have a right to know where not to spend their money. But I made some rules for myself. I always go at least twice. I never review a place in its first month. And I leave small family restaurants alone if they are bad, because the public will find that out without any help from me. The ones with famous names above the door and forty-pound steaks can look after themselves.</p>
+<p>People sometimes ask whether the job has spoiled food for me. It's a reasonable question. For a while, I couldn't eat a sandwich without writing a paragraph about it in my head. The cure turned out to be my grandmother. Every Sunday I have lunch at her flat, and every Sunday she serves the same dish, a stew that contains too much salt and has done so since 1974. I have never mentioned this to her. I have two bowls, I wash up, and for three hours a week I have no opinions whatsoever.</p>`,
+    questions: [
+      {
+        id: "b2_r_p5_e14_q1",
+        text: "Why has the writer stopped correcting people at parties?",
+        options: [
+          "He enjoys the fact that they are jealous.",
+          "He agrees with what they say about his job.",
+          "He knows that he won't get any sympathy.",
+          "He finds it difficult to describe what he does."
+        ],
+        answer: 2,
+        explanation: "He says that complaining about his job is \"a quick way to lose friends\"."
+      },
+      {
+        id: "b2_r_p5_e14_q2",
+        text: "Which meals does the writer find hardest to write about?",
+        options: [
+          "those which are extremely bad",
+          "those which are perfectly acceptable",
+          "those which are unusually good",
+          "those which contain ingredients he dislikes"
+        ],
+        answer: 1,
+        explanation: "It is the \"great grey ocean of 'fine'\" that keeps him awake."
+      },
+      {
+        id: "b2_r_p5_e14_q3",
+        text: "Why does the writer hide his identity?",
+        options: [
+          "so that he has the same experience as ordinary customers",
+          "so that chefs don't become angry with him",
+          "so that he can bring his colleagues with him",
+          "so that he isn't disturbed while he is eating"
+        ],
+        answer: 0,
+        explanation: "A recognised critic gets special treatment, \"and that is no use to a reader who will get none of these things\"."
+      },
+      {
+        id: "b2_r_p5_e14_q4",
+        text: "What does \"arithmetic\" refer to in the fourth paragraph?",
+        options: [
+          "the cost of eating in good restaurants",
+          "the financial consequences that a review may have",
+          "the number of reviews he has to write",
+          "the money that he was paid when he started"
+        ],
+        answer: 1,
+        explanation: "He goes on to talk about owners who have borrowed money and about a restaurant that closed."
+      },
+      {
+        id: "b2_r_p5_e14_q5",
+        text: "What does the writer say about negative reviews?",
+        options: [
+          "They should only be written about new restaurants.",
+          "They are no longer something that he writes.",
+          "They are necessary if readers are to trust him.",
+          "They cause more harm to large restaurants than small ones."
+        ],
+        answer: 2,
+        explanation: "\"If I only wrote about what I liked, my praise would be worth nothing.\""
+      },
+      {
+        id: "b2_r_p5_e14_q6",
+        text: "Why does the writer enjoy lunch at his grandmother's flat?",
+        options: [
+          "It is the best meal that he has all week.",
+          "She takes his advice about her cooking.",
+          "It gives him ideas for his articles.",
+          "He doesn't have to judge the food."
+        ],
+        answer: 3,
+        explanation: "The stew is too salty, but there he has \"no opinions whatsoever\"."
+      }
+    ]
+  },
+  {
+    title: "The Man Who Walked Home",
+    text_preview: "An article about a businessman who made an unusual decision...",
+    reading_text: `<h2>The Man Who Walked Home</h2>
+<p>On the last Friday of March, Daniel Okoro left his office in the centre of Manchester, as he had done on every working day for nineteen years. He walked past the station where he normally caught the 18.12, past the bus stop where he stood when there were problems with the trains, and kept going. He had a laptop bag over his shoulder and the wrong shoes on his feet. Home was thirty-four miles away.</p>
+<p>'I'd love to tell you that I had a plan,' he says now, laughing. 'People want there to have been a moment when I saw the light. The honest answer is that the train was cancelled, the bus was full, and I was too tired to be angry. I thought, I'll walk to the next station. And when I got there, I didn't want to stop.'</p>
+<p>It took him until lunchtime on the following day. He slept for four hours in a bed and breakfast whose owner, seeing his suit and his muddy trousers, assumed that he had been in an accident. He arrived home with bleeding heels and, according to his wife, Grace, 'the face of a boy who has been to the circus'. She had received a series of cheerful messages through the night, and had begun by being worried, then furious, and had finished up feeling rather jealous.</p>
+<p>What had he seen that was so remarkable? Nothing at all, he insists, and that was precisely the point. For nineteen years he had travelled through those places at sixty miles an hour with his eyes on a screen. Now he learned that the row of trees he passed each morning was in fact a wood, with a stream and a family of deer in it. He learned that the town he had always thought of as ugly had a baker who started work at three and was glad of the company. 'I'd made that journey about nine thousand times,' he says, 'and I'd never been there.'</p>
+<p>Other people might have bought a pair of boots and taken up hiking at weekends. Okoro went further. He reached an agreement with his company, which allows him to work from home on most days, and once a month he walks back from the office. The story spread, first among his colleagues and then in the local newspaper, and strangers began to ask if they could come too. On the most recent walk there were forty-three of them, including two nurses who had just finished a night shift and a retired judge.</p>
+<p>There are only two rules. Phones must stay in bags, except in an emergency, and nobody is allowed to say how far there is left to go. The second one causes more complaints than the first. 'We're all so used to knowing exactly when we'll arrive,' Okoro explains. 'Take that away, and for the first few hours people go slightly mad. Then something changes. You see their shoulders drop.'</p>
+<p>He is careful not to make great claims for what he does. He has been approached by a publisher and by a company that wanted to turn the walks into a business course, and he has said no to both. 'The minute I start telling people that it'll change their lives, it becomes one more thing on the list, like going to the gym,' he says. 'It's just a walk home. If it was good enough for everybody's great-grandparents, it's good enough for me.'</p>`,
+    questions: [
+      {
+        id: "b2_r_p5_e15_q1",
+        text: "What does Daniel say about his decision to walk home the first time?",
+        options: [
+          "It was a protest against the train company.",
+          "It wasn't something he had thought about carefully.",
+          "He had been considering it for a long time.",
+          "He hoped that it would change his life."
+        ],
+        answer: 1,
+        explanation: "He would \"love to tell you that I had a plan\", but he only meant to walk to the next station."
+      },
+      {
+        id: "b2_r_p5_e15_q2",
+        text: "How did Grace feel by the end of Daniel's first walk?",
+        options: [
+          "She wished that she had had the same experience.",
+          "She was still angry with him.",
+          "She was frightened that he had been in an accident.",
+          "She was amused by the way he looked."
+        ],
+        answer: 0,
+        explanation: "She \"had finished up feeling rather jealous\"."
+      },
+      {
+        id: "b2_r_p5_e15_q3",
+        text: "What does Daniel mean when he says \"I'd never been there\"?",
+        options: [
+          "He had always wanted to live somewhere else.",
+          "He had forgotten what he had seen on his journeys.",
+          "He had never paid attention to the places on his route.",
+          "He had taken a different route from the train."
+        ],
+        answer: 2,
+        explanation: "He had passed through them thousands of times \"with his eyes on a screen\"."
+      },
+      {
+        id: "b2_r_p5_e15_q4",
+        text: "What do we learn about the monthly walks?",
+        options: [
+          "They are organised by Daniel's company.",
+          "They are designed for experienced walkers.",
+          "They attract people from different backgrounds.",
+          "They were advertised in the local newspaper."
+        ],
+        answer: 2,
+        explanation: "Forty-three people came to the last one, including nurses and a retired judge."
+      },
+      {
+        id: "b2_r_p5_e15_q5",
+        text: "According to Daniel, why is the second rule difficult for people?",
+        options: [
+          "They aren't used to uncertainty.",
+          "They want to compete with each other.",
+          "They get tired sooner than they expected.",
+          "They need their phones in order to follow it."
+        ],
+        answer: 0,
+        explanation: "\"We're all so used to knowing exactly when we'll arrive.\""
+      },
+      {
+        id: "b2_r_p5_e15_q6",
+        text: "Why did Daniel turn down the publisher and the company?",
+        options: [
+          "He was not offered enough money.",
+          "He thinks that the walks are too dangerous for beginners.",
+          "He wants to write about his experiences himself.",
+          "He doesn't want the walks to feel like a duty."
+        ],
+        answer: 3,
+        explanation: "If he promised results, the walk would become \"one more thing on the list, like going to the gym\"."
+      }
+    ]
+  },
+  {
+    title: "The Understudy",
+    text_preview: "An extract from a short story about an actress who is waiting for her chance...",
+    reading_text: `<h2>The Understudy</h2>
+<p>For two hundred and six performances, Nell Farrow had sat in a small room under the stage of the Regent Theatre and listened to another woman say her words. Of course, they were not really her words. They belonged to Vivian Marsh, whose name was outside the building in letters as tall as a door. But Nell had learned every one of them, and in the evenings she moved her lips in time with the loudspeaker on the wall, so that it sometimes seemed to her that Vivian was the echo.</p>
+<p>An understudy, as her first agent had explained, is paid to be ready for something that everybody hopes won't happen. She must know the part as well as the star, and must never appear to want it. When Vivian had a cold, Nell brought her honey and lemon, and looked concerned, and hated herself for the tiny jump that her heart had given. Vivian never missed a performance. She had once gone on with a broken finger. 'The doctor told me to rest,' she had said to Nell afterwards, 'so I used the other hand.'</p>
+<p>It wasn't that Nell disliked her. It would have been much simpler if she had. Vivian remembered the birthdays of the cleaning staff, and shouted only at people who were more important than she was. One night she had knocked on the door of the little room with two cups of tea and sat down on the floor in her thousand-pound costume. 'I did this for three years, you know,' she said. 'At the Alhambra. Do you want to know what I learned?' Nell waited for the wisdom. 'Bring a cushion,' said Vivian.</p>
+<p>And now, at twenty-five past six on an ordinary Wednesday, the stage manager was standing in the doorway with his mouth slightly open, and Nell knew before he spoke. Vivian's train had stopped in the middle of a field, somewhere north of York. Nobody was hurt, nothing was on fire, but there was a cow on the line, or possibly several cows, and she would not be there before nine. 'You're on,' he said. Then, because he was a kind man, he added, 'Do you need anything?' It seemed to Nell a ridiculous question. She needed another week. She needed her mother. She needed, suddenly and urgently, to remember the first line.</p>
+<p>They pinned her into the dress, which had been made for somebody four inches taller. Someone painted her face while someone else read out the changes in the lighting. From above came the sound of the audience arriving, that low, comfortable noise like the sea, and then the announcement: at this evening's performance, the part of Helena will be played by Nell Farrow. There was a groan. It wasn't a loud one, and it wasn't cruel. It was the sound of eight hundred people who had paid to see somebody else.</p>
+<p>Afterwards, when people asked her about that night, they expected her to say that the groan had hurt. She always told them the truth, which was that it had saved her. Until that moment she had been so afraid of disappointing them. Now she understood that they were disappointed already. The worst thing that could happen had happened, before she had even opened her mouth, and there was nowhere to go but up. She walked to the edge of the light. Her mind was perfectly empty. She stepped forward anyway, and there, waiting for her like an old friend, was the first line.</p>`,
+    questions: [
+      {
+        id: "b2_r_p5_e16_q1",
+        text: "What does the first paragraph tell us about Nell?",
+        options: [
+          "She had begun to feel that the role was really hers.",
+          "She was unhappy with the way Vivian spoke the lines.",
+          "She had helped to write the play.",
+          "She found it hard to remember her lines."
+        ],
+        answer: 0,
+        explanation: "She moved her lips with the loudspeaker until \"it sometimes seemed to her that Vivian was the echo\"."
+      },
+      {
+        id: "b2_r_p5_e16_q2",
+        text: "How did Nell feel when Vivian had a cold?",
+        options: [
+          "annoyed at having to look after her",
+          "afraid of having to replace her",
+          "certain that she would soon be on stage",
+          "guilty about being hopeful"
+        ],
+        answer: 3,
+        explanation: "She \"hated herself for the tiny jump that her heart had given\"."
+      },
+      {
+        id: "b2_r_p5_e16_q3",
+        text: "What does the conversation in the little room show about Vivian?",
+        options: [
+          "She was friendly and had a sense of humour.",
+          "She liked to talk about her past success.",
+          "She was worried that Nell might take her place.",
+          "She thought that Nell didn't work hard enough."
+        ],
+        answer: 0,
+        explanation: "She brings tea, sits on the floor and, instead of giving serious advice, says \"Bring a cushion\"."
+      },
+      {
+        id: "b2_r_p5_e16_q4",
+        text: "Why couldn't Vivian perform on Wednesday?",
+        options: ["She had been in an accident.", "She had forgotten the time.", "Her journey had been delayed.", "She had decided to give Nell a chance."],
+        answer: 2,
+        explanation: "There were cows on the line and her train had stopped in a field."
+      },
+      {
+        id: "b2_r_p5_e16_q5",
+        text: "How did the audience react to the announcement?",
+        options: [
+          "They were rude to Nell when she appeared.",
+          "They demanded their money back.",
+          "They were disappointed not to see the star.",
+          "They were too noisy to hear it."
+        ],
+        answer: 2,
+        explanation: "The groan was \"the sound of eight hundred people who had paid to see somebody else\"."
+      },
+      {
+        id: "b2_r_p5_e16_q6",
+        text: "Why did the audience's reaction help Nell?",
+        options: [
+          "It made her angry enough to act well.",
+          "She felt that she had nothing left to lose.",
+          "She realised that they felt sorry for her.",
+          "It reminded her of the first line."
+        ],
+        answer: 1,
+        explanation: "They were \"disappointed already\", so \"there was nowhere to go but up\"."
+      }
+    ]
+  },
+  {
+    title: "Can You Learn to Be Lucky?",
+    text_preview: "A psychologist argues that luck is less mysterious than it seems...",
+    reading_text: `<h2>Can You Learn to Be Lucky?</h2>
+<p>My aunt Rosa won a car in a competition, met her husband when she got into the wrong taxi, and once missed a flight that turned out to be full of people with food poisoning. 'I was born lucky,' she used to say, and the whole family agreed. I grew up to be a scientist, which means that I have spent a good part of my career trying to find out whether there is any such thing.</p>
+<p>My colleagues and I began by putting an advertisement in a newspaper. We asked for people who considered themselves to be exceptionally lucky or exceptionally unlucky, and more than four hundred of them replied. The first thing that we did was the obvious one: we asked them to choose lottery numbers. The lucky group did no better than the unlucky one. If luck is a kind of magic, it doesn't work on machines.</p>
+<p>The second experiment was more interesting. We asked each person to walk to a café near our laboratory and buy a coffee. What we didn't tell them was that we had left a banknote on the pavement, right in front of the door, and that the friendly man at the first table was a successful businessman who had been told to talk to anybody who talked to him. The lucky people tended to see the money, and most of them got into conversation. The unlucky ones often stepped straight over the note, bought their coffee and drank it in silence. When we asked both groups about their morning, the first told us that it had been full of good fortune. The second said that nothing had happened.</p>
+<p>It would be easy to conclude that unlucky people are simply unobservant, but I don't think that's fair. Tests showed that they were also considerably more anxious, and anxiety has a powerful effect on what we see. A person who is worried about being late looks at the clock, not at the ground. In other words, they weren't failing to pay attention. They were paying very close attention to something else.</p>
+<p>Can anything be done about it? We asked a group of volunteers to change their behaviour for a month. They had to vary their routine, to speak to one stranger a day, and to write down each night the best thing that had happened. I must admit that I expected very little from the last of these. It sounded to me like something from a cheap calendar. Yet it was this one, more than the others, that people told us they wanted to continue with. By the end of the month, four out of five said that they felt happier and, yes, luckier.</p>
+<p>I should add a word of warning. There are kinds of bad luck that no notebook will cure. Nobody chooses to be born in the middle of a war, or to become seriously ill, and I get angry when I read that such people only needed to 'think positively'. What I'm describing is something smaller: the ordinary, everyday chances that pass all of us in the street, and that some of us stop to pick up.</p>
+<p>As for Aunt Rosa, I finally asked her about that competition. It turned out that she used to enter about thirty every week. She had never mentioned it, because it had never crossed her mind that it was important. 'Well, of course,' she said, when I pointed it out to her. 'You can't expect luck to find you if you don't give it your address.'</p>`,
+    questions: [
+      {
+        id: "b2_r_p5_e17_q1",
+        text: "Why does the writer mention his aunt Rosa in the first paragraph?",
+        options: [
+          "to show that luck runs in families",
+          "to prove that some people are born lucky",
+          "to give an example of somebody who took risks",
+          "to explain what made him curious about luck"
+        ],
+        answer: 3,
+        explanation: "Her stories led him to spend part of his career finding out \"whether there is any such thing\"."
+      },
+      {
+        id: "b2_r_p5_e17_q2",
+        text: "What did the lottery experiment show?",
+        options: [
+          "Feeling lucky had no effect on random results.",
+          "Unlucky people chose their numbers badly.",
+          "The lucky group had been telling lies.",
+          "Machines are more reliable than people."
+        ],
+        answer: 0,
+        explanation: "\"The lucky group did no better than the unlucky one.\""
+      },
+      {
+        id: "b2_r_p5_e17_q3",
+        text: "What was the difference between the two groups in the café experiment?",
+        options: [
+          "how much time they spent there",
+          "what the researchers had told them",
+          "how they responded to the same opportunities",
+          "how many people spoke to them first"
+        ],
+        answer: 2,
+        explanation: "Both had the same money and the same man in front of them, but only the lucky group tended to make use of them."
+      },
+      {
+        id: "b2_r_p5_e17_q4",
+        text: "What does the writer say about unlucky people in the fourth paragraph?",
+        options: [
+          "They are less intelligent than lucky people.",
+          "Their worries direct their attention elsewhere.",
+          "They don't try hard enough to notice things.",
+          "They are usually late for appointments."
+        ],
+        answer: 1,
+        explanation: "\"They were paying very close attention to something else.\""
+      },
+      {
+        id: "b2_r_p5_e17_q5",
+        text: "What surprised the writer about the month-long study?",
+        options: [
+          "the number of people who gave up",
+          "the popularity of an activity he had doubted",
+          "the difficulty of speaking to strangers",
+          "the fact that volunteers changed their routine"
+        ],
+        answer: 1,
+        explanation: "He \"expected very little\" from writing down the best thing of the day, but it was the one that people wanted to continue."
+      },
+      {
+        id: "b2_r_p5_e17_q6",
+        text: "What does Aunt Rosa's final comment suggest?",
+        options: [
+          "Luck comes to those who wait patiently.",
+          "She had always known the secret of her success.",
+          "Competitions are easier to win than people think.",
+          "People have to create opportunities for luck."
+        ],
+        answer: 3,
+        explanation: "She entered about thirty competitions a week: luck can't find you \"if you don't give it your address\"."
+      }
+    ]
   }
 ];

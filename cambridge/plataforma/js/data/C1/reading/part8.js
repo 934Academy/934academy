@@ -267,5 +267,455 @@ export const EXERCISES_C1_READING_P8 = [
       { id: 55, question: "I recommend that young scientists look beyond their own speciality.", answer: "D", explanation: "Professor Osei: 'young researchers should read widely, well beyond their own narrow field'." },
       { id: 56, question: "Independent confirmation was needed before my work was accepted.", answer: "C", explanation: "Dr Moradi: 'It was only when another observatory confirmed the result that people began to take it seriously'." }
     ]
+  },
+  {
+    title: "Text 13 - Learning to Draw",
+    text_preview: "Four adults describe what happened when they started to draw...",
+    texts: [
+      {
+        id: "A",
+        title: "Fiona Marsh",
+        content: "I am a surgeon, and I took up drawing because my hands were bored at weekends. I assumed that I would be good at it. I spend my days making extremely precise movements, after all, and I have a detailed knowledge of what lies beneath the skin. My first portrait looked like a potato with a grudge. What I had to learn was to stop drawing what I knew was there and to draw what I saw, and it was humbling to discover how seldom the two coincide. I have come to believe that it has made me a better doctor. I look at people for longer before I say anything, and I notice the grey tinge or the tremor that they haven't mentioned. I would like to see it on the timetable of every medical school, and I have written to several of them to say so. I am still waiting for a reply. The potatoes, incidentally, are improving."
+      },
+      {
+        id: "B",
+        title: "Joaquín Vidal",
+        content: "After my divorce I found that I could not read. I would get to the bottom of a page without having taken in a word. A friend, who I think was at her wits' end, dragged me to a life-drawing class in a room above a pub. I am an accountant, I hadn't held a pencil for any purpose other than arithmetic since I was twelve, and I sat at the back and hoped that nobody would come near me. Then the model took up her pose, and for three hours I thought of nothing whatsoever except the angle of an elbow. I walked home feeling as though I had slept. I have been every Tuesday since. I have no illusions about my talent, and I throw nearly everything away; I couldn't show you more than half a dozen drawings if you asked me to. My ex-wife bought one, as it happens. She said that it was the first time I had ever looked at anything properly."
+      },
+      {
+        id: "C",
+        title: "Beth Tranter",
+        content: "People tell you that anyone can learn to draw, and I used to nod politely. I had been informed by a teacher when I was seven that I had no gift, and I had carried that sentence around like a certificate for fifty years. When I retired, I decided to put it to the test, as a sort of experiment. I gave myself a hundred days, one drawing a day, and I kept every single one with the date on it, however dreadful. I am a scientist by training, and I wanted data. Laid out along the corridor, they are quite something. For the first forty there is no progress at all, and I would certainly have given up if I hadn't promised my granddaughter. Then, around day forty-three, something happens. The hundredth isn't a masterpiece, but it is unmistakably my kitchen. I tracked down that teacher, meaning to send her a copy, and I learned that she had died. I felt cheated, and then I felt ashamed of myself."
+      },
+      {
+        id: "D",
+        title: "Kwame Asante",
+        content: "I draw on the underground, on my way to a job that I won't bore you with. It began when my phone was stolen, and I needed something to do with my eyes. You have between two and twelve minutes, depending on where your subject gets off, and that has taught me more than any course could have done, not that I could ever have paid for one. You learn to get the important line first. Now and then somebody notices. I had expected people to be angry, but they generally sit up a little straighter. One old man asked to see it, studied it for a while and said, \"Is that how tired I look?\" I didn't know where to put myself. He asked if he could keep it. I post the drawings online these days, and rather to my alarm a gallery has been in touch. I'm in two minds about it. The whole point has always been that nothing depends on it."
+      }
+    ],
+    questions: [
+      {
+        id: 47,
+        question: "was surprised that existing abilities did not transfer to drawing?",
+        answer: "A",
+        explanation: "Fiona Marsh assumed that a surgeon would be good at it, but the first portrait \"looked like a potato with a grudge\"."
+      },
+      {
+        id: 48,
+        question: "found that a time limit improved their technique?",
+        answer: "D",
+        explanation: "Kwame Asante has \"between two and twelve minutes\", and \"that has taught me more than any course could have done\"."
+      },
+      {
+        id: 49,
+        question: "was persuaded by somebody else to take up drawing?",
+        answer: "B",
+        explanation: "A friend \"dragged\" Joaquín Vidal to the class."
+      },
+      {
+        id: 50,
+        question: "set out to disprove an early judgement of their ability?",
+        answer: "C",
+        explanation: "A teacher had said that Beth Tranter had no gift, and she \"decided to put it to the test\"."
+      },
+      {
+        id: 51,
+        question: "has tried to convince others of the professional benefits of drawing?",
+        answer: "A",
+        explanation: "Fiona Marsh has written to several medical schools."
+      },
+      {
+        id: 52,
+        question: "is uncertain about whether to accept an opportunity?",
+        answer: "D",
+        explanation: "A gallery has contacted Kwame Asante, who is \"in two minds about it\"."
+      },
+      {
+        id: 53,
+        question: "does not keep most of their work?",
+        answer: "B",
+        explanation: "Joaquín Vidal throws \"nearly everything away\". Beth Tranter, in contrast, \"kept every single one\"."
+      },
+      {
+        id: 54,
+        question: "persevered in order to keep their word to a relative?",
+        answer: "C",
+        explanation: "Beth Tranter would have given up \"if I hadn't promised my granddaughter\"."
+      },
+      {
+        id: 55,
+        question: "felt awkward about a subject's reaction to a drawing?",
+        answer: "D",
+        explanation: "When the old man asked, \"Is that how tired I look?\", Kwame Asante \"didn't know where to put\" himself."
+      },
+      {
+        id: 56,
+        question: "found that drawing brought relief at a difficult time?",
+        answer: "B",
+        explanation: "After the divorce, Joaquín Vidal \"walked home feeling as though I had slept\"."
+      }
+    ]
+  },
+  {
+    title: "Text 14 - Books That Changed My Mind",
+    text_preview: "Five readers describe a book that made them see something differently...",
+    texts: [
+      {
+        id: "A",
+        title: "Dr Hannah Lowe, vet",
+        content: "I picked it up at an airport because the cover had an octopus on it and my flight was delayed. I have worked with animals all my life, and I had never given much thought to what goes on inside their heads, because it had been drilled into us as students that the question wasn't scientific. By the time we landed, I had stopped ordering seafood. The author isn't sentimental; if anything, she is a little dry, and the chapters on brain structure are heavy going even for somebody with my training. But there is a moment when an octopus, having been handed a piece of stale food by a researcher, waits until it has her full attention and then slowly pushes the food down the drain. I have thought about that gesture nearly every day since. I ask different questions in the surgery now. Whether my patients appreciate it, I couldn't say."
+      },
+      {
+        id: "B",
+        title: "Tomasz Wrona, bus driver",
+        content: "My daughter was reading it for school, and she left it in the kitchen. It is about how cities are designed, and I expected to be bored to tears. I drive through one for eight hours a day, so I thought that I knew it as well as anybody. It turns out that the bench at my last stop has an arm in the middle so that nobody can lie down on it. It turns out that there are bridges that were built too low for buses, and that somebody may have had a reason. I went out the next morning and I felt as if I had been given new glasses. The writer gets one or two things wrong about traffic lights, and I wrote to tell him so, and he sent me a very decent letter back. My daughter got a B. I told her that she should have interviewed me."
+      },
+      {
+        id: "C",
+        title: "Marguerite Hill, retired judge",
+        content: "I sent people to prison for twenty-six years, and I did it with a clear conscience. A former colleague gave me this memoir as a leaving present, and I confess that I put it on a high shelf, since I suspected that I was being got at. It was written by a man who had served eleven years. He does not claim that he was innocent, and he does not ask to be forgiven. He describes the noise. I had visited a great many prisons, on official days, when things had been made ready for me, and I had never once been told about the noise. I do not say that I would have passed different sentences. The law is the law. But I would have known what it was that I was handing out, and I believe that I ought to have done. I now go twice a month to teach a reading group, and that book is the first one that we do."
+      },
+      {
+        id: "D",
+        title: "Sunil Rao, chef",
+        content: "Everybody I admired had read it, and I kept saying that I had too. In the end, I was so afraid of being found out that I bought a copy and read it in the storeroom. It is a history of salt. That is all it is, four hundred pages of it, and I can't remember when I last enjoyed myself so much. Wars have been fought over the stuff. I had been throwing it into pans for fifteen years without so much as a thank you. It hasn't changed the way that I cook, and I don't think that the author would claim that it should. What it did was to give me an appetite for reading, which I had lost at school, where books were something that you were tested on. I have got through about thirty since then. My staff are sick of hearing about them."
+      },
+      {
+        id: "E",
+        title: "Elin Berg, engineer",
+        content: "I read it in order to disagree with it. A friend had told me that it proved that technology was making us all miserable, and since I design the things that he was complaining about, I sat down with a red pen. My copy is a mess. There are whole pages of figures in it that don't show what the author thinks they show. But around the middle, he describes watching a family at a restaurant, the parents each on their phones and a little girl holding up a drawing, and holding it up, and then putting it down again. There is no argument in that passage, and there isn't a single statistic. I put my pen down. I still think that most of the book is nonsense. I also went into work on Monday and suggested that we remove a feature that I had spent two years on."
+      }
+    ],
+    questions: [
+      {
+        id: 47,
+        question: "learned something about a place that they had believed they knew well?",
+        answer: "B",
+        explanation: "Tomasz Wrona thought that he knew the city, but felt as if he \"had been given new glasses\"."
+      },
+      {
+        id: 48,
+        question: "read the book because they were embarrassed at not having done so?",
+        answer: "D",
+        explanation: "Sunil Rao had pretended to have read it, and was \"afraid of being found out\"."
+      },
+      {
+        id: 49,
+        question: "was suspicious of the motives of the person who gave them the book?",
+        answer: "C",
+        explanation: "Marguerite Hill \"suspected that I was being got at\"."
+      },
+      {
+        id: 50,
+        question: "was affected by one part of a book that they otherwise found unconvincing?",
+        answer: "E",
+        explanation: "Elin Berg thinks that most of it \"is nonsense\", but was moved by the scene in the restaurant."
+      },
+      {
+        id: 51,
+        question: "had been taught to disregard the issue that the book deals with?",
+        answer: "A",
+        explanation: "Hannah Lowe was taught as a student that asking what animals think \"wasn't scientific\"."
+      },
+      {
+        id: 52,
+        question: "rediscovered a pleasure that they had been put off when young?",
+        answer: "D",
+        explanation: "The book gave Sunil Rao back \"an appetite for reading\", which had been lost at school."
+      },
+      {
+        id: 53,
+        question: "contacted the author about some errors?",
+        answer: "B",
+        explanation: "Tomasz Wrona wrote to the author about traffic lights and received a letter back."
+      },
+      {
+        id: 54,
+        question: "regrets having lacked certain information in their professional life?",
+        answer: "C",
+        explanation: "Marguerite Hill \"would have known what it was that I was handing out, and I believe that I ought to have done\"."
+      },
+      {
+        id: 55,
+        question: "found part of the book hard to follow despite being an expert?",
+        answer: "A",
+        explanation: "The chapters on brain structure are \"heavy going even for somebody with my training\"."
+      },
+      {
+        id: 56,
+        question: "tried to undo some of their own work after reading the book?",
+        answer: "E",
+        explanation: "Elin Berg suggested removing a feature that had taken two years."
+      }
+    ]
+  },
+  {
+    title: "Text 15 - Living Next to Nature",
+    text_preview: "Four people describe sharing their surroundings with wild animals...",
+    texts: [
+      {
+        id: "A",
+        title: "Anand, tea grower",
+        content: "There are elephants on our land about forty nights a year. As a boy, I was taught to frighten them off with drums and fire, and I was good at it. Then, one night, my cousin was killed. It wasn't the elephant's fault; she had a calf with her, and he had got between them. After that some of us began to ask whether there might be a better way. We found that elephants cannot abide bees. So we have hung hives along the edge of the plantation, one every ten metres, joined by a wire. When an elephant walks into the wire, the bees come out, and the elephant remembers that she has an appointment elsewhere. Nobody has been hurt for six years. As a bonus, we sell the honey, which last year brought in nearly as much as the tea. My father thinks that it is all quite mad. He still keeps his drum under the bed."
+      },
+      {
+        id: "B",
+        title: "Greta, city councillor",
+        content: "I was elected on a promise to get rid of the wild boar. They dig up the football pitches, they overturn the bins, and they had chased a constituent of mine up a slide in a playground. I had posters printed. Once I was in office, I did what I should have done beforehand, and talked to someone who studied them. She showed me, on a map, how each new road that we had approved had cut off another piece of the forest. They hadn't invaded the city. We had built it on top of them, one planning meeting at a time, and I had voted in favour of three of those roads myself. I stood up in the chamber and said that I had been wrong. It cost me a great many votes. We have locked the bins and reopened two of the old corridors, and complaints are down by a half. I didn't win the next election, but I sleep well."
+      },
+      {
+        id: "C",
+        title: "Rory, lighthouse volunteer",
+        content: "I share a small island with nine thousand pairs of puffins and one other volunteer, for five months of the year. Everybody who sees my photographs tells me how lucky I am, and I am, but the photographs don't smell. They don't show you a gale in June, either, or what it is like to run out of coffee with ten days to go before the boat. We count them: that is what we are there for. You lie on your stomach in the wet grass and put your arm down a burrow, up to the shoulder, and something bites you, and you write down \"one\". The numbers have dropped by a third since I started. I had a whole theory about the fish, and I was very attached to it, and last summer our own data proved it wrong. So now we don't know. I find that harder to live with than the smell. I will be back in April, all the same."
+      },
+      {
+        id: "D",
+        title: "Mei-Ling, school caretaker",
+        content: "A pair of falcons nested on the roof of our science block, and for a while I was the only person who knew. I kept it to myself, because I know what children are like. It was a boy called Jun who found out, the sort of boy who is always being sent out of lessons, and he found out because he was somewhere he shouldn't have been. I made a bargain with him. He could come up with me at lunchtime, if he stayed out of trouble in the morning. He didn't miss a day. He taught himself to draw them, and he knew more about falcons by the summer than anyone on the staff. We put a camera up there the following year, and now the whole school watches. It has even been on the news. I'm glad about it, on the whole. But I sometimes miss the days when there were just three of us who knew, or five if you count the birds."
+      }
+    ],
+    questions: [
+      {
+        id: 47,
+        question: "admits to having contributed to a problem?",
+        answer: "B",
+        explanation: "Greta had voted in favour of three of the roads that cut off the forest."
+      },
+      {
+        id: 48,
+        question: "has mixed feelings about something becoming widely known?",
+        answer: "D",
+        explanation: "Mei-Ling is glad \"on the whole\", but misses the days when few people knew."
+      },
+      {
+        id: 49,
+        question: "had to abandon an explanation that they had believed in?",
+        answer: "C",
+        explanation: "Rory had \"a whole theory about the fish\", and the data \"proved it wrong\"."
+      },
+      {
+        id: 50,
+        question: "mentions an unexpected financial benefit?",
+        answer: "A",
+        explanation: "The honey brought Anand \"nearly as much as the tea\"."
+      },
+      {
+        id: 51,
+        question: "points out that other people have a romantic idea of their situation?",
+        answer: "C",
+        explanation: "People say that Rory is lucky, \"but the photographs don't smell\"."
+      },
+      {
+        id: 52,
+        question: "suffered a professional setback for being honest?",
+        answer: "B",
+        explanation: "Greta admitted to having been wrong. \"It cost me a great many votes\" and the next election."
+      },
+      {
+        id: 53,
+        question: "describes how an animal had a positive influence on a person's behaviour?",
+        answer: "D",
+        explanation: "Jun stayed out of trouble in order to be allowed to see the falcons."
+      },
+      {
+        id: 54,
+        question: "refers to a relative who is unconvinced by a new method?",
+        answer: "A",
+        explanation: "Anand's father \"thinks that it is all quite mad\" and still keeps his drum."
+      },
+      {
+        id: 55,
+        question: "regrets not having sought expert advice sooner?",
+        answer: "B",
+        explanation: "Greta says, \"I did what I should have done beforehand, and talked to someone who studied them.\""
+      },
+      {
+        id: 56,
+        question: "changed their approach as the result of a tragedy?",
+        answer: "A",
+        explanation: "After a cousin was killed, Anand and others \"began to ask whether there might be a better way\"."
+      }
+    ]
+  },
+  {
+    title: "Text 16 - The Family Business",
+    text_preview: "Four people talk about whether to follow their parents into the family business...",
+    texts: [
+      {
+        id: "A",
+        title: "Isabella, bell-maker",
+        content: "There has been a bell foundry in our family since 1610, and I grew up in the knowledge that I would be the one to close it. I am an only child, and it was taken for granted that a girl would not be interested. Nobody was unkind about it. They simply talked over my head. When I was sixteen, an order came in from Japan, my father had broken his wrist, and there was no one else. I have never been so hot or so happy. The first bell that I cast had a flaw in it, and my father, who doesn't waste words, had it hung in the kitchen, where it calls us to dinner to this day. I run the place now. We have had to diversify, and a good third of what we make goes to people who want to meditate, which would have astonished my great-grandfather. I have two sons. One of them wants to be a dentist, and I tell everyone how pleased I am."
+      },
+      {
+        id: "B",
+        title: "Oliver, former undertaker",
+        content: "My father, my uncle and my grandfather were all undertakers, and until I went to school I thought that everybody ate their breakfast next to a coffin. I went into the business at eighteen without giving it a moment's thought, and for twelve years I was, though I say it myself, very good at it. I have a face that people find comforting. What I could not do was leave it behind at six o'clock. My father had a way of taking off his black coat and becoming a different man, and I never found out how it was done. In the end he was the one who brought it up. He said that he had been watching me, and that he would sooner lose a partner than a son. I make wedding cakes these days. People laugh, and I let them, but it is much the same work. You are looking after people on a day that they will always remember."
+      },
+      {
+        id: "C",
+        title: "Nadia, restaurant owner",
+        content: "I would have done anything to get away from my parents' restaurant. I did my homework next to the dishwasher, and my hair smelled of onions until I was twenty-two. I studied law, largely because it involved sitting down. I was doing well at it, too, when my mother had a fall, and I came back to help out for a fortnight. I had never seen the place as an adult. I noticed the accounts, which were a disaster, and I noticed that there was a table of old men who had been coming every Thursday since before I was born, and that one of the chairs was now kept empty. I rewrote the menu, over my mother's dead body, as she put it, and I put the prices up. We had the most tremendous rows. She has a stool by the door now, and tells customers that all the changes were her idea. I have given up correcting her."
+      },
+      {
+        id: "D",
+        title: "Declan, clock restorer",
+        content: "I have to be careful about how I put this, since my brother will be reading it. Our father left the workshop to both of us, on the assumption, I suppose, that we would see it as a gift. We had not shared so much as a sandwich since 1998. He is a wonderful craftsman and has no idea of time, which is quite a drawback in our line of work. I am the reverse. For the first year we communicated by means of notes. I would find one inside a clock, under a spring: \"You have put this back wrong.\" I would leave another in reply. I kept them, and there are over three hundred. Somewhere around the two-hundredth they start to be funny. I wouldn't say that we are close, even now. But a museum came along recently and offered us a very handsome sum for the whole workshop, and we said no at exactly the same moment, and then we didn't know where to look."
+      }
+    ],
+    questions: [
+      {
+        id: 47,
+        question: "was not expected to take over the business?",
+        answer: "A",
+        explanation: "In Isabella's family it \"was taken for granted that a girl would not be interested\"."
+      },
+      {
+        id: 48,
+        question: "was encouraged to leave by a parent?",
+        answer: "B",
+        explanation: "Oliver's father said that \"he would sooner lose a partner than a son\"."
+      },
+      {
+        id: 49,
+        question: "only intended to be involved for a short time?",
+        answer: "C",
+        explanation: "Nadia \"came back to help out for a fortnight\"."
+      },
+      {
+        id: 50,
+        question: "suggests that they are hiding their disappointment?",
+        answer: "A",
+        explanation: "One of Isabella's sons wants to be a dentist: \"I tell everyone how pleased I am.\""
+      },
+      {
+        id: 51,
+        question: "found that working together gradually improved a relationship?",
+        answer: "D",
+        explanation: "Declan's notes to and from his brother \"start to be funny\" after a while."
+      },
+      {
+        id: 52,
+        question: "sees a similarity between two very different jobs?",
+        answer: "B",
+        explanation: "Oliver says that making wedding cakes \"is much the same work\" as being an undertaker."
+      },
+      {
+        id: 53,
+        question: "allows somebody else to take the credit for their achievements?",
+        answer: "C",
+        explanation: "Nadia's mother tells customers that the changes were her idea, and Nadia has \"given up correcting her\"."
+      },
+      {
+        id: 54,
+        question: "mentions a mistake that has been preserved?",
+        answer: "A",
+        explanation: "The first bell that Isabella cast had a flaw, and it was hung in the kitchen."
+      },
+      {
+        id: 55,
+        question: "was unable to separate their work from their private life?",
+        answer: "B",
+        explanation: "What Oliver could not do \"was leave it behind at six o'clock\"."
+      },
+      {
+        id: 56,
+        question: "turned down an offer to sell the business?",
+        answer: "D",
+        explanation: "A museum offered Declan and his brother \"a very handsome sum\", and they said no."
+      }
+    ]
+  },
+  {
+    title: "Text 17 - The Best Mistake I Ever Made",
+    text_preview: "Five people describe an error that turned out well...",
+    texts: [
+      {
+        id: "A",
+        title: "Lucia, translator",
+        content: "I had been translating instruction manuals for eight years, and I was very tired, and I sent the wrong file. Instead of forty pages about a dishwasher, the client received the first three chapters of a novel that I had been translating at night, for no one, because I loved it. I spent the weekend composing apologies. On Monday the telephone rang. The man in charge of dishwashers at the company was married to a publisher. He had read it on the train, missed his stop, and handed it to his wife when he finally got home. I would never have had the nerve to send it to anyone, and I had told nobody that it existed. It came out two years later. I still do the manuals, as a matter of fact. They pay better, and I have grown fond of them. But I check the attachment three times before I press the button, which is probably a pity."
+      },
+      {
+        id: "B",
+        title: "Gordon, architect",
+        content: "We had measured a wall from the wrong side. It sounds trivial, but by the time that anyone noticed, the concrete had been poured, and there was a gap a metre and a half wide running the whole length of the school. I thought that my career was over. The builders wanted to fill it in, and that would have been the cheapest solution. Then the head teacher, who had come to shout at me, walked into the gap, stood there for a bit and said that it was the only quiet place on the site. We put in a glass roof and a long bench. It has won a prize, and I had to sit through a speech in which I was praised for my \"bold use of narrow space\". I ought to have owned up there and then. I have told the truth to every class of students that I have taught since, however, and it is the only lecture of mine that they ever remember."
+      },
+      {
+        id: "C",
+        title: "Yasmin, astronomer",
+        content: "What I took for a fault in the equipment turned up on a Tuesday, a tiny dip in the light from a star that nobody cared about. I cleaned the data. It came back. I cleaned it again, and I complained to the technicians, who took the instrument apart and were quite short with me when they could find nothing wrong. For three weeks I tried to get rid of it. It was a student, on her second day, who asked what I would conclude if the machine was working. I had honestly never considered it. It was a planet, and rather an odd one. Her name comes before mine on the article, and it should. I have thought a good deal about those three weeks. We are trained to doubt our results, and quite rightly, but nobody had ever warned me that I might also need to doubt my doubts."
+      },
+      {
+        id: "D",
+        title: "Pavel, baker",
+        content: "I put salt in the caramel. Not a pinch, I mean a whole cup, because my wife had moved the jars. It was four in the morning, the delivery was due at six, and there was no time to start again. I wrote \"sea salt caramel\" on the label, as though I had meant it, and I prayed. That was in 1994, before you could buy it on every street corner, and I sometimes lie awake thinking about that. By noon we had sold out, and there was a queue the next day. My wife maintains that it was her discovery, given that she had moved the jar, and I can't fault her logic. I never thought of protecting the recipe. A friend of mine who is a lawyer still brings it up at parties. Somebody made millions out of it, but it wasn't me. We have a nice shop, though, and we are still speaking to each other."
+      },
+      {
+        id: "E",
+        title: "Ruth, history teacher",
+        content: "I got on the wrong coach. I was supposed to be taking twenty-eight teenagers to a castle, and it was only when we had been going for an hour that the driver mentioned the mine. The school that had booked the mine was, I later learned, at the castle, and having a very dull time. There was nothing to be done. I knew nothing whatever about mining, I had prepared a quiz about knights, and I had to tell my class that, for once, I would be finding out along with them. A man of eighty took us down. He had started work there at fourteen, the same age as they were. I have never known them ask such questions. I had always believed that a teacher's job was to have the answers ready. I still prepare my lessons, but now I leave a hole in the middle of each one, on purpose, and we see what falls into it."
+      }
+    ],
+    questions: [
+      {
+        id: 47,
+        question: "admits to having once accepted praise that was not deserved?",
+        answer: "B",
+        explanation: "Gordon was praised for the \"bold use of narrow space\" and admits, \"I ought to have owned up there and then.\""
+      },
+      {
+        id: 48,
+        question: "owes their success to a question asked by somebody less experienced?",
+        answer: "C",
+        explanation: "A student, \"on her second day\", asked Yasmin what it would mean if the machine was working."
+      },
+      {
+        id: 49,
+        question: "failed to take full financial advantage of the mistake?",
+        answer: "D",
+        explanation: "Pavel never protected the recipe: \"Somebody made millions out of it, but it wasn't me.\""
+      },
+      {
+        id: 50,
+        question: "had been keeping a project secret?",
+        answer: "A",
+        explanation: "Lucia \"had told nobody that it existed\"."
+      },
+      {
+        id: 51,
+        question: "has deliberately introduced an element of uncertainty into their work?",
+        answer: "E",
+        explanation: "Ruth leaves \"a hole in the middle\" of each lesson, \"on purpose\"."
+      },
+      {
+        id: 52,
+        question: "continues to do the job that they had before the mistake, for practical reasons?",
+        answer: "A",
+        explanation: "Lucia still translates manuals: \"They pay better.\""
+      },
+      {
+        id: 53,
+        question: "pretended that the mistake had been intentional?",
+        answer: "D",
+        explanation: "Pavel wrote \"sea salt caramel\" on the label, \"as though I had meant it\"."
+      },
+      {
+        id: 54,
+        question: "annoyed colleagues by insisting that something was wrong?",
+        answer: "C",
+        explanation: "The technicians \"were quite short\" with Yasmin when they found nothing wrong."
+      },
+      {
+        id: 55,
+        question: "received an unexpected suggestion from someone who had come to complain?",
+        answer: "B",
+        explanation: "The head teacher \"had come to shout\" at Gordon, and then said that the gap was the only quiet place."
+      },
+      {
+        id: 56,
+        question: "had to admit to a group that they lacked knowledge?",
+        answer: "E",
+        explanation: "Ruth had to tell the class that \"I would be finding out along with them\"."
+      }
+    ]
   }
 ];

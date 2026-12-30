@@ -294,5 +294,296 @@ export const EXERCISES_A2_LISTENING_P3 = [
       ["G", "Chloe", "Great! And if you want, you can buy one of their sports bags for ten pounds. Shall we go together on Friday?"],
       ["B", "Ryan", "Good idea!"]
     ]
+  },
+  {
+    title: "A new bike",
+    text_preview: "You will hear Holly talking to her friend Max about buying a bike",
+    audio: "js/data/A2/listening/audio/p3_6.mp3",
+    first_question: 11,
+    questions: [
+      {
+        id: "a2_l_p3_e6_q11",
+        context: "You will hear Holly talking to her friend Max about buying a bike.",
+        question: "Why does Holly need a new bike?",
+        options: ["Someone took her old one.", "Hers is too small now.", "Hers is broken."],
+        answer: 1,
+        explanation: "Her old bike still works, but she has grown and it is too small."
+      },
+      {
+        id: "a2_l_p3_e6_q12",
+        question: "Where will Holly buy the bike?",
+        options: ["in a shop", "on the internet", "from a neighbour"],
+        answer: 2,
+        explanation: "The bikes in the shop cost too much. Her neighbour is selling one."
+      },
+      {
+        id: "a2_l_p3_e6_q13",
+        question: "What colour is the bike?",
+        options: ["black", "red", "green"],
+        answer: 2,
+        explanation: "It was red, but the neighbour painted it green."
+      },
+      {
+        id: "a2_l_p3_e6_q14",
+        question: "How much will Holly pay?",
+        options: ["£80", "£60", "£100"],
+        answer: 1,
+        explanation: "The neighbour wanted eighty pounds, but he will take sixty."
+      },
+      {
+        id: "a2_l_p3_e6_q15",
+        question: "What will Max give Holly?",
+        options: ["a light", "a helmet", "a lock"],
+        answer: 0,
+        explanation: "She has a helmet and will buy a lock. Max will give her a light."
+      }
+    ],
+    script: [
+      ["B", "Max", "Hi, Holly. Why are you looking at bikes? Did somebody take yours?"],
+      ["G", "Holly", "No, it's at home, and it still works. But I've had it since I was ten, Max! I'm too tall for it now."],
+      ["B", "Max", "There are some great bikes in the shop near the station."],
+      ["G", "Holly", "I know, but they're so expensive. My neighbour is selling his, so I'm going to buy that one. I don't want to get one on the internet, because you can't try it first."],
+      ["B", "Max", "Is it a good one?"],
+      ["G", "Holly", "Yes! It was red, but he painted it green. I'm happy about that, because I don't like red. I wanted a black one, but green is fine."],
+      ["B", "Max", "And how much does he want for it?"],
+      ["G", "Holly", "He asked for eighty pounds, but I've only got sixty. My mum talked to him, and he said that sixty is OK. A new one costs more than a hundred!"],
+      ["B", "Max", "That's great. You'll need a helmet, too."],
+      ["G", "Holly", "I've already got one. I have to buy a lock tomorrow."],
+      ["B", "Max", "Well, I've got two lights for my bike and I only need one. You can have the other one."],
+      ["G", "Holly", "Thanks, Max! Let's go for a ride on Saturday."]
+    ]
+  },
+  {
+    title: "A weekend in the city",
+    text_preview: "You will hear Ben telling his friend Lucy about a weekend in the city",
+    audio: "js/data/A2/listening/audio/p3_7.mp3",
+    first_question: 11,
+    questions: [
+      {
+        id: "a2_l_p3_e7_q11",
+        context: "You will hear Ben telling his friend Lucy about a weekend in the city.",
+        question: "Who did Ben go with?",
+        options: ["his aunt", "his parents", "his brother"],
+        answer: 0,
+        explanation: "His parents were working and his brother was ill, so he went with his aunt."
+      },
+      {
+        id: "a2_l_p3_e7_q12",
+        question: "Where did they stay?",
+        options: ["in a hotel", "at a friend's house", "in a flat"],
+        answer: 2,
+        explanation: "The hotels were full, so they stayed in a small flat."
+      },
+      {
+        id: "a2_l_p3_e7_q13",
+        question: "What did Ben like best?",
+        options: ["the boat trip", "the tall building", "the shops"],
+        answer: 0,
+        explanation: "The view was good, but the best thing was the boat trip at night."
+      },
+      {
+        id: "a2_l_p3_e7_q14",
+        question: "What did Ben buy?",
+        options: ["a cap", "a book", "a T-shirt"],
+        answer: 2,
+        explanation: "He bought a T-shirt. The cap was too expensive and the book was for his brother."
+      },
+      {
+        id: "a2_l_p3_e7_q15",
+        question: "What was the problem on Sunday?",
+        options: ["It rained all day.", "They missed their train.", "Ben lost his phone."],
+        answer: 1,
+        explanation: "They got to the station late and the train had left."
+      }
+    ],
+    script: [
+      ["G", "Lucy", "Hi, Ben! How was your weekend in the city? Did you go with your parents?"],
+      ["B", "Ben", "No, they had to work. And my brother was ill, so I went with my aunt. She knows the city really well."],
+      ["G", "Lucy", "Did you stay at a nice hotel?"],
+      ["B", "Ben", "We wanted to, but they were all full. We stayed in a very small flat in the centre. I slept on the sofa!"],
+      ["G", "Lucy", "What did you do there?"],
+      ["B", "Ben", "On Saturday we went to the top of the tallest building. The view was good, but there were too many people. Then in the evening we went on a boat, and all the lights were on. That was the best thing."],
+      ["G", "Lucy", "Did you go shopping?"],
+      ["B", "Ben", "Yes. My aunt bought a book for my brother. I saw a cool cap, but it cost thirty pounds, so I got a T-shirt instead. Look, I'm wearing it now!"],
+      ["G", "Lucy", "Very nice! And was the weather good? It rained here on Sunday."],
+      ["B", "Ben", "It was sunny all weekend. But we had a problem on Sunday. We were having lunch, and we got to the station late. The train had left!"],
+      ["G", "Lucy", "Oh no! What did you do?"],
+      ["B", "Ben", "We waited three hours for the next one. I played games on my phone."]
+    ]
+  },
+  {
+    title: "The school magazine",
+    text_preview: "You will hear Grace talking to a teacher, Mr Lee, about the school magazine",
+    audio: "js/data/A2/listening/audio/p3_8.mp3",
+    first_question: 11,
+    questions: [
+      {
+        id: "a2_l_p3_e8_q11",
+        context: "You will hear Grace talking to a teacher, Mr Lee, about the school magazine.",
+        question: "What does Mr Lee want Grace to do?",
+        options: ["take some photos", "draw a picture", "write about a person"],
+        answer: 2,
+        explanation: "Emma takes the photos and Ali draws the pictures. He wants Grace to write about a person."
+      },
+      {
+        id: "a2_l_p3_e8_q12",
+        question: "Who will Grace write about?",
+        options: ["the new teacher", "the school cook", "a famous student"],
+        answer: 1,
+        explanation: "Someone is already writing about the new teacher. Grace chooses Mrs Bell, the cook."
+      },
+      {
+        id: "a2_l_p3_e8_q13",
+        question: "How many words must Grace write?",
+        options: ["300", "200", "500"],
+        answer: 1,
+        explanation: "Three hundred is too long for the page, so it must be two hundred."
+      },
+      {
+        id: "a2_l_p3_e8_q14",
+        question: "When does Mr Lee need the work?",
+        options: ["on Tuesday", "on Friday", "on Thursday"],
+        answer: 2,
+        explanation: "Friday is when the magazine comes out. He needs it on Thursday."
+      },
+      {
+        id: "a2_l_p3_e8_q15",
+        question: "How does Grace feel about it?",
+        options: ["excited", "worried", "bored"],
+        answer: 0,
+        explanation: "She was worried at first, but now she is excited and wants to start."
+      }
+    ],
+    script: [
+      ["M", "Mr Lee", "Hello, Grace. Have you got a minute? I need your help with the school magazine."],
+      ["G", "Grace", "Of course, Mr Lee. Do you want me to take photos?"],
+      ["M", "Mr Lee", "No, Emma's doing that, and Ali is drawing the pictures. I'd like you to write something about a person in our school."],
+      ["G", "Grace", "OK. Can I write about the new teacher, Miss Park?"],
+      ["M", "Mr Lee", "Somebody is already doing that. What about a student?"],
+      ["G", "Grace", "Hmm. I know! I'll write about Mrs Bell, the school cook. She worked on a ship before she came here."],
+      ["M", "Mr Lee", "Really? I didn't know that! That's perfect."],
+      ["G", "Grace", "How long should it be? Three hundred words?"],
+      ["M", "Mr Lee", "That's a bit long. We only have one page. Two hundred will be fine. For the sports page we need five hundred, but Tom's doing that."],
+      ["G", "Grace", "And when do you want it?"],
+      ["M", "Mr Lee", "The magazine comes out on Friday, so please give it to me on Thursday morning. You can talk to Mrs Bell on Tuesday, when she isn't busy."],
+      ["G", "Grace", "Great. You know, I've never written for a magazine. I was worried when you asked me, but now I can't wait to start! It's going to be fun."]
+    ]
+  },
+  {
+    title: "Moving house",
+    text_preview: "You will hear Adam talking to his grandmother about his new house",
+    audio: "js/data/A2/listening/audio/p3_9.mp3",
+    first_question: 11,
+    questions: [
+      {
+        id: "a2_l_p3_e9_q11",
+        context: "You will hear Adam talking to his grandmother about his new house.",
+        question: "What does Adam like most about the new house?",
+        options: ["his bedroom", "the kitchen", "the garden"],
+        answer: 2,
+        explanation: "His bedroom is bigger, but the garden is the best thing because he can play football there."
+      },
+      {
+        id: "a2_l_p3_e9_q12",
+        question: "What is near the new house?",
+        options: ["a cinema", "a park", "a supermarket"],
+        answer: 1,
+        explanation: "The cinema and the supermarket are far away, but there is a park at the end of the street."
+      },
+      {
+        id: "a2_l_p3_e9_q13",
+        question: "How does Adam get to school now?",
+        options: ["by bus", "on foot", "by car"],
+        answer: 0,
+        explanation: "It is too far to walk and his dad needs the car, so he gets the bus."
+      },
+      {
+        id: "a2_l_p3_e9_q14",
+        question: "Who has Adam met in his new street?",
+        options: ["twin girls", "a boy with a dog", "an old man"],
+        answer: 1,
+        explanation: "He met a boy called Joe when he was walking his dog."
+      },
+      {
+        id: "a2_l_p3_e9_q15",
+        question: "What will Adam's grandmother bring on Sunday?",
+        options: ["a cake", "a lamp", "some plants"],
+        answer: 2,
+        explanation: "His mum is making a cake. His grandmother will bring plants for the garden."
+      }
+    ],
+    script: [
+      ["W", "Grandma", "Hello, Adam! Tell me about your new house. Do you like it?"],
+      ["B", "Adam", "I love it, Grandma! My bedroom is bigger than my old one, and there's a new kitchen. But the best thing is the garden. I can play football there every day!"],
+      ["W", "Grandma", "That's wonderful. Is it near the shops?"],
+      ["B", "Adam", "Not really. The supermarket is quite far, and there isn't a cinema. But there's a lovely park at the end of our street."],
+      ["W", "Grandma", "And what about school? Can you still walk there?"],
+      ["B", "Adam", "No, it's too far now, and Dad needs the car for work. So I get the bus. It stops outside our door."],
+      ["W", "Grandma", "Have you met any of the neighbours yet?"],
+      ["B", "Adam", "Yes, a boy called Joe. He was walking his dog and he said hello. He's really nice. Mum says there's an old man next door, but I haven't seen him."],
+      ["W", "Grandma", "Good! Now, your mum has invited me for lunch on Sunday. What can I bring? A cake?"],
+      ["B", "Adam", "Mum's already making one. And we don't need any more lamps. Dad has bought three!"],
+      ["W", "Grandma", "Well, I've got too many plants. Would you like some for your garden?"],
+      ["B", "Adam", "Yes, please, Grandma! I'll help you to carry them."]
+    ]
+  },
+  {
+    title: "Learning to cook",
+    text_preview: "You will hear Ruby talking to her friend Tom about a cooking class",
+    audio: "js/data/A2/listening/audio/p3_10.mp3",
+    first_question: 11,
+    questions: [
+      {
+        id: "a2_l_p3_e10_q11",
+        context: "You will hear Ruby talking to her friend Tom about a cooking class.",
+        question: "Why did Ruby start the class?",
+        options: ["Her friend was going.", "She wanted to help at home.", "She wants to be a cook."],
+        answer: 1,
+        explanation: "Her mum works late, so Ruby wants to make dinner sometimes."
+      },
+      {
+        id: "a2_l_p3_e10_q12",
+        question: "When is the class?",
+        options: ["on Friday evenings", "on Wednesday afternoons", "on Saturday mornings"],
+        answer: 2,
+        explanation: "It was on Friday evenings, but they changed it to Saturday mornings."
+      },
+      {
+        id: "a2_l_p3_e10_q13",
+        question: "What did Ruby cook last week?",
+        options: ["soup", "fish", "bread"],
+        answer: 0,
+        explanation: "They made soup last week. They are making fish this week."
+      },
+      {
+        id: "a2_l_p3_e10_q14",
+        question: "What does Ruby say about the teacher?",
+        options: ["He is funny.", "He is strict.", "He is famous."],
+        answer: 0,
+        explanation: "Tom thinks that cooks are always strict, but Ruby says he tells jokes all the time."
+      },
+      {
+        id: "a2_l_p3_e10_q15",
+        question: "What must Tom bring to the class?",
+        options: ["a knife", "an apron", "some food"],
+        answer: 1,
+        explanation: "The school has the knives and the food. He only needs an apron."
+      }
+    ],
+    script: [
+      ["B", "Tom", "Something smells good, Ruby! Did you make that?"],
+      ["G", "Ruby", "Yes! I'm going to a cooking class. Do you want to try some?"],
+      ["B", "Tom", "Thanks! Mmm, it's great. Do you want to be a cook?"],
+      ["G", "Ruby", "No, I want to be a vet! But my mum works late, and I want to make dinner sometimes. She's always tired when she gets home."],
+      ["B", "Tom", "That's nice of you. Is the class after school?"],
+      ["G", "Ruby", "It was on Friday evenings, but a lot of people couldn't come. So now it's on Saturday mornings. I have football on Wednesdays, so Saturday is better for me."],
+      ["B", "Tom", "And is this fish soup?"],
+      ["G", "Ruby", "No, it's vegetable soup. We made it last week. We're going to cook fish this week, and then we'll learn to make bread."],
+      ["B", "Tom", "What's the teacher like? Cooks on television are always so strict!"],
+      ["G", "Ruby", "Not Mr Rossi! He tells us jokes all the time. We laugh a lot, and we learn a lot too."],
+      ["B", "Tom", "Can I come with you this Saturday?"],
+      ["G", "Ruby", "Sure! There are two free places. The school has all the food and the knives. You just need to bring an apron, because it can get very dirty!"],
+      ["B", "Tom", "I'll borrow my dad's."]
+    ]
   }
 ];

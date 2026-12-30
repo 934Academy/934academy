@@ -1,4 +1,6 @@
 import { saveResult } from '../auth.js';
+import { audioscript } from './audioscript.js';
+import { clean } from './clean.js';
 
 let exercise = null;
 let answers = {};
@@ -43,7 +45,7 @@ function renderExercise(exercises) {
         ${exercise.questions.map((q, i) => `
           <li style="margin-bottom: 1.25rem;">
             <strong>${i + 7}.</strong> ${q.pre} 
-            <input type="text" id="q_${q.id}" value="${answers[q.id] || ''}" style="width: 150px; padding: 4px 8px; border: 2px solid var(--color-primary); border-radius: 4px; background: var(--color-background); color: var(--color-text); font-weight: bold; text-align: center;">
+            <input type="text" id="q_${q.id}" value="${(answers[q.id] || '').replace(/"/g, '&quot;')}" style="width: 150px; padding: 4px 8px; border: 2px solid var(--color-primary); border-radius: 4px; background: var(--color-background); color: var(--color-text); font-weight: bold; text-align: center;">
             ${q.post}
           </li>
         `).join('')}
@@ -56,17 +58,18 @@ function renderExercise(exercises) {
 
   document.getElementById('btn-sel').addEventListener('click', () => renderSelector(exercises));
   document.getElementById('btn-check').addEventListener('click', () => {
-    exercise.questions.forEach(q => { answers[q.id] = document.getElementById(`q_${q.id}`).value.trim().toLowerCase().replace(/\s+/g, ' '); });
+    exercise.questions.forEach(q => { answers[q.id] = document.getElementById(`q_${q.id}`).value.trim(); });
     finishQuiz(exercises);
   });
 }
 
 // Variantes aceptadas separadas por "/" (p. ej. "safari truck/truck")
-const accepted = (q) => q.answer.split('/').map(a => a.trim().toLowerCase());
+const accepted = (q) => q.answer.split('/').map(a => a.trim());
+const isRight = (q) => accepted(q).map(clean).includes(clean(answers[q.id]));
 
 async function finishQuiz(exercises, save = true) {
   let correct = 0;
-  exercise.questions.forEach(q => { if (accepted(q).includes(answers[q.id])) correct++; });
+  exercise.questions.forEach(q => { if (isRight(q)) correct++; });
   const total = exercise.questions.length;
   const pct = Math.round((correct / total) * 100);
   const color = pct >= 75 ? '#22c55e' : pct >= 50 ? '#f59e0b' : '#ef4444';
@@ -97,10 +100,10 @@ function showReview(exercises) {
   
   exercise.questions.forEach((q, i) => {
     const sel = answers[q.id];
-    const ok = accepted(q).includes(sel);
+    const ok = isRight(q);
     reviewHtml += `
       <div class="card" style="border-left: 4px solid ${ok ? '#22c55e' : '#ef4444'}">
-        <p style="font-weight:bold">Question ${i + 7}</p>
+        <p style="font-weight:bold">${i + 7}. ${q.pre} ______ ${q.post}</p>
         <p><strong>Your answer:</strong> ${sel ? sel : '<em>Not answered</em>'}</p>
         <p><strong>Correct answer:</strong> <span style="color:#22c55e;font-weight:600">${accepted(q).join(' / ')}</span></p>
         <p style="border-top:1px solid var(--color-border);padding-top:.75rem;margin-top:.75rem;font-size:0.9rem;">
@@ -109,6 +112,6 @@ function showReview(exercises) {
       </div>`;
   });
 
-  c.innerHTML = reviewHtml + '</div>';
+  c.innerHTML = reviewHtml + '</div>' + audioscript(exercise.script);
   document.getElementById('btn-back').addEventListener('click', () => finishQuiz(exercises, false));
 }

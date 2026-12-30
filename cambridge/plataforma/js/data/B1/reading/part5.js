@@ -780,5 +780,263 @@ export const EXERCISES_B1_READING_P5 = [
         explanation: "The adverb 'truly' emphasizes the genuine nature or reality of the enjoyment experienced."
       }
     ]
+  },
+  {
+    title: "The Umbrella",
+    text_preview: "A multiple choice cloze about the history of the umbrella...",
+    reading_text: `<h2>The Umbrella</h2>
+<p>The umbrella was invented over three thousand years ago, but not to protect people from the rain. In ancient Egypt and China, it was (21)___ to keep the sun off the faces of kings and queens. Ordinary people were not (22)___ to have one.</p>
+<p>In Europe, umbrellas were considered to be only for women until the eighteenth century. Then an Englishman called Jonas Hanway began to (23)___ one through the streets of London every day. People laughed (24)___ him, and taxi drivers were especially angry, because they earned more money when it rained. But Hanway took no notice, and (25)___ other men started to copy him.</p>
+<p>Today, millions of umbrellas are sold every year, and a large (26)___ of them are left on trains and buses!</p>`,
+    questions: [
+      {
+        id: "b1_r_p5_e16_q21",
+        text: "In ancient Egypt and China, it was (21)___ to keep the sun off the faces of kings and queens.",
+        options: ["worn", "taken", "used", "spent"],
+        answer: 2,
+        explanation: "\"Used to keep the sun off\" = its purpose was to protect them from the sun."
+      },
+      {
+        id: "b1_r_p5_e16_q22",
+        text: "Ordinary people were not (22)___ to have one.",
+        options: ["let", "agreed", "accepted", "allowed"],
+        answer: 3,
+        explanation: "\"Be allowed to do something\". \"Let\" doesn't need \"to\" and isn't used in the passive here."
+      },
+      {
+        id: "b1_r_p5_e16_q23",
+        text: "Then an Englishman called Jonas Hanway began to (23)___ one through the streets of London every day.",
+        options: ["carry", "wear", "dress", "lift"],
+        answer: 0,
+        explanation: "You \"carry\" an umbrella when you take it with you."
+      },
+      {
+        id: "b1_r_p5_e16_q24",
+        text: "People laughed (24)___ him, and taxi drivers were especially angry, because they earned more money when it rained.",
+        options: ["to", "for", "on", "at"],
+        answer: 3,
+        explanation: "We \"laugh at\" a person."
+      },
+      {
+        id: "b1_r_p5_e16_q25",
+        text: "But Hanway took no notice, and (25)___ other men started to copy him.",
+        options: ["lastly", "eventually", "presently", "firstly"],
+        answer: 1,
+        explanation: "\"Eventually\" = in the end, after some time."
+      },
+      {
+        id: "b1_r_p5_e16_q26",
+        text: "Today, millions of umbrellas are sold every year, and a large (26)___ of them are left on trains and buses!",
+        options: ["amount", "deal", "number", "size"],
+        answer: 2,
+        explanation: "\"A number of\" goes with plural nouns. \"Amount\" and \"deal\" go with uncountable nouns."
+      }
+    ]
+  },
+  {
+    title: "The Coldest Town on Earth",
+    text_preview: "A multiple choice cloze about life in a very cold place...",
+    reading_text: `<h2>The Coldest Town on Earth</h2>
+<p>Oymyakon is a small village in the east of Russia, and it is (21)___ as the coldest place on Earth where people live all year round. In winter, the (22)___ temperature is about fifty degrees below zero.</p>
+<p>Life there is not easy. Drivers often leave their engines (23)___ all day, because a cold car might never start again. Pens don't work, as the ink freezes, and nothing grows in the ground, so people (24)___ on meat and fish. Schools stay open (25)___ the temperature drops to around minus fifty-two!</p>
+<p>You might think that nobody would want to visit such a place. In fact, a growing number of tourists are (26)___ to pay for the experience, and each of them receives a certificate to prove that they were there.</p>`,
+    questions: [
+      {
+        id: "b1_r_p5_e17_q21",
+        text: "Oymyakon is a small village in the east of Russia, and it is (21)___ as the coldest place on Earth where people live all year round.",
+        options: ["called", "said", "known", "named"],
+        answer: 2,
+        explanation: "\"Be known as\" something. \"Called\" and \"named\" are not followed by \"as\"."
+      },
+      {
+        id: "b1_r_p5_e17_q22",
+        text: "In winter, the (22)___ temperature is about fifty degrees below zero.",
+        options: ["middle", "medium", "general", "average"],
+        answer: 3,
+        explanation: "\"Average temperature\" is the correct collocation."
+      },
+      {
+        id: "b1_r_p5_e17_q23",
+        text: "Drivers often leave their engines (23)___ all day, because a cold car might never start again.",
+        options: ["walking", "moving", "driving", "running"],
+        answer: 3,
+        explanation: "\"Leave an engine running\" = not switch it off."
+      },
+      {
+        id: "b1_r_p5_e17_q24",
+        text: "Pens don't work, as the ink freezes, and nothing grows in the ground, so people (24)___ on meat and fish.",
+        options: ["depend", "trust", "believe", "hope"],
+        answer: 0,
+        explanation: "\"Depend on\" something."
+      },
+      {
+        id: "b1_r_p5_e17_q25",
+        text: "Schools stay open (25)___ the temperature drops to around minus fifty-two!",
+        options: ["unless", "if", "except", "without"],
+        answer: 0,
+        explanation: "\"Unless\" = if not. The schools close only when it is that cold."
+      },
+      {
+        id: "b1_r_p5_e17_q26",
+        text: "In fact, a growing number of tourists are (26)___ to pay for the experience, and each of them receives a certificate to prove that they were there.",
+        options: ["interested", "excited", "willing", "suggested"],
+        answer: 2,
+        explanation: "\"Be willing to do something\" = be ready to do it. \"Interested\" is followed by \"in\"."
+      }
+    ]
+  },
+  {
+    title: "The First Marathon Runner",
+    text_preview: "A multiple choice cloze about the origin of the marathon...",
+    reading_text: `<h2>The First Marathon Runner</h2>
+<p>Every year, hundreds of thousands of people take (21)___ in marathons, but few of them know where the name comes from. In 490 BC, the Greeks won an important battle near a town called Marathon. According to the story, a soldier called Pheidippides ran all the (22)___ to Athens to tell people the good news. After he had (23)___ his message, he fell to the ground and died.</p>
+<p>When the modern Olympic Games began in 1896, the organisers wanted a race that would (24)___ people of this event. The distance was about forty kilometres. It has been 42.195 kilometres (25)___ 1908, when the race in London was made longer so that it could finish in (26)___ of the king's seat.</p>`,
+    questions: [
+      {
+        id: "b1_r_p5_e18_q21",
+        text: "Every year, hundreds of thousands of people take (21)___ in marathons, but few of them know where the name comes from.",
+        options: ["place", "turn", "share", "part"],
+        answer: 3,
+        explanation: "\"Take part in\" = participate."
+      },
+      {
+        id: "b1_r_p5_e18_q22",
+        text: "According to the story, a soldier called Pheidippides ran all the (22)___ to Athens to tell people the good news.",
+        options: ["way", "road", "path", "journey"],
+        answer: 0,
+        explanation: "\"All the way to\" a place = the complete distance."
+      },
+      {
+        id: "b1_r_p5_e18_q23",
+        text: "After he had (23)___ his message, he fell to the ground and died.",
+        options: ["told", "delivered", "spoken", "talked"],
+        answer: 1,
+        explanation: "You \"deliver a message\". \"Tell\" needs a person."
+      },
+      {
+        id: "b1_r_p5_e18_q24",
+        text: "When the modern Olympic Games began in 1896, the organisers wanted a race that would (24)___ people of this event.",
+        options: ["remember", "remind", "recall", "memory"],
+        answer: 1,
+        explanation: "\"Remind somebody of something\". You \"remember\" something yourself."
+      },
+      {
+        id: "b1_r_p5_e18_q25",
+        text: "It has been 42.195 kilometres (25)___ 1908, when the race in London was made longer so that it could finish in (26)___ of the king's seat.",
+        options: ["for", "until", "during", "since"],
+        answer: 3,
+        explanation: "Present perfect + \"since\" + a point in time."
+      },
+      {
+        id: "b1_r_p5_e18_q26",
+        text: "It has been 42.195 kilometres (25)___ 1908, when the race in London was made longer so that it could finish in (26)___ of the king's seat.",
+        options: ["face", "head", "front", "view"],
+        answer: 2,
+        explanation: "\"In front of\" is the fixed expression."
+      }
+    ]
+  },
+  {
+    title: "Why We Dream",
+    text_preview: "A multiple choice cloze about dreams...",
+    reading_text: `<h2>Why We Dream</h2>
+<p>Everybody dreams, even people who say that they don't. We usually have between three and six dreams every night, but we (21)___ most of them within ten minutes of waking up. For centuries, people thought that dreams could tell the (22)___.</p>
+<p>Scientists still don't (23)___ about why we dream. Some believe that dreams help us to deal (24)___ strong feelings. Others think that the brain is simply putting the day's memories in order, a (25)___ like tidying a desk.</p>
+<p>What we do know is that animals dream too. If you watch a sleeping dog, you may (26)___ its legs moving, as if it were running after a ball.</p>`,
+    questions: [
+      {
+        id: "b1_r_p5_e19_q21",
+        text: "We usually have between three and six dreams every night, but we (21)___ most of them within ten minutes of waking up.",
+        options: ["forget", "lose", "miss", "leave"],
+        answer: 0,
+        explanation: "We \"forget\" our dreams = stop remembering them."
+      },
+      {
+        id: "b1_r_p5_e19_q22",
+        text: "For centuries, people thought that dreams could tell the (22)___.",
+        options: ["following", "next", "future", "later"],
+        answer: 2,
+        explanation: "\"Tell the future\" is the fixed expression."
+      },
+      {
+        id: "b1_r_p5_e19_q23",
+        text: "Scientists still don't (23)___ about why we dream.",
+        options: ["accept", "agree", "share", "recognise"],
+        answer: 1,
+        explanation: "\"Agree about something\" = have the same opinion."
+      },
+      {
+        id: "b1_r_p5_e19_q24",
+        text: "Some believe that dreams help us to deal (24)___ strong feelings.",
+        options: ["of", "about", "by", "with"],
+        answer: 3,
+        explanation: "\"Deal with\" = manage a problem or a feeling."
+      },
+      {
+        id: "b1_r_p5_e19_q25",
+        text: "Others think that the brain is simply putting the day's memories in order, a (25)___ like tidying a desk.",
+        options: ["few", "piece", "bit", "part"],
+        answer: 2,
+        explanation: "\"A bit like\" = similar to."
+      },
+      {
+        id: "b1_r_p5_e19_q26",
+        text: "If you watch a sleeping dog, you may (26)___ its legs moving, as if it were running after a ball.",
+        options: ["look", "attend", "realise", "notice"],
+        answer: 3,
+        explanation: "\"Notice something moving\". \"Look\" needs \"at\", and \"realise\" is followed by \"that\"."
+      }
+    ]
+  },
+  {
+    title: "The Story of the Sandwich",
+    text_preview: "A multiple choice cloze about the origin of the sandwich...",
+    reading_text: `<h2>The Story of the Sandwich</h2>
+<p>People have put food between pieces of bread for thousands of years, but the sandwich got its name only in the eighteenth century. It is named (21)___ an English lord, the Earl of Sandwich. He was playing cards one night and didn't want to stop for dinner, so he (22)___ a servant to bring him some meat between two slices of bread. In this way he could eat with one hand and (23)___ playing with the other. His friends liked the idea and began to order 'the same as Sandwich'.</p>
+<p>It soon became popular because it was quick to (24)___ and easy to carry. When people started working in factories, it was the (25)___ lunch. Nowadays, there are thousands of different kinds, (26)___ simple cheese to chocolate and banana!</p>`,
+    questions: [
+      {
+        id: "b1_r_p5_e20_q21",
+        text: "It is named (21)___ an English lord, the Earl of Sandwich.",
+        options: ["after", "for", "from", "by"],
+        answer: 0,
+        explanation: "\"Be named after someone\" = have the same name in their honour."
+      },
+      {
+        id: "b1_r_p5_e20_q22",
+        text: "He was playing cards one night and didn't want to stop for dinner, so he (22)___ a servant to bring him some meat between two slices of bread.",
+        options: ["said", "demanded", "explained", "asked"],
+        answer: 3,
+        explanation: "\"Ask somebody to do something\"."
+      },
+      {
+        id: "b1_r_p5_e20_q23",
+        text: "In this way he could eat with one hand and (23)___ playing with the other.",
+        options: ["follow", "keep", "stay", "remain"],
+        answer: 1,
+        explanation: "\"Keep doing something\" = continue."
+      },
+      {
+        id: "b1_r_p5_e20_q24",
+        text: "It soon became popular because it was quick to (24)___ and easy to carry.",
+        options: ["do", "prepare", "build", "repair"],
+        answer: 1,
+        explanation: "You \"prepare\" food."
+      },
+      {
+        id: "b1_r_p5_e20_q25",
+        text: "When people started working in factories, it was the (25)___ lunch.",
+        options: ["exact", "accurate", "perfect", "true"],
+        answer: 2,
+        explanation: "\"Perfect lunch\" = ideal for that situation."
+      },
+      {
+        id: "b1_r_p5_e20_q26",
+        text: "Nowadays, there are thousands of different kinds, (26)___ simple cheese to chocolate and banana!",
+        options: ["since", "between", "from", "both"],
+        answer: 2,
+        explanation: "\"From... to...\" shows the range of different kinds."
+      }
+    ]
   }
 ];

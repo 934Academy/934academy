@@ -340,5 +340,249 @@ export const EXERCISES_A2_READING_P3 = [
         explanation: "For Dina the best thing is that now she knows her neighbours and they have dinner together."
       }
     ]
+  },
+  {
+    title: "The girl who talks to the weather",
+    text_preview: "An article about a teenager who makes weather videos",
+    first_question: 14,
+    reading_text: `<h2>The girl who talks to the weather</h2>
+<p>Every morning before school, fourteen-year-old Isla Grant goes into her garden, looks at the sky and starts talking to her phone. Isla makes short videos about the weather for the people of Stornby, the small fishing town where she lives.</p>
+<p>It started two years ago. 'My uncle has a fishing boat,' says Isla. 'One day the television said that the weather would be fine, but there was a terrible storm. My uncle got home safely, but we were all very frightened.' After that, Isla began to read books about clouds and wind. She asked old fishermen what they knew. 'They can look at the birds and tell you if it is going to rain,' she says.</p>
+<p>Her first videos were only for her family, but her uncle showed them to his friends, and soon everybody in town was watching. Now more than three thousand people see them every day. Isla isn't always right. Last summer she said that a Saturday would be sunny, and it rained on the town's food festival. 'People weren't angry with me,' she says. 'They laughed and said I should buy everyone an umbrella!'</p>
+<p>A television company has asked her to work with them, but Isla said no. 'I'd have to go to the city every weekend, and I want to see my friends. Maybe when I'm older.' For the moment, she is happy at home. With the money that people send her, she has bought a machine that measures the wind.</p>
+<p>What does she want to do next? 'I'm going to visit the primary school and teach the children about clouds,' she says. 'You don't need a phone to know the weather. You just need to look up.'</p>`,
+    questions: [
+      {
+        id: "a2_r_p3_e6_q14",
+        text: "Why did Isla become interested in the weather?",
+        options: ["She wanted to work on a fishing boat.", "Someone in her family had been in danger.", "She saw a television programme about storms."],
+        answer: 1,
+        explanation: "Her uncle was at sea in a terrible storm that the television hadn't talked about."
+      },
+      {
+        id: "a2_r_p3_e6_q15",
+        text: "What does Isla say about the old fishermen?",
+        options: ["They learn about the weather from birds.", "They read a lot of books about clouds.", "They watch her videos every morning."],
+        answer: 0,
+        explanation: "They can look at the birds and say if it will rain."
+      },
+      {
+        id: "a2_r_p3_e6_q16",
+        text: "What happened when Isla made a mistake about the weather?",
+        options: ["People thought it was funny.", "People stopped watching her videos.", "She had to buy a lot of umbrellas."],
+        answer: 0,
+        explanation: "People weren't angry. They laughed and made a joke about umbrellas."
+      },
+      {
+        id: "a2_r_p3_e6_q17",
+        text: "Why did Isla say no to the television company?",
+        options: ["She doesn't like living in the city.", "They didn't offer her enough money.", "She prefers to have free time with her friends."],
+        answer: 2,
+        explanation: "She would have to go to the city every weekend, and she wants to see her friends."
+      },
+      {
+        id: "a2_r_p3_e6_q18",
+        text: "What is Isla planning to do?",
+        options: ["buy a better phone", "measure the wind at the school", "give lessons to younger children"],
+        answer: 2,
+        explanation: "She is going to teach the children at the primary school about clouds."
+      }
+    ]
+  },
+  {
+    title: "The restaurant with no menu",
+    text_preview: "An article about an unusual restaurant and the family that runs it",
+    first_question: 14,
+    reading_text: `<h2>The restaurant with no menu</h2>
+<p>At Grandma Lu's restaurant there is no menu. You sit down, somebody brings you water, and then you wait. You don't know what you are going to eat until it arrives on your table.</p>
+<p>The restaurant opened six years ago, when Lu Chen was seventy-one. She had never worked in a kitchen before. For forty years she drove a city bus. 'When I stopped working, I was bored after two weeks,' she says. 'I started cooking for my neighbours because I had nothing to do. They told me to open a restaurant, and I thought they were joking!'</p>
+<p>Every morning Lu goes to the market with her grandson Kevin, who is nineteen. She buys what looks good and what is cheap, and then she decides what to cook. 'One day it's fish, and another day it's only vegetables,' says Kevin. 'She never tells me before we get home.' There are only eight tables, and everyone eats the same food at the same time. If there is something you can't eat, you should phone before you come.</p>
+<p>Some people don't like surprises, of course. 'A man left last week because he wanted a hamburger,' Kevin laughs. But most customers love it. Many come back every month, and because everyone is eating the same dish, people often start talking to the next table. Two customers met there and got married last spring. Lu made the food for their wedding.</p>
+<p>A businessman has offered to open more restaurants with her name in other cities, but Lu isn't interested. 'I can only be in one kitchen,' she says. Kevin is learning all her dishes, but he isn't sure that he wants to be a cook. He is studying to be a teacher. 'We'll see,' says his grandmother with a smile.</p>`,
+    questions: [
+      {
+        id: "a2_r_p3_e7_q14",
+        text: "What did Lu do before she opened the restaurant?",
+        options: ["She sold food at the market.", "She worked as a driver.", "She cooked in another restaurant."],
+        answer: 1,
+        explanation: "For forty years she drove a city bus."
+      },
+      {
+        id: "a2_r_p3_e7_q15",
+        text: "How does Lu decide what to cook?",
+        options: ["She asks her grandson what he likes.", "She asks the customers when they phone.", "She looks at what is in the market."],
+        answer: 2,
+        explanation: "She buys what looks good and is cheap, and then she decides."
+      },
+      {
+        id: "a2_r_p3_e7_q16",
+        text: "What does the writer say about the customers?",
+        options: ["They usually prefer to order hamburgers.", "They all have to arrive in groups of eight.", "They often speak to people they don't know."],
+        answer: 2,
+        explanation: "Because everyone eats the same dish, people often start talking to the next table."
+      },
+      {
+        id: "a2_r_p3_e7_q17",
+        text: "What does Lu think about the businessman's idea?",
+        options: ["She wants to continue with only one restaurant.", "She would like to cook in different cities.", "She thinks he should pay her more."],
+        answer: 0,
+        explanation: "She isn't interested. She says she can only be in one kitchen."
+      },
+      {
+        id: "a2_r_p3_e7_q18",
+        text: "What do we learn about Kevin?",
+        options: [
+          "He might not work in the restaurant in the future.",
+          "He has finished his studies.",
+          "He doesn't know how to cook his grandmother's food."
+        ],
+        answer: 0,
+        explanation: "He is studying to be a teacher and isn't sure he wants to be a cook."
+      }
+    ]
+  },
+  {
+    title: "A month without a phone",
+    text_preview: "An article about a boy who decided to live without his phone",
+    first_question: 14,
+    reading_text: `<h2>A month without a phone</h2>
+<p>Last January, sixteen-year-old Marco Silva put his phone in a box and gave the box to his mother. 'Don't give it back to me for a month,' he told her, 'even if I ask you.' She was very surprised. For years she had asked him to put his phone away at dinner, and he had never listened.</p>
+<p>Marco's idea came from a school project. For one week, the students in his class wrote down how many hours they used their phones. Marco thought it was about two hours a day. In fact, it was nearly six. 'I couldn't believe it,' he says. 'That's a whole day and night every four days!'</p>
+<p>The first week was terrible. He didn't miss the games, but he hated not knowing what his friends were talking about. He also got lost on the way to a basketball match because he had no map. He had to ask a woman in the street for help. 'I'd never done that before,' he says. 'She was really nice, and she walked with me to the sports centre.'</p>
+<p>After ten days, things got easier. Marco began to sleep better and he read four books. He started to play cards with his little sister, who was very happy. His friends came to his house to tell him the news. 'We talked more than when we all had our phones,' says his friend Ravi.</p>
+<p>At the end of the month, Marco got his phone back. He still uses it, but now he only has a few apps, and he leaves it in the kitchen at night. Would he do it again? 'Yes, but in summer,' he says. 'I'd like to go travelling with just a paper map. My friends say I'm crazy, but two of them want to come with me!'</p>`,
+    questions: [
+      {
+        id: "a2_r_p3_e8_q14",
+        text: "Why was Marco's mother surprised?",
+        options: ["He gave her a present in a box.", "He asked her to use her phone less.", "He had never wanted to use his phone less before."],
+        answer: 2,
+        explanation: "For years she had asked him to put it away, and he had never listened."
+      },
+      {
+        id: "a2_r_p3_e8_q15",
+        text: "What did Marco find out from the school project?",
+        options: ["He used his phone less than his classmates.", "He used his phone more than he thought.", "He spent two hours a day on his homework."],
+        answer: 1,
+        explanation: "He thought it was two hours a day, but it was nearly six."
+      },
+      {
+        id: "a2_r_p3_e8_q16",
+        text: "What was the worst thing for Marco in the first week?",
+        options: ["not hearing his friends' news", "not playing games", "not finding any books to read"],
+        answer: 0,
+        explanation: "He didn't miss the games, but he hated not knowing what his friends were talking about."
+      },
+      {
+        id: "a2_r_p3_e8_q17",
+        text: "What does Ravi say about the month?",
+        options: ["He didn't have time to visit Marco.", "He also stopped using his phone.", "He and Marco spoke to each other more."],
+        answer: 2,
+        explanation: "They talked more than when they all had their phones."
+      },
+      {
+        id: "a2_r_p3_e8_q18",
+        text: "What does Marco want to do in the future?",
+        options: ["go on a trip without a phone", "make an app for travellers", "buy a better phone"],
+        answer: 0,
+        explanation: "He would like to go travelling with just a paper map."
+      }
+    ]
+  },
+  {
+    title: "The secret garden on the roof",
+    text_preview: "An article about a school that grows vegetables in an unusual place",
+    first_question: 14,
+    reading_text: `<h2>The secret garden on the roof</h2>
+<p>From the street, Hillview School looks like any other school in the city: grey walls, small windows and a lot of traffic outside. But if you climb the stairs to the roof, you find tomatoes, strawberries, sunflowers and three thousand bees.</p>
+<p>The garden was the idea of a science teacher, Mrs Okoro. 'I asked my class where carrots come from,' she remembers, 'and one boy said "from the supermarket". He wasn't joking!' There was no space for a garden at the school, only a small car park. Then the caretaker, Mr Dunn, told her about the roof. Nobody had used it for twenty years.</p>
+<p>It wasn't easy. The students had to carry two tonnes of earth up four floors in small bags, because there is no lift. It took them a whole month. 'My arms hurt every day,' says Jade, who is fifteen, 'but we listened to music and it became a kind of party.' In the first year, birds ate all the strawberries. Now there is a net over them.</p>
+<p>Today every class looks after one part of the garden. The vegetables go to the school kitchen, and the students say that lunch is much better than before. The bees were more difficult. Some parents were worried and wrote to the school, so Mrs Okoro invited them to come and see. She showed them the special clothes that the students wear, and most of the parents changed their minds. Now they buy the honey!</p>
+<p>Jade is leaving school next summer, but she isn't going to forget the garden. 'I wanted to be a hairdresser,' she says. 'Now I want to study plants. Mr Dunn says I can come back and help on Saturdays.' And the boy who thought that carrots came from the supermarket? He is now the best gardener in the school.</p>`,
+    questions: [
+      {
+        id: "a2_r_p3_e9_q14",
+        text: "Why did Mrs Okoro start the garden?",
+        options: ["The school wanted to save money on food.", "Her students knew very little about food.", "The caretaker asked her to use the roof."],
+        answer: 1,
+        explanation: "A boy thought that carrots came from the supermarket."
+      },
+      {
+        id: "a2_r_p3_e9_q15",
+        text: "What was difficult about making the garden?",
+        options: ["taking the earth up to the roof", "finding students who wanted to help", "moving the cars from the car park"],
+        answer: 0,
+        explanation: "They had to carry two tonnes of earth up four floors without a lift."
+      },
+      {
+        id: "a2_r_p3_e9_q16",
+        text: "What does Jade say about working on the garden?",
+        options: ["She didn't like the music.", "She wanted to finish it in a week.", "She was tired but she enjoyed it."],
+        answer: 2,
+        explanation: "Her arms hurt, but it became a kind of party."
+      },
+      {
+        id: "a2_r_p3_e9_q17",
+        text: "Why did Mrs Okoro invite the parents to the roof?",
+        options: ["to show them that the bees weren't dangerous", "to sell them some honey", "to ask them for help with the plants"],
+        answer: 0,
+        explanation: "Some parents were worried about the bees, so she showed them the special clothes."
+      },
+      {
+        id: "a2_r_p3_e9_q18",
+        text: "How has the garden changed Jade?",
+        options: ["She has decided to stay at school for longer.", "She has stopped wanting to work with plants.", "She has a new idea about her future."],
+        answer: 2,
+        explanation: "She wanted to be a hairdresser, but now she wants to study plants."
+      }
+    ]
+  },
+  {
+    title: "The postman of the mountains",
+    text_preview: "An article about a young man with an unusual job",
+    first_question: 14,
+    reading_text: `<h2>The postman of the mountains</h2>
+<p>Most postmen drive a van or ride a bike. Twenty-three-year-old Tashi Dorje walks. Three times a week he puts letters, medicine and sometimes even chickens in his bag and walks to five villages high in the mountains. There is no road, so there is no other way to get there.</p>
+<p>Tashi's father did the same job for thirty years. 'When I was a boy, I hated it,' says Tashi, 'because he was never at home. I wanted to live in the city and work with computers.' He did go to the city when he was eighteen, and he found a job in an office. But he didn't enjoy sitting down all day, and he missed the quiet. When his father hurt his knee, Tashi came home to help for a month. That was four years ago.</p>
+<p>The walk takes eight hours, and the weather changes quickly. Last winter Tashi had to stay in one village for three days because of the snow. 'It was great,' he laughs. 'Every family wanted me to eat with them. I came home fatter!'</p>
+<p>People in the villages now have mobile phones, so there are fewer letters than in the past. But Tashi is still busy. He brings things that people buy on the internet, and he helps older people to read their letters from the bank. 'Some of them live alone,' he says. 'I think they are happier to see me than to see the letters.'</p>
+<p>The post office wants to try using small planes without pilots to carry the bags. Isn't Tashi worried about losing his job? 'Not really,' he says. 'A plane can carry a parcel, but it can't drink tea with you.' His father, who is now seventy, agrees. He still walks with his son to the first village, just to see his old friends.</p>`,
+    questions: [
+      {
+        id: "a2_r_p3_e10_q14",
+        text: "Why does Tashi walk to the villages?",
+        options: ["He likes it more than driving a van.", "It is the only way to reach them.", "He doesn't have enough money for a bike."],
+        answer: 1,
+        explanation: "There is no road, so there is no other way to get there."
+      },
+      {
+        id: "a2_r_p3_e10_q15",
+        text: "Why did Tashi leave his job in the city?",
+        options: ["He lost his job in the office.", "He had to help at home because his father was hurt.", "His father asked him to work with computers."],
+        answer: 1,
+        explanation: "His father hurt his knee, and Tashi came home to help."
+      },
+      {
+        id: "a2_r_p3_e10_q16",
+        text: "What does Tashi say about the days he spent in the snow?",
+        options: ["He was worried because he had no food.", "He couldn't phone his family.", "People in the village were very kind to him."],
+        answer: 2,
+        explanation: "Every family wanted him to eat with them."
+      },
+      {
+        id: "a2_r_p3_e10_q17",
+        text: "What does Tashi think some older people like most?",
+        options: ["getting letters from the bank", "using a mobile phone", "having a visitor"],
+        answer: 2,
+        explanation: "He thinks they are happier to see him than to see the letters."
+      },
+      {
+        id: "a2_r_p3_e10_q18",
+        text: "How does Tashi feel about the planes?",
+        options: ["He thinks people will still need him.", "He is worried that he will lose his job.", "He would like to learn to use them."],
+        answer: 0,
+        explanation: "He isn't worried, because a plane can't drink tea with you."
+      }
+    ]
   }
 ];

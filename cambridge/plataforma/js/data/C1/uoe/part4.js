@@ -717,5 +717,305 @@ export const EXERCISES_C1_READING_UOE_P4 = [
         explanation: "El phrasal verb 'get on with' o 'get along with' significa llevarse bien o tener una buena relación."
       }
     ]
+  },
+  {
+    title: "Key Word Transformations 13",
+    text_preview: "I'm sure that Helen didn't intend to upset you...",
+    questions: [
+      {
+        id: 25,
+        sentence1: "I'm sure that Helen didn't intend to upset you.",
+        keyword: "MEANT",
+        sentence2_start: "Helen can't",
+        sentence2_end: "you.",
+        answers: ["HAVE MEANT TO UPSET"],
+        explanation: "\"Can't have + participio\" expresa que algo es casi imposible en el pasado; \"mean to\" = tener la intención de."
+      },
+      {
+        id: 26,
+        sentence1: "The company only realised how serious the problem was when customers began to complain.",
+        keyword: "UNTIL",
+        sentence2_start: "It was",
+        sentence2_end: "to complain that the company realised how serious the problem was.",
+        answers: ["NOT UNTIL CUSTOMERS BEGAN"],
+        explanation: "\"It was not until... that\" = no fue hasta que... cuando."
+      },
+      {
+        id: 27,
+        sentence1: "I didn't recognise Tom because he had lost so much weight.",
+        keyword: "HARDLY",
+        sentence2_start: "Tom had lost so much weight that",
+        sentence2_end: "recognise him.",
+        answers: ["I COULD HARDLY", "I HARDLY COULD"],
+        explanation: "\"Could hardly\" = apenas podía."
+      },
+      {
+        id: 28,
+        sentence1: "\"It was you who broke the vase, Daniel,\" said his mother.",
+        keyword: "ACCUSED",
+        sentence2_start: "Daniel's mother",
+        sentence2_end: "the vase.",
+        answers: ["ACCUSED HIM OF BREAKING", "ACCUSED HIM OF HAVING BROKEN"],
+        explanation: "\"Accuse somebody of + -ing\"."
+      },
+      {
+        id: 29,
+        sentence1: "There is very little chance that they will win the match.",
+        keyword: "UNLIKELY",
+        sentence2_start: "They are",
+        sentence2_end: "the match.",
+        answers: ["HIGHLY UNLIKELY TO WIN", "VERY UNLIKELY TO WIN", "EXTREMELY UNLIKELY TO WIN"],
+        explanation: "\"Be unlikely to\" con un adverbio que recoge \"very little\"."
+      },
+      {
+        id: 30,
+        sentence1: "We couldn't have finished the project if you hadn't helped us.",
+        keyword: "BUT",
+        sentence2_start: "We couldn't have finished the project",
+        sentence2_end: "you gave us.",
+        answers: ["BUT FOR THE HELP", "BUT FOR THE HELP THAT"],
+        explanation: "\"But for\" + sustantivo = de no ser por."
+      }
+    ]
+  },
+  {
+    title: "Key Word Transformations 14",
+    text_preview: "Mark finds it difficult to express his feelings...",
+    questions: [
+      {
+        id: 25,
+        sentence1: "Mark finds it difficult to express his feelings.",
+        keyword: "TROUBLE",
+        sentence2_start: "Mark",
+        sentence2_end: "his feelings.",
+        answers: ["HAS TROUBLE EXPRESSING", "HAS TROUBLE IN EXPRESSING"],
+        explanation: "\"Have trouble (in) + -ing\" = tener dificultades para."
+      },
+      {
+        id: 26,
+        sentence1: "The manager said that he wouldn't tolerate lateness.",
+        keyword: "PUT",
+        sentence2_start: "The manager said that he was not prepared",
+        sentence2_end: "lateness.",
+        answers: ["TO PUT UP WITH"],
+        explanation: "\"Put up with\" = tolerar."
+      },
+      {
+        id: 27,
+        sentence1: "As soon as she arrived home, the phone rang.",
+        keyword: "SOONER",
+        sentence2_start: "No",
+        sentence2_end: "home than the phone rang.",
+        answers: ["SOONER HAD SHE ARRIVED"],
+        explanation: "Inversión: \"No sooner had + sujeto + participio... than\"."
+      },
+      {
+        id: 28,
+        sentence1: "Nobody has ever spoken to me so rudely before.",
+        keyword: "TIME",
+        sentence2_start: "This is the",
+        sentence2_end: "to me so rudely.",
+        answers: ["FIRST TIME ANYONE HAS SPOKEN", "FIRST TIME ANYBODY HAS SPOKEN", "FIRST TIME THAT ANYONE HAS SPOKEN"],
+        explanation: "\"This is the first time\" + present perfect."
+      },
+      {
+        id: 29,
+        sentence1: "You should consider the cost of insurance when you buy a car.",
+        keyword: "ACCOUNT",
+        sentence2_start: "The cost of insurance should be",
+        sentence2_end: "when you buy a car.",
+        answers: ["TAKEN INTO ACCOUNT"],
+        explanation: "\"Take into account\" = tener en cuenta, aquí en pasiva."
+      },
+      {
+        id: 30,
+        sentence1: "I would prefer you not to mention this to anyone.",
+        keyword: "RATHER",
+        sentence2_start: "I'd",
+        sentence2_end: "this to anyone.",
+        answers: ["RATHER YOU DIDN'T MENTION", "RATHER YOU DID NOT MENTION"],
+        explanation: "\"Would rather + sujeto + pasado\" para hablar de otra persona."
+      }
+    ]
+  },
+  {
+    title: "Key Word Transformations 15",
+    text_preview: "They think that the thief escaped through the window...",
+    questions: [
+      {
+        id: 25,
+        sentence1: "They think that the thief escaped through the window.",
+        keyword: "THOUGHT",
+        sentence2_start: "The thief is",
+        sentence2_end: "through the window.",
+        answers: ["THOUGHT TO HAVE ESCAPED"],
+        explanation: "Pasiva de opinión con infinitivo perfecto: \"is thought to have escaped\"."
+      },
+      {
+        id: 26,
+        sentence1: "The more he explained the rules, the less I understood them.",
+        keyword: "CONFUSED",
+        sentence2_start: "The more he explained the rules,",
+        sentence2_end: "about them.",
+        answers: ["THE MORE CONFUSED I BECAME", "THE MORE CONFUSED I GOT", "THE MORE CONFUSED I WAS"],
+        explanation: "\"The more..., the more...\" con adjetivo."
+      },
+      {
+        id: 27,
+        sentence1: "She didn't get the job because she didn't have any experience.",
+        keyword: "LACK",
+        sentence2_start: "It was",
+        sentence2_end: "prevented her from getting the job.",
+        answers: ["HER LACK OF EXPERIENCE THAT", "A LACK OF EXPERIENCE THAT", "LACK OF EXPERIENCE THAT"],
+        explanation: "Oración enfática \"it was... that\" con \"lack of\" + sustantivo."
+      },
+      {
+        id: 28,
+        sentence1: "I don't mind which film we see.",
+        keyword: "DIFFERENCE",
+        sentence2_start: "It",
+        sentence2_end: "which film we see.",
+        answers: ["MAKES NO DIFFERENCE TO ME"],
+        explanation: "\"It makes no difference to me\" = me da igual."
+      },
+      {
+        id: 29,
+        sentence1: "He is so stubborn that he never changes his opinion.",
+        keyword: "MUCH",
+        sentence2_start: "He is",
+        sentence2_end: "ever change his opinion.",
+        answers: ["MUCH TOO STUBBORN TO"],
+        explanation: "\"Much too + adjetivo + to\" = demasiado... para."
+      },
+      {
+        id: 30,
+        sentence1: "We must do something about the noise immediately.",
+        keyword: "TIME",
+        sentence2_start: "It's high",
+        sentence2_end: "something about the noise.",
+        answers: ["TIME WE DID"],
+        explanation: "\"It's high time + sujeto + pasado\" = ya es hora de que."
+      }
+    ]
+  },
+  {
+    title: "Key Word Transformations 16",
+    text_preview: "Although she was tired, she agreed to help us...",
+    questions: [
+      {
+        id: 25,
+        sentence1: "Although she was tired, she agreed to help us.",
+        keyword: "DESPITE",
+        sentence2_start: "She agreed to help us",
+        sentence2_end: "at the time.",
+        answers: ["DESPITE BEING TIRED", "DESPITE FEELING TIRED", "DESPITE HER TIREDNESS"],
+        explanation: "\"Despite\" + -ing o sustantivo."
+      },
+      {
+        id: 26,
+        sentence1: "Sales have fallen sharply this year.",
+        keyword: "SHARP",
+        sentence2_start: "There",
+        sentence2_end: "in sales this year.",
+        answers: ["HAS BEEN A SHARP FALL", "HAS BEEN A SHARP DROP", "HAS BEEN A SHARP DECREASE", "HAS BEEN A SHARP DECLINE"],
+        explanation: "El verbo + adverbio pasa a adjetivo + sustantivo: \"a sharp fall in\"."
+      },
+      {
+        id: 27,
+        sentence1: "If you need more information, please contact our office.",
+        keyword: "SHOULD",
+        sentence2_start: "",
+        sentence2_end: "information, please contact our office.",
+        answers: ["SHOULD YOU NEED ANY MORE", "SHOULD YOU NEED MORE"],
+        explanation: "Condicional formal con inversión: \"Should you need\" = si necesita."
+      },
+      {
+        id: 28,
+        sentence1: "Peter regrets not learning to play the piano as a child.",
+        keyword: "WISHES",
+        sentence2_start: "Peter",
+        sentence2_end: "to play the piano as a child.",
+        answers: ["WISHES HE HAD LEARNED", "WISHES HE HAD LEARNT", "WISHES THAT HE HAD LEARNED", "WISHES THAT HE HAD LEARNT"],
+        explanation: "\"Wish + past perfect\" para lamentar algo del pasado."
+      },
+      {
+        id: 29,
+        sentence1: "It isn't worth arguing with him about politics.",
+        keyword: "POINT",
+        sentence2_start: "There",
+        sentence2_end: "with him about politics.",
+        answers: ["IS NO POINT IN ARGUING", "IS NO POINT ARGUING", "IS LITTLE POINT IN ARGUING"],
+        explanation: "\"There is no point in + -ing\" = no tiene sentido."
+      },
+      {
+        id: 30,
+        sentence1: "The minister refused to say anything about the scandal.",
+        keyword: "COMMENT",
+        sentence2_start: "The minister refused",
+        sentence2_end: "the scandal.",
+        answers: ["TO COMMENT ON", "TO MAKE ANY COMMENT ON", "TO MAKE A COMMENT ON", "TO MAKE ANY COMMENT ABOUT"],
+        explanation: "\"Comment on\" o \"make a comment on/about\"."
+      }
+    ]
+  },
+  {
+    title: "Key Word Transformations 17",
+    text_preview: "If it hadn't been for you, I would have forgotten to call the dentist...",
+    questions: [
+      {
+        id: 25,
+        sentence1: "If it hadn't been for you, I would have forgotten to call the dentist.",
+        keyword: "REMINDED",
+        sentence2_start: "I'm glad that you",
+        sentence2_end: "the dentist.",
+        answers: ["REMINDED ME TO CALL"],
+        explanation: "\"Remind somebody to do something\" = recordarle a alguien que haga algo."
+      },
+      {
+        id: 26,
+        sentence1: "It was wrong of them to leave without paying.",
+        keyword: "OUGHT",
+        sentence2_start: "They",
+        sentence2_end: "without paying.",
+        answers: ["OUGHT NOT TO HAVE LEFT", "OUGHTN'T TO HAVE LEFT"],
+        explanation: "\"Ought not to have + participio\" critica una acción pasada."
+      },
+      {
+        id: 27,
+        sentence1: "Her latest book is far better than the others.",
+        keyword: "NOWHERE",
+        sentence2_start: "Her other books are",
+        sentence2_end: "as her latest one.",
+        answers: ["NOWHERE NEAR AS GOOD", "NOWHERE NEAR SO GOOD"],
+        explanation: "\"Nowhere near as... as\" = ni de lejos tan... como."
+      },
+      {
+        id: 28,
+        sentence1: "Nobody told me that the meeting had been cancelled.",
+        keyword: "DARK",
+        sentence2_start: "I was",
+        sentence2_end: "the meeting being cancelled.",
+        answers: ["KEPT IN THE DARK ABOUT", "LEFT IN THE DARK ABOUT"],
+        explanation: "\"Keep somebody in the dark\" = no informar a alguien."
+      },
+      {
+        id: 29,
+        sentence1: "We only decided to leave because the food was so bad.",
+        keyword: "SOLELY",
+        sentence2_start: "Our decision to leave was",
+        sentence2_end: "the terrible food.",
+        answers: ["BASED SOLELY ON", "DUE SOLELY TO"],
+        explanation: "\"Be based solely on\" = basarse únicamente en."
+      },
+      {
+        id: 30,
+        sentence1: "The storm caused the roof to collapse.",
+        keyword: "RESULTED",
+        sentence2_start: "The storm",
+        sentence2_end: "the roof.",
+        answers: ["RESULTED IN THE COLLAPSE OF", "RESULTED IN THE COLLAPSING OF"],
+        explanation: "\"Result in\" + sustantivo = provocar, dar lugar a."
+      }
+    ]
   }
 ];

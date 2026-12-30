@@ -1080,5 +1080,445 @@ export const EXERCISES_B2_READING_P7 = [
         "explanation": "Aisha realized that 'communal artistic expression can be just as fulfilling as high-level individual performance'."
       }
     ]
+  },
+  {
+    title: "Learning to Cook",
+    text_preview: "You are going to read an article in which four people talk about how they learned to cook. For questions 43-52, choose from the people (A-D).",
+    sections: [
+      {
+        id: "b2_r_p7_e13_sA",
+        label: "A — Joel",
+        text: "Until I was thirty I could make toast, and not very good toast. Then my girlfriend got a job on an oil platform, two weeks away and two weeks at home, and I realised that I had been living on her cooking. I didn't want to admit it to anyone, so I learned in secret, from videos, with the kitchen door closed. My mistakes were spectacular. I once set fire to a salad, which my friends still refuse to believe is possible. When she came home after the first month, I served her a proper curry, and she looked in the bin for the takeaway boxes. What I like most is the chopping. After a day of meetings, there's something wonderful about a problem that you can solve with a knife."
+      },
+      {
+        id: "b2_r_p7_e13_sB",
+        label: "B — Amrita",
+        text: "I learned from my grandmother, who never wrote anything down and never gave a straight answer. If I asked her how much salt to add, she'd say, \"Enough.\" It drove me mad as a teenager, because I like instructions. It was only years later, when I was living abroad, that I understood that she'd been teaching me to taste. I tried to make her lentils from a recipe on the internet, and they were fine, but they weren't hers. So I rang her and we cooked together over the phone, three thousand miles apart. I've since recorded forty of her dishes, and I'm hoping to turn them into a book. She thinks it's a ridiculous idea. \"Who would pay for that?\" she says."
+      },
+      {
+        id: "b2_r_p7_e13_sC",
+        label: "C — Pete",
+        text: "I trained as a chef at sixteen because the college was next to the bus stop. That was honestly the only reason. The first year was brutal. I peeled onions for so long that I stopped crying, and I don't mean that I got used to it, I mean that my eyes simply gave up. I almost left at Christmas. What kept me there was a teacher called Mr Dunn, who tasted a sauce I'd made, said nothing and went back for a second spoonful. I've been in professional kitchens for twenty years now. People imagine that I eat like a king at home, but the truth is that after a fourteen-hour shift I have cereal, standing up. My kids think that their mum is the cook in the family."
+      },
+      {
+        id: "b2_r_p7_e13_sD",
+        label: "D — Sofia",
+        text: "My doctor told me that I had to change my diet, and I took it badly. I'd always thought of food as a reward, and suddenly it was medicine. I signed up for an evening class for people with the same condition, expecting to be miserable. Instead, I found eleven people who laughed about it. We still meet on the first Sunday of every month, and take turns to host. I've found out that I'm quite competitive! I would never have called myself creative before, but when half of the normal ingredients are forbidden, you have to be. My brother, who can eat anything he likes, now asks me for recipes, and I'll admit that I enjoy that more than I should."
+      }
+    ],
+    questions: [
+      {
+        id: "b2_r_p7_e13_q1",
+        text: "made friends through learning to cook?",
+        answer: "D",
+        explanation: "Sofia still meets the people from her evening class every month."
+      },
+      {
+        id: "b2_r_p7_e13_q2",
+        text: "was suspected of not having prepared the food?",
+        answer: "A",
+        explanation: "Joel's girlfriend \"looked in the bin for the takeaway boxes\"."
+      },
+      {
+        id: "b2_r_p7_e13_q3",
+        text: "chose to study cooking for a practical reason?",
+        answer: "C",
+        explanation: "Pete went to that college only because it \"was next to the bus stop\"."
+      },
+      {
+        id: "b2_r_p7_e13_q4",
+        text: "only later appreciated the way they had been taught?",
+        answer: "B",
+        explanation: "Amrita understood years later that her grandmother \"had been teaching me to taste\"."
+      },
+      {
+        id: "b2_r_p7_e13_q5",
+        text: "finds that cooking helps them to relax after work?",
+        answer: "A",
+        explanation: "Joel enjoys chopping \"after a day of meetings\"."
+      },
+      {
+        id: "b2_r_p7_e13_q6",
+        text: "was encouraged by somebody's silent approval?",
+        answer: "C",
+        explanation: "Mr Dunn said nothing but went back for a second spoonful of Pete's sauce."
+      },
+      {
+        id: "b2_r_p7_e13_q7",
+        text: "had to learn to cook because of a health problem?",
+        answer: "D",
+        explanation: "Sofia's doctor told her that she had to change her diet."
+      },
+      {
+        id: "b2_r_p7_e13_q8",
+        text: "is planning to share recipes with the public?",
+        answer: "B",
+        explanation: "Amrita hopes to turn her grandmother's dishes into a book."
+      },
+      {
+        id: "b2_r_p7_e13_q9",
+        text: "takes little trouble over their own meals?",
+        answer: "C",
+        explanation: "Pete has \"cereal, standing up\" after work."
+      },
+      {
+        id: "b2_r_p7_e13_q10",
+        text: "kept their attempts to learn hidden?",
+        answer: "A",
+        explanation: "Joel \"learned in secret... with the kitchen door closed\"."
+      }
+    ]
+  },
+  {
+    title: "Life-Changing Teachers",
+    text_preview: "You are going to read an article in which four people describe a teacher who influenced them. For questions 43-52, choose from the people (A-D).",
+    sections: [
+      {
+        id: "b2_r_p7_e14_sA",
+        label: "A — Yusuf",
+        text: "Mrs Okafor taught chemistry, and she was terrifying. She was about five feet tall, and I saw boys of eighteen hide in the toilets to avoid her. I got twelve per cent in my first test. She handed it back and said, \"Well, Yusuf, there is only one direction to go in now.\" No other teacher had ever suggested that I was going anywhere. She made me stay behind every Wednesday, and never once told me that I was clever. She simply behaved as if it were obvious. I'm a pharmacist now, and I've got the test in a frame above my desk. New staff think that it's a joke, until I tell them the story."
+      },
+      {
+        id: "b2_r_p7_e14_sB",
+        label: "B — Helen",
+        text: "I was a very good student, and that was the trouble. I'd learned to give teachers exactly what they wanted. Then in my last year we had Mr Brandt for history. He gave my first essay back without a mark. At the bottom he'd written: \"This is perfect. What do YOU think?\" I was furious! I actually complained to the head. It took me months to see what he meant, and the first essay in which I disagreed with the textbook is still the one that I'm proudest of. I became a journalist, and I hear his question every time I sit down to write. I wrote to thank him a few years ago, but the letter came back. I wish I'd done it sooner."
+      },
+      {
+        id: "b2_r_p7_e14_sC",
+        label: "C — Dario",
+        text: "My teacher wasn't in a school at all. I left at fifteen, and I got a job sweeping the floor for a man called Aldo, who repaired violins. He hardly spoke. For the first six months he let me do nothing but watch. I thought that he was wasting my time, and I told my mother so every evening. One day he put a broken violin in front of me and went out for lunch. My hands knew what to do. I've got my own workshop these days, and an apprentice who asks me questions from morning to night. I try to be patient with her. I've told her about the six months, and she says that it would be against the law now."
+      },
+      {
+        id: "b2_r_p7_e14_sD",
+        label: "D — Bea",
+        text: "Miss Lacey had us for only one term, when our usual teacher was ill. I was nine, and I had a stammer, so I never spoke in class. Other teachers were kind about it, which meant that they left me alone. Miss Lacey gave me the main part in the school play. My parents went in to ask her if she was sure. \"She doesn't stammer when she's being someone else,\" she told them. \"I've heard her in the playground.\" Nobody had ever noticed that, not even me. I got through the whole play without a single problem. I'd like to say that I became an actress, but I work in a bank. Still, last month I gave a presentation to two hundred people. I pretended to be somebody who wasn't afraid."
+      }
+    ],
+    questions: [
+      {
+        id: "b2_r_p7_e14_q1",
+        text: "was annoyed by a teacher's comment on their work?",
+        answer: "B",
+        explanation: "Helen was \"furious\" about \"What do YOU think?\" and complained to the head."
+      },
+      {
+        id: "b2_r_p7_e14_q2",
+        text: "displays something that reminds them of a teacher?",
+        answer: "A",
+        explanation: "Yusuf has his test in a frame above his desk."
+      },
+      {
+        id: "b2_r_p7_e14_q3",
+        text: "had an ability that a teacher discovered?",
+        answer: "D",
+        explanation: "Miss Lacey noticed that Bea didn't stammer when she was being someone else."
+      },
+      {
+        id: "b2_r_p7_e14_q4",
+        text: "learned mainly by observing?",
+        answer: "C",
+        explanation: "Aldo let Dario \"do nothing but watch\" for six months."
+      },
+      {
+        id: "b2_r_p7_e14_q5",
+        text: "regrets not contacting a teacher earlier?",
+        answer: "B",
+        explanation: "Helen's letter came back, and she says, \"I wish I'd done it sooner.\""
+      },
+      {
+        id: "b2_r_p7_e14_q6",
+        text: "had a teacher who frightened other students?",
+        answer: "A",
+        explanation: "Boys of eighteen hid in the toilets to avoid Mrs Okafor."
+      },
+      {
+        id: "b2_r_p7_e14_q7",
+        text: "now has the responsibility of teaching someone?",
+        answer: "C",
+        explanation: "Dario has an apprentice of his own."
+      },
+      {
+        id: "b2_r_p7_e14_q8",
+        text: "was taught by the person for a short time?",
+        answer: "D",
+        explanation: "Miss Lacey was there \"for only one term\"."
+      },
+      {
+        id: "b2_r_p7_e14_q9",
+        text: "had parents who doubted a teacher's decision?",
+        answer: "D",
+        explanation: "Bea's parents \"went in to ask her if she was sure\"."
+      },
+      {
+        id: "b2_r_p7_e14_q10",
+        text: "was helped by a teacher who gave up extra time?",
+        answer: "A",
+        explanation: "Mrs Okafor made Yusuf stay behind every Wednesday."
+      }
+    ]
+  },
+  {
+    title: "Leaving the City",
+    text_preview: "You are going to read an article in which four people talk about moving from the city to the countryside. For questions 43-52, choose from the people (A-D).",
+    sections: [
+      {
+        id: "b2_r_p7_e15_sA",
+        label: "A — Martin",
+        text: "We'd talked about it for years in the way that people talk about learning the piano. Then our landlord sold the flat, and we had to go somewhere. We found an old mill for less than the price of a parking space in London, and it soon became clear why. In the first winter the river came into the kitchen, twice. My wife cried, and I spent every penny we had on the roof. If you'd asked me then, I'd have told you that it was the worst mistake of our lives. Five years on, I can't imagine being anywhere else. My advice to anyone who's thinking about it is to visit in February. Everywhere looks like paradise in June."
+      },
+      {
+        id: "b2_r_p7_e15_sB",
+        label: "B — Ngozi",
+        text: "I moved because of my job, not in spite of it. I'm an animal doctor, and I was tired of overweight poodles. The work here is hard and it's often outdoors, but it matters. What I hadn't expected was how visible I'd be. In the city I was nobody, in a nice way. Here, if I buy a bottle of wine on Tuesday, I'm asked on Wednesday whether I had a good party. I found it suffocating at first. Then I broke my leg, and for six weeks I didn't cook a single meal, because there was a dish on my doorstep every evening. You can't have one without the other, I suppose. I've stopped closing my curtains."
+      },
+      {
+        id: "b2_r_p7_e15_sC",
+        label: "C — Lars",
+        text: "I'm a composer, so I came for the silence. That was a joke, as it turned out! I'd never heard of a bird called the corncrake. It sounds like someone running a comb along a table, and it does it all night long. Then there are the tractors, the sheep and the church bells. For a month I couldn't write a note. In the end I bought a microphone, and all of those noises are in my latest album, which has done better than any of the others. The hardest thing is the distance. A pint of milk is a forty-minute walk, and I've never learned to drive. I've become extremely good at making lists."
+      },
+      {
+        id: "b2_r_p7_e15_sD",
+        label: "D — Carmel",
+        text: "I was born in this village, and at eighteen I couldn't get out fast enough. I spent twenty years in Dublin, and I loved every minute. I came back to look after my father, and I told everybody that it was for six months. That was in 2015. What nobody tells you is that you don't come back to the same place. The school I went to is a hotel now, and half of the voices in the shop are Polish or Brazilian, and it's a far livelier place for it. I've opened a small cinema in the old post office. My teenage self would have been amazed. We've got forty seats, and on Fridays you can't get in."
+      }
+    ],
+    questions: [
+      {
+        id: "b2_r_p7_e15_q1",
+        text: "originally intended to stay for a limited time?",
+        answer: "D",
+        explanation: "Carmel said that it was \"for six months\", and that was in 2015."
+      },
+      {
+        id: "b2_r_p7_e15_q2",
+        text: "had to deal with damage to their property?",
+        answer: "A",
+        explanation: "The river came into Martin's kitchen, and he spent all his money on the roof."
+      },
+      {
+        id: "b2_r_p7_e15_q3",
+        text: "has found it difficult to manage without a car?",
+        answer: "C",
+        explanation: "Lars has never learned to drive, and the shop is a forty-minute walk away."
+      },
+      {
+        id: "b2_r_p7_e15_q4",
+        text: "was helped by neighbours in a difficult period?",
+        answer: "B",
+        explanation: "When Ngozi broke her leg, people left food on her doorstep every evening."
+      },
+      {
+        id: "b2_r_p7_e15_q5",
+        text: "turned a problem into something that benefited their work?",
+        answer: "C",
+        explanation: "Lars recorded the noises and used them in his most successful album."
+      },
+      {
+        id: "b2_r_p7_e15_q6",
+        text: "was forced to move by circumstances?",
+        answer: "A",
+        explanation: "Martin's landlord sold the flat, \"and we had to go somewhere\"."
+      },
+      {
+        id: "b2_r_p7_e15_q7",
+        text: "has started a business in the community?",
+        answer: "D",
+        explanation: "Carmel has opened a small cinema in the old post office."
+      },
+      {
+        id: "b2_r_p7_e15_q8",
+        text: "felt at first that there was a lack of privacy?",
+        answer: "B",
+        explanation: "Everybody knew what Ngozi had bought, and she \"found it suffocating at first\"."
+      },
+      {
+        id: "b2_r_p7_e15_q9",
+        text: "recommends seeing a place when conditions aren't ideal?",
+        answer: "A",
+        explanation: "Martin advises people \"to visit in February\"."
+      },
+      {
+        id: "b2_r_p7_e15_q10",
+        text: "has a positive opinion of how a place has changed?",
+        answer: "D",
+        explanation: "Carmel says that the village is \"a far livelier place\" because of the people who have moved there."
+      }
+    ]
+  },
+  {
+    title: "My Strangest Job",
+    text_preview: "You are going to read an article in which four people describe unusual jobs that they have done. For questions 43-52, choose from the people (A-D).",
+    sections: [
+      {
+        id: "b2_r_p7_e16_sA",
+        label: "A — Tanya",
+        text: "For one summer I was a professional queuer. I waited in line for people who had more money than time: for concert tickets, new phones, once for a particular kind of cake. I charged fifteen pounds an hour, and I was better paid than my friends in cafés. I read all of War and Peace. The odd thing is how attached you get to the people around you. After nine hours on a pavement, you know everything about each other, and then the doors open and you never meet again. I was a law student then, and people assume that I must have been ashamed of it. On the contrary, I put it on my CV. At my first interview, they asked me about nothing else."
+      },
+      {
+        id: "b2_r_p7_e16_sB",
+        label: "B — Gareth",
+        text: "I tested water slides. I know. When I tell people, they want to hit me. For eight months I went from hotel to hotel, checking speed, safety and what the company called \"the fun factor\". What they don't picture is doing the same slide forty times before breakfast, in October, in Scotland. You had to fill in a form after every single one. By the end of the season my back was covered in bruises, and I'd developed a serious dislike of chlorine. I took the job because I'd lost a bet, believe it or not. I'm an engineer now, and what I learned about forms has been surprisingly useful. I haven't been swimming since."
+      },
+      {
+        id: "b2_r_p7_e16_sC",
+        label: "C — Priyanka",
+        text: "I was the voice of a lift. If you've ever been told \"doors closing\" in a certain chain of department stores, that was me. I was a drama student, and I thought that it would take ten minutes. It took two days. They wanted \"third floor\" to sound inviting but not excited, and I must have said it three hundred times. I was paid once, and not much, and it's still being used eleven years later, so I wish I'd read the contract more carefully. My nieces think that I'm a celebrity. They drag their friends into the lift and point at the ceiling. I've done Shakespeare in front of a thousand people, and nobody in my family remembers it."
+      },
+      {
+        id: "b2_r_p7_e16_sD",
+        label: "D — Olek",
+        text: "My uncle had a company that supplied artificial snow to films, and one winter he was short of people. I was between jobs, so I said yes. We'd arrive in a green street in May, and by the next morning it would be January. The snow was made of paper, and it got everywhere. I was finding it in my ears for weeks. What amazed me was how much thought went into it. There's a difference between snow that fell an hour ago and snow that's been there for three days, and the director would stop everything if it was wrong. It has ruined films for me. My wife won't watch anything set in winter with me any more, because I can't keep quiet."
+      }
+    ],
+    questions: [
+      {
+        id: "b2_r_p7_e16_q1",
+        text: "found that the job took longer than expected?",
+        answer: "C",
+        explanation: "Priyanka thought that it \"would take ten minutes. It took two days.\""
+      },
+      {
+        id: "b2_r_p7_e16_q2",
+        text: "got the job through a relative?",
+        answer: "D",
+        explanation: "Olek's uncle had the company and needed people."
+      },
+      {
+        id: "b2_r_p7_e16_q3",
+        text: "thinks that people have the wrong idea about how enjoyable the job was?",
+        answer: "B",
+        explanation: "People envy Gareth, but \"what they don't picture\" is the repetition and the cold."
+      },
+      {
+        id: "b2_r_p7_e16_q4",
+        text: "found that an employer was interested in the experience?",
+        answer: "A",
+        explanation: "At Tanya's first interview, \"they asked me about nothing else\"."
+      },
+      {
+        id: "b2_r_p7_e16_q5",
+        text: "is unhappy about a financial arrangement?",
+        answer: "C",
+        explanation: "Priyanka was paid only once and wishes she had read the contract."
+      },
+      {
+        id: "b2_r_p7_e16_q6",
+        text: "can no longer enjoy something as they used to?",
+        answer: "D",
+        explanation: "The job \"has ruined films\" for Olek."
+      },
+      {
+        id: "b2_r_p7_e16_q7",
+        text: "suffered physically because of the job?",
+        answer: "B",
+        explanation: "Gareth's back \"was covered in bruises\"."
+      },
+      {
+        id: "b2_r_p7_e16_q8",
+        text: "formed brief but close relationships at work?",
+        answer: "A",
+        explanation: "Tanya got to know everything about the people in the queue, and never met them again."
+      },
+      {
+        id: "b2_r_p7_e16_q9",
+        text: "is admired by younger members of the family?",
+        answer: "C",
+        explanation: "Priyanka's nieces think that she is a celebrity."
+      },
+      {
+        id: "b2_r_p7_e16_q10",
+        text: "was impressed by the attention to detail in the job?",
+        answer: "D",
+        explanation: "Olek was amazed by \"how much thought went into it\"."
+      }
+    ]
+  },
+  {
+    title: "A Year of Saying Yes",
+    text_preview: "You are going to read an article in which four people describe a challenge that they set themselves for a year. For questions 43-52, choose from the people (A-D).",
+    sections: [
+      {
+        id: "b2_r_p7_e17_sA",
+        label: "A — Kit",
+        text: "I decided to say yes to everything I was invited to. I'd just turned forty, and I'd noticed that my first reaction to any plan was to look for a way out of it. There were rules: nothing illegal, and nothing that would hurt anybody. I went to a wedding where I knew only the photographer. I joined a choir, although I can't sing, and was politely asked to stand at the back. I was exhausted by March. What I learned is that most of my reasons for saying no had been excuses, but not all of them. These days I say no quite often, and I don't invent a sick cat. I just say no. My sister reckons that's the real achievement."
+      },
+      {
+        id: "b2_r_p7_e17_sB",
+        label: "B — Rosalind",
+        text: "Mine was to write a letter by hand every day to somebody different. I'd inherited a box of beautiful paper from my aunt, and it seemed a shame to let it turn yellow. For the first month it was easy, but I soon ran out of close friends and had to look further. I wrote to my old dentist. I wrote to a man who'd been rude to me in 1998. About a third of the people replied, and some of those letters are the best things I own. My old piano teacher's daughter wrote to say that mine had been read aloud at her mother's bedside. If I'd waited for a better moment, it would have been too late."
+      },
+      {
+        id: "b2_r_p7_e17_sC",
+        label: "C — Ben",
+        text: "I gave up buying anything new, except food and medicine. I'd like to pretend that I did it for the planet, but I had debts, and I needed a story that sounded better than \"I'm broke\". The first few weeks were embarrassing. I kept finding myself in shops, holding things, without any memory of how I'd got there. I learned to mend a zip, and I swapped a bicycle for a sofa. By the summer I'd paid off what I owed, and by the autumn I'd started to believe my own story. I write a blog about it now, and I teach repair workshops. The year finished long ago, but I've never really gone back."
+      },
+      {
+        id: "b2_r_p7_e17_sD",
+        label: "D — Imani",
+        text: "I wanted to learn something from a stranger every week. Before I started, I would rather have crossed the road than asked for directions, so my friends thought that I'd last a fortnight. I had a little speech prepared, and I practised it in the mirror. A bus driver taught me to whistle with two fingers. A woman in a hospital waiting room showed me how to fold a paper crane, and we made thirty while we waited for our results. Not everybody was charming, and one man called the police. But I managed fifty-one weeks out of fifty-two. The one that I missed was my own fault. I was having such a good conversation that I forgot to learn anything."
+      }
+    ],
+    questions: [
+      {
+        id: "b2_r_p7_e17_q1",
+        text: "admits that the reason they gave for the challenge wasn't the true one?",
+        answer: "C",
+        explanation: "Ben told people that it was for the planet, but he had debts."
+      },
+      {
+        id: "b2_r_p7_e17_q2",
+        text: "had to overcome shyness?",
+        answer: "D",
+        explanation: "Imani \"would rather have crossed the road than asked for directions\"."
+      },
+      {
+        id: "b2_r_p7_e17_q3",
+        text: "has continued with the new way of life?",
+        answer: "C",
+        explanation: "Ben says, \"I've never really gone back.\""
+      },
+      {
+        id: "b2_r_p7_e17_q4",
+        text: "was inspired by something that a relative had left them?",
+        answer: "B",
+        explanation: "Rosalind inherited a box of paper from her aunt."
+      },
+      {
+        id: "b2_r_p7_e17_q5",
+        text: "became more honest as a result?",
+        answer: "A",
+        explanation: "Kit no longer invents excuses: \"I just say no.\""
+      },
+      {
+        id: "b2_r_p7_e17_q6",
+        text: "did something just in time?",
+        answer: "B",
+        explanation: "Rosalind's letter was read to her old teacher at her bedside: \"it would have been too late\"."
+      },
+      {
+        id: "b2_r_p7_e17_q7",
+        text: "did an activity for which they had no talent?",
+        answer: "A",
+        explanation: "Kit joined a choir although \"I can't sing\"."
+      },
+      {
+        id: "b2_r_p7_e17_q8",
+        text: "wasn't expected to succeed?",
+        answer: "D",
+        explanation: "Imani's friends thought that she would \"last a fortnight\"."
+      },
+      {
+        id: "b2_r_p7_e17_q9",
+        text: "now passes on skills to other people?",
+        answer: "C",
+        explanation: "Ben teaches repair workshops."
+      },
+      {
+        id: "b2_r_p7_e17_q10",
+        text: "found the challenge very tiring?",
+        answer: "A",
+        explanation: "Kit was \"exhausted by March\"."
+      }
+    ]
   }
-]
+];

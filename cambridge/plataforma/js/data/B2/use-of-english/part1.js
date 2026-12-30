@@ -211,7 +211,335 @@ export const EXERCISES_B2_UOE_P1 = [
       { "id": "ex9_q7", "text": "...an unforgettable experience that (7) ____ a lasting impression...", "options": ["leaves", "gives", "sets", "puts"], "answer": 0, "explanation": "'Leave a lasting impression' means to be remembered for a long time. 'Give', 'set' and 'put' do not collocate with 'impression' in this way." },
       { "id": "ex9_q8", "text": "...on everyone who (8) ____ the journey.", "options": ["makes", "travels", "goes", "walks"], "answer": 0, "explanation": "'Make a journey' is the standard collocation. 'Travel', 'go' and 'walk' are not followed by 'the journey' as a direct object in this way." }
     ]
+  },
+  {
+    title: "The Return of Board Games",
+    text_preview: "In an age of smartphones and consoles, you might expect the board game to have died out...",
+    reading_text: `<h2>The Return of Board Games</h2>
+<p>In an age of smartphones and consoles, you might expect the board game to have died (1) ____ long ago. In fact, sales have been rising for more than a decade, and cafés where customers can play all evening have opened in almost every major city. So what (2) ____ for this unexpected success?</p>
+<p>One theory is that people are simply tired of staring at screens. Sitting round a table with friends (3) ____ a kind of contact that online games cannot replace. Modern games are also far more varied than the ones our grandparents played. Some players work together (4) ____ a common goal, while others build cities or solve murders. A new game may (5) ____ years to design, and the best ones win international prizes.</p>
+<p>Not every game is a hit, of (6) ____. Thousands appear every year and most quickly (7) ____ from the shops. Still, for those who love them, nothing can (8) ____ the sound of dice rolling across a table on a rainy afternoon.</p>`,
+    questions: [
+      {
+        id: "b2_uoe_p1_e13_q1",
+        text: "In an age of smartphones and consoles, you might expect the board game to have died (1) ____ long ago.",
+        options: ["up", "over", "through", "out"],
+        answer: 3,
+        explanation: "\"Die out\" = disappear completely."
+      },
+      {
+        id: "b2_uoe_p1_e13_q2",
+        text: "So what (2) ____ for this unexpected success?",
+        options: ["explains", "reasons", "accounts", "causes"],
+        answer: 2,
+        explanation: "\"Account for\" = be the explanation for. \"Explain\" doesn't take \"for\"."
+      },
+      {
+        id: "b2_uoe_p1_e13_q3",
+        text: "Sitting round a table with friends (3) ____ a kind of contact that online games cannot replace.",
+        options: ["offers", "serves", "lends", "hands"],
+        answer: 0,
+        explanation: "You \"offer\" somebody an opportunity or an experience."
+      },
+      {
+        id: "b2_uoe_p1_e13_q4",
+        text: "Some players work together (4) ____ a common goal, while others build cities or solve murders.",
+        options: ["along", "against", "beside", "towards"],
+        answer: 3,
+        explanation: "\"Work towards a goal\" is the correct combination."
+      },
+      {
+        id: "b2_uoe_p1_e13_q5",
+        text: "A new game may (5) ____ years to design, and the best ones win international prizes.",
+        options: ["last", "pass", "take", "cost"],
+        answer: 2,
+        explanation: "\"Take years to do something\". \"Last\" isn't followed by \"to design\"."
+      },
+      {
+        id: "b2_uoe_p1_e13_q6",
+        text: "Not every game is a hit, of (6) ____.",
+        options: ["fact", "course", "truth", "sure"],
+        answer: 1,
+        explanation: "\"Of course\" is a fixed expression."
+      },
+      {
+        id: "b2_uoe_p1_e13_q7",
+        text: "Thousands appear every year and most quickly (7) ____ from the shops.",
+        options: ["dismiss", "disappear", "displace", "dissolve"],
+        answer: 1,
+        explanation: "They stop being sold: they \"disappear from the shops\"."
+      },
+      {
+        id: "b2_uoe_p1_e13_q8",
+        text: "Still, for those who love them, nothing can (8) ____ the sound of dice rolling across a table on a rainy afternoon.",
+        options: ["beat", "win", "defeat", "gain"],
+        answer: 0,
+        explanation: "\"Nothing can beat...\" = nothing is better than."
+      }
+    ]
+  },
+  {
+    title: "The Theft of the Mona Lisa",
+    text_preview: "It is hard to imagine today, but there was a time when few people outside the art world had heard of the Mona Lisa...",
+    reading_text: `<h2>The Theft of the Mona Lisa</h2>
+<p>It is hard to imagine today, but there was a time when few people outside the art world had heard of the Mona Lisa. What (1) ____ her into a global star was a crime.</p>
+<p>On a Monday morning in August 1911, a man walked out of the Louvre with the painting hidden (2) ____ his coat. The museum was closed that day, and nobody (3) ____ that anything was missing until the following afternoon. The police questioned everyone, including the young Pablo Picasso, but failed to come up (4) ____ any real evidence.</p>
+<p>Newspapers around the world printed the picture on their front pages, and thousands of people queued just to (5) ____ at the empty space on the wall. Two years later the thief, an Italian who had once worked at the museum, was finally (6) ____ when he tried to sell the painting in Florence. He (7) ____ that he had only wanted to return it to Italy. By the time the Mona Lisa went back to Paris, she had become the best-(8) ____ face on the planet.</p>`,
+    questions: [
+      {
+        id: "b2_uoe_p1_e14_q1",
+        text: "What (1) ____ her into a global star was a crime.",
+        options: ["turned", "became", "grew", "did"],
+        answer: 0,
+        explanation: "\"Turn somebody into something\" = change them into. \"Become\" and \"grow\" don't take a person as object here."
+      },
+      {
+        id: "b2_uoe_p1_e14_q2",
+        text: "On a Monday morning in August 1911, a man walked out of the Louvre with the painting hidden (2) ____ his coat.",
+        options: ["beneath", "along", "low", "among"],
+        answer: 0,
+        explanation: "\"Beneath his coat\" = under it."
+      },
+      {
+        id: "b2_uoe_p1_e14_q3",
+        text: "The museum was closed that day, and nobody (3) ____ that anything was missing until the following afternoon.",
+        options: ["looked", "regarded", "attended", "noticed"],
+        answer: 3,
+        explanation: "\"Notice that\" = become aware that."
+      },
+      {
+        id: "b2_uoe_p1_e14_q4",
+        text: "The police questioned everyone, including the young Pablo Picasso, but failed to come up (4) ____ any real evidence.",
+        options: ["to", "for", "with", "on"],
+        answer: 2,
+        explanation: "\"Come up with\" = produce or find."
+      },
+      {
+        id: "b2_uoe_p1_e14_q5",
+        text: "Newspapers around the world printed the picture on their front pages, and thousands of people queued just to (5) ____ at the empty space on the wall.",
+        options: ["view", "watch", "observe", "stare"],
+        answer: 3,
+        explanation: "\"Stare at\". The other verbs are not followed by \"at\"."
+      },
+      {
+        id: "b2_uoe_p1_e14_q6",
+        text: "Two years later the thief, an Italian who had once worked at the museum, was finally (6) ____ when he tried to sell the painting in Florence.",
+        options: ["reached", "gripped", "caught", "touched"],
+        answer: 2,
+        explanation: "\"Catch a thief\" is the correct collocation."
+      },
+      {
+        id: "b2_uoe_p1_e14_q7",
+        text: "He (7) ____ that he had only wanted to return it to Italy.",
+        options: ["told", "claimed", "informed", "persuaded"],
+        answer: 1,
+        explanation: "\"Claim that\" = say that something is true without proving it. The other verbs need a person as object."
+      },
+      {
+        id: "b2_uoe_p1_e14_q8",
+        text: "By the time the Mona Lisa went back to Paris, she had become the best-(8) ____ face on the planet.",
+        options: ["seen", "known", "heard", "aware"],
+        answer: 1,
+        explanation: "\"Best-known\" is the superlative of \"well-known\"."
+      }
+    ]
+  },
+  {
+    title: "Why We Love Spicy Food",
+    text_preview: "Biting into a chilli should be an unpleasant experience, yet about a third of the world's population eats them every day...",
+    reading_text: `<h2>Why We Love Spicy Food</h2>
+<p>Biting into a chilli should be an unpleasant experience. The plant produces a chemical that (1) ____ a message of pain to the brain, exactly as if your mouth were on fire. Its purpose is to (2) ____ animals from eating the seeds. Yet about a third of the world's population eats chillies every day, and enjoys it.</p>
+<p>Scientists have (3) ____ forward several explanations. When we feel pain, the body releases natural painkillers which leave us with a feeling of pleasure. In (4) ____ words, we enjoy the relief rather than the pain itself. Psychologists compare it to riding a roller coaster: we experience danger, but we are fully (5) ____ that nothing bad will happen.</p>
+<p>Culture also (6) ____ a part. Children in Mexico or India are not born with a love of spicy food. They (7) ____ get used to it by watching the adults around them. So if you can't (8) ____ the heat now, don't give up. With a little practice, you may learn to love it.</p>`,
+    questions: [
+      {
+        id: "b2_uoe_p1_e15_q1",
+        text: "The plant produces a chemical that (1) ____ a message of pain to the brain, exactly as if your mouth were on fire.",
+        options: ["sends", "puts", "throws", "leaves"],
+        answer: 0,
+        explanation: "\"Send a message to\" is the natural combination."
+      },
+      {
+        id: "b2_uoe_p1_e15_q2",
+        text: "Its purpose is to (2) ____ animals from eating the seeds.",
+        options: ["forbid", "avoid", "deny", "prevent"],
+        answer: 3,
+        explanation: "\"Prevent somebody from doing something\". \"Avoid\" and \"forbid\" don't use this structure here."
+      },
+      {
+        id: "b2_uoe_p1_e15_q3",
+        text: "Scientists have (3) ____ forward several explanations.",
+        options: ["set", "laid", "held", "put"],
+        answer: 3,
+        explanation: "\"Put forward an explanation\" = suggest it."
+      },
+      {
+        id: "b2_uoe_p1_e15_q4",
+        text: "In (4) ____ words, we enjoy the relief rather than the pain itself.",
+        options: ["different", "further", "other", "another"],
+        answer: 2,
+        explanation: "\"In other words\" introduces another way of saying something."
+      },
+      {
+        id: "b2_uoe_p1_e15_q5",
+        text: "Psychologists compare it to riding a roller coaster: we experience danger, but we are fully (5) ____ that nothing bad will happen.",
+        options: ["known", "familiar", "aware", "recognised"],
+        answer: 2,
+        explanation: "\"Be aware that\" = know."
+      },
+      {
+        id: "b2_uoe_p1_e15_q6",
+        text: "Culture also (6) ____ a part.",
+        options: ["makes", "plays", "does", "gives"],
+        answer: 1,
+        explanation: "\"Play a part\" = have an influence."
+      },
+      {
+        id: "b2_uoe_p1_e15_q7",
+        text: "They (7) ____ get used to it by watching the adults around them.",
+        options: ["gradually", "hardly", "lately", "scarcely"],
+        answer: 0,
+        explanation: "\"Gradually\" = little by little. \"Hardly\" and \"scarcely\" mean almost not."
+      },
+      {
+        id: "b2_uoe_p1_e15_q8",
+        text: "So if you can't (8) ____ the heat now, don't give up.",
+        options: ["hold", "stand", "carry", "support"],
+        answer: 1,
+        explanation: "\"Can't stand\" = dislike very much or be unable to bear."
+      }
+    ]
+  },
+  {
+    title: "Life on a Canal Boat",
+    text_preview: "When the rent on her flat went up for the third time, Rachel Moss decided to do something drastic...",
+    reading_text: `<h2>Life on a Canal Boat</h2>
+<p>When the rent on her flat went up for the third time, Rachel Moss decided to do something drastic. She sold most of her (1) ____, borrowed some money from her brother and bought a twenty-metre boat. She has (2) ____ aboard ever since.</p>
+<p>Life on the water is not as romantic as people (3) ____ to think. Everything you own has to fit into a space no wider than a train carriage, and in winter you have to get up early to (4) ____ the stove. Rachel must also move every two weeks, as she doesn't pay for a permanent place. 'At first I found it exhausting,' she admits, 'but now I (5) ____ forward to it. How many people can (6) ____ up to a different view whenever they like?'</p>
+<p>What she values most is the community. (7) ____ boat people are always on the move, they help each other in a way that she had never experienced on land. When her engine (8) ____ down last January, three strangers spent the whole day repairing it.</p>`,
+    questions: [
+      {
+        id: "b2_uoe_p1_e16_q1",
+        text: "She sold most of her (1) ____, borrowed some money from her brother and bought a twenty-metre boat.",
+        options: ["owners", "belongings", "possession", "goodness"],
+        answer: 1,
+        explanation: "\"Belongings\" = the things that you own. \"Possession\" would need to be plural."
+      },
+      {
+        id: "b2_uoe_p1_e16_q2",
+        text: "She has (2) ____ aboard ever since.",
+        options: ["stood", "kept", "lived", "held"],
+        answer: 2,
+        explanation: "\"Live aboard\" a boat. \"Ever since\" needs the present perfect of a continuing state."
+      },
+      {
+        id: "b2_uoe_p1_e16_q3",
+        text: "Life on the water is not as romantic as people (3) ____ to think.",
+        options: ["tend", "use", "lean", "intend"],
+        answer: 0,
+        explanation: "\"Tend to do something\" = usually do it."
+      },
+      {
+        id: "b2_uoe_p1_e16_q4",
+        text: "Everything you own has to fit into a space no wider than a train carriage, and in winter you have to get up early to (4) ____ the stove.",
+        options: ["light", "burn", "shine", "set"],
+        answer: 0,
+        explanation: "\"Light the stove\" = make it start burning."
+      },
+      {
+        id: "b2_uoe_p1_e16_q5",
+        text: "'At first I found it exhausting,' she admits, 'but now I (5) ____ forward to it.",
+        options: ["see", "wait", "expect", "look"],
+        answer: 3,
+        explanation: "\"Look forward to\" = be excited about something in the future."
+      },
+      {
+        id: "b2_uoe_p1_e16_q6",
+        text: "How many people can (6) ____ up to a different view whenever they like?'",
+        options: ["rise", "wake", "raise", "stand"],
+        answer: 1,
+        explanation: "\"Wake up to a view\" = see it when you open your eyes."
+      },
+      {
+        id: "b2_uoe_p1_e16_q7",
+        text: "(7) ____ boat people are always on the move, they help each other in a way that she had never experienced on land.",
+        options: ["Despite", "However", "Unlike", "Although"],
+        answer: 3,
+        explanation: "\"Although\" + subject + verb. \"Despite\" needs a noun or -ing."
+      },
+      {
+        id: "b2_uoe_p1_e16_q8",
+        text: "When her engine (8) ____ down last January, three strangers spent the whole day repairing it.",
+        options: ["fell", "went", "broke", "turned"],
+        answer: 2,
+        explanation: "\"Break down\" = stop working (machines)."
+      }
+    ]
+  },
+  {
+    title: "The Benefits of Being Bored",
+    text_preview: "Few parents enjoy hearing the words \"I'm bored\", and most of us will do anything to avoid the feeling...",
+    reading_text: `<h2>The Benefits of Being Bored</h2>
+<p>Few parents enjoy hearing the words 'I'm bored', and most of us will go to great (1) ____ to avoid the feeling. We check our phones in the lift, in the queue and even in the bathroom. However, a growing (2) ____ of research suggests that boredom may actually be good for us.</p>
+<p>In one study, volunteers were asked to (3) ____ out an extremely dull task, such as copying numbers from a telephone book. Afterwards, they were given a test which (4) ____ them to think of unusual uses for everyday objects. They came up with far more ideas than a second group who had gone (5) ____ to the test.</p>
+<p>The explanation seems to be that when nothing outside holds our (6) ____, the mind begins to wander, and that is when it makes unexpected connections. Many writers and scientists have had their best ideas while doing nothing in (7) ____. So the next time you find yourself with ten empty minutes, try to (8) ____ the temptation to reach for your phone.</p>`,
+    questions: [
+      {
+        id: "b2_uoe_p1_e17_q1",
+        text: "Few parents enjoy hearing the words 'I'm bored', and most of us will go to great (1) ____ to avoid the feeling.",
+        options: ["distances", "ways", "widths", "lengths"],
+        answer: 3,
+        explanation: "\"Go to great lengths\" = make a big effort."
+      },
+      {
+        id: "b2_uoe_p1_e17_q2",
+        text: "However, a growing (2) ____ of research suggests that boredom may actually be good for us.",
+        options: ["crowd", "group", "team", "body"],
+        answer: 3,
+        explanation: "\"A body of research\" = a large amount of it."
+      },
+      {
+        id: "b2_uoe_p1_e17_q3",
+        text: "In one study, volunteers were asked to (3) ____ out an extremely dull task, such as copying numbers from a telephone book.",
+        options: ["carry", "bring", "take", "hold"],
+        answer: 0,
+        explanation: "\"Carry out a task\" = do it."
+      },
+      {
+        id: "b2_uoe_p1_e17_q4",
+        text: "Afterwards, they were given a test which (4) ____ them to think of unusual uses for everyday objects.",
+        options: ["demanded", "insisted", "required", "suggested"],
+        answer: 2,
+        explanation: "\"Require somebody to do something\". \"Insist\" and \"demand\" don't use this structure."
+      },
+      {
+        id: "b2_uoe_p1_e17_q5",
+        text: "They came up with far more ideas than a second group who had gone (5) ____ to the test.",
+        options: ["sudden", "instant", "straight", "upright"],
+        answer: 2,
+        explanation: "\"Go straight to\" = without doing anything else first."
+      },
+      {
+        id: "b2_uoe_p1_e17_q6",
+        text: "The explanation seems to be that when nothing outside holds our (6) ____, the mind begins to wander, and that is when it makes unexpected connections.",
+        options: ["awareness", "attention", "notice", "care"],
+        answer: 1,
+        explanation: "\"Hold somebody's attention\" is the correct collocation."
+      },
+      {
+        id: "b2_uoe_p1_e17_q7",
+        text: "Many writers and scientists have had their best ideas while doing nothing in (7) ____.",
+        options: ["special", "particular", "detail", "precise"],
+        answer: 1,
+        explanation: "\"Nothing in particular\" = nothing special."
+      },
+      {
+        id: "b2_uoe_p1_e17_q8",
+        text: "So the next time you find yourself with ten empty minutes, try to (8) ____ the temptation to reach for your phone.",
+        options: ["resist", "refuse", "prevent", "object"],
+        answer: 0,
+        explanation: "\"Resist the temptation\" is the correct collocation."
+      }
+    ]
   }
-
-
 ];

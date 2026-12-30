@@ -149,5 +149,354 @@ export const EXERCISES_A2_LISTENING_P5 = [
       ["G", "Amy", "No, the shops will be full of people. Let's get some bikes and ride around the park."],
       ["B", "Jack", "Perfect! I can't wait!"]
     ]
+  },
+  {
+    title: "A day at the festival",
+    text_preview: "You will hear two friends talking about a food festival. What did each person eat?",
+    audio: "js/data/A2/listening/audio/p5_6.mp3",
+    context: "You will hear Sara telling Dylan about a food festival. What did each person in her family eat?",
+    left_title: "People",
+    right_title: "Food",
+    questions: [
+      {
+        id: "a2_l_p5_e6_q21",
+        num: 21,
+        item: "Sara",
+        answer: "F",
+        explanation: "She wanted the curry, but it was finished, so she had noodles."
+      },
+      {
+        id: "a2_l_p5_e6_q22",
+        num: 22,
+        item: "Her mum",
+        answer: "E",
+        explanation: "She doesn't like hot food when the weather is hot, so she had a salad."
+      },
+      {
+        id: "a2_l_p5_e6_q23",
+        num: 23,
+        item: "Her dad",
+        answer: "B",
+        explanation: "He always has steak, but this time he tried the fish."
+      },
+      {
+        id: "a2_l_p5_e6_q24",
+        num: 24,
+        item: "Her brother",
+        answer: "C",
+        explanation: "He only wanted something sweet: pancakes with chocolate."
+      },
+      {
+        id: "a2_l_p5_e6_q25",
+        num: 25,
+        item: "Her grandmother",
+        answer: "H",
+        explanation: "She had soup because she had a problem with a tooth."
+      }
+    ],
+    options: {
+      A: "pizza",
+      B: "fish",
+      C: "pancakes",
+      D: "steak",
+      E: "salad",
+      F: "noodles",
+      G: "curry",
+      H: "soup"
+    },
+    script: [
+      ["B", "Dylan", "Hi, Sara. How was the food festival yesterday? Did you eat a lot?"],
+      ["G", "Sara", "Yes! There was food from all over the world. I wanted to try the Indian curry, but it was finished when I got there. So I had some noodles. They were delicious."],
+      ["B", "Dylan", "And your mum? Did she have noodles too?"],
+      ["G", "Sara", "No, it was very hot, and she doesn't like hot food in the summer. She just had a big salad."],
+      ["B", "Dylan", "I'm sure your dad had a steak. He always has steak!"],
+      ["G", "Sara", "Not this time! There was a man cooking fish on a fire, and it smelled so good. Dad had two plates of it!"],
+      ["B", "Dylan", "And what about your little brother? He only eats pizza, doesn't he?"],
+      ["G", "Sara", "There was a pizza stand, but he wanted something sweet. He had pancakes with chocolate. It was all over his face!"],
+      ["B", "Dylan", "That sounds like Billy! And did your grandmother go with you?"],
+      ["G", "Sara", "Yes, but she had a problem with a tooth, so she couldn't eat much. She had some soup. She said it was the best soup of her life."],
+      ["B", "Dylan", "I want to go next year!"]
+    ]
+  },
+  {
+    title: "Jobs at home",
+    text_preview: "You will hear a father and daughter talking about jobs at home. What will each person do?",
+    audio: "js/data/A2/listening/audio/p5_7.mp3",
+    context: "You will hear Mia and her dad talking about jobs at home. What will each person do today?",
+    left_title: "People",
+    right_title: "Jobs",
+    questions: [
+      {
+        id: "a2_l_p5_e7_q21",
+        num: 21,
+        item: "Mia",
+        answer: "D",
+        explanation: "She washed the car last week, so today she will clean the windows."
+      },
+      {
+        id: "a2_l_p5_e7_q22",
+        num: 22,
+        item: "Dad",
+        answer: "B",
+        explanation: "He says that he will cook lunch."
+      },
+      {
+        id: "a2_l_p5_e7_q23",
+        num: 23,
+        item: "Mum",
+        answer: "G",
+        explanation: "She will go to the supermarket on her way home from work."
+      },
+      {
+        id: "a2_l_p5_e7_q24",
+        num: 24,
+        item: "Harry",
+        answer: "H",
+        explanation: "Harry always walks the dog, and he will do it today."
+      },
+      {
+        id: "a2_l_p5_e7_q25",
+        num: 25,
+        item: "Aunt Sue",
+        answer: "C",
+        explanation: "She likes gardens, so she will cut the grass."
+      }
+    ],
+    options: {
+      A: "wash the clothes",
+      B: "cook lunch",
+      C: "cut the grass",
+      D: "clean the windows",
+      E: "wash the car",
+      F: "make the beds",
+      G: "do the shopping",
+      H: "walk the dog"
+    },
+    script: [
+      ["M", "Dad", "Right, Mia. Your grandparents are coming this afternoon, and the house is terrible! Everybody has to help."],
+      ["G", "Mia", "OK, Dad. What shall I do? I washed the car last week."],
+      ["M", "Dad", "Yes, the car is still clean. Can you clean the windows, please? I can't see the garden!"],
+      ["G", "Mia", "No problem. And what are you going to do?"],
+      ["M", "Dad", "I'll cook lunch. I'm going to make a big chicken pie."],
+      ["G", "Mia", "Is there any chicken?"],
+      ["M", "Dad", "Not yet! Your mum will do the shopping on her way home from work. She finishes at eleven."],
+      ["G", "Mia", "What about Harry? He never makes his bed!"],
+      ["M", "Dad", "I made all the beds this morning. But the dog needs a long walk before the visitors arrive. Harry can do that. He likes walking the dog."],
+      ["G", "Mia", "And the garden, Dad? The grass is so long!"],
+      ["M", "Dad", "Aunt Sue is coming early. She loves gardens, and she says she'll cut the grass for us."],
+      ["G", "Mia", "Great! And who's going to wash all these clothes?"],
+      ["M", "Dad", "Nobody! We'll put them in the bedroom and close the door."]
+    ]
+  },
+  {
+    title: "Where are they from?",
+    text_preview: "You will hear two friends talking about a language school. Where is each student from?",
+    audio: "js/data/A2/listening/audio/p5_8.mp3",
+    context: "You will hear Nora telling Luke about her new classmates at a language school. Which country is each person from?",
+    left_title: "Classmates",
+    right_title: "Countries",
+    questions: [
+      {
+        id: "a2_l_p5_e8_q21",
+        num: 21,
+        item: "Kenji",
+        answer: "E",
+        explanation: "His name is Japanese, but he was born in Brazil."
+      },
+      {
+        id: "a2_l_p5_e8_q22",
+        num: 22,
+        item: "Paula",
+        answer: "H",
+        explanation: "She lived in Spain, but she is Italian."
+      },
+      {
+        id: "a2_l_p5_e8_q23",
+        num: 23,
+        item: "Omar",
+        answer: "G",
+        explanation: "He showed them photos of his home in Cairo, in Egypt."
+      },
+      {
+        id: "a2_l_p5_e8_q24",
+        num: 24,
+        item: "Lena",
+        answer: "D",
+        explanation: "People think she is German, but she is from Norway."
+      },
+      {
+        id: "a2_l_p5_e8_q25",
+        num: 25,
+        item: "Chloe",
+        answer: "F",
+        explanation: "She speaks French, but she is from Canada."
+      }
+    ],
+    options: {
+      A: "Spain",
+      B: "France",
+      C: "Japan",
+      D: "Norway",
+      E: "Brazil",
+      F: "Canada",
+      G: "Egypt",
+      H: "Italy"
+    },
+    script: [
+      ["B", "Luke", "How's your new language school, Nora? Have you made any friends?"],
+      ["G", "Nora", "Yes, lots! They're all from different countries. I sit next to a boy called Kenji."],
+      ["B", "Luke", "Is he from Japan?"],
+      ["G", "Nora", "That's what I thought! His grandparents were Japanese, but he was born in Brazil and he lives there."],
+      ["B", "Luke", "Interesting! And who's this in the photo?"],
+      ["G", "Nora", "That's Paula. She's so funny. She lived in Spain for a year, so she speaks good Spanish, but she's from Italy."],
+      ["B", "Luke", "And the tall boy with the camera?"],
+      ["G", "Nora", "That's Omar. He takes photos of everything. He showed us some beautiful pictures of his home in Egypt. I'd love to go there!"],
+      ["B", "Luke", "What about the teacher?"],
+      ["G", "Nora", "She's English, of course! But the girl next to her is Lena. Everybody thinks she's German, but she's from Norway. She says it's dark there all day in winter."],
+      ["B", "Luke", "Wow! Is there anyone from France?"],
+      ["G", "Nora", "No. Chloe speaks French, but she isn't French. She comes from Canada. She's going to teach me to skate!"],
+      ["B", "Luke", "Can I come to your school too?"]
+    ]
+  },
+  {
+    title: "School clubs",
+    text_preview: "You will hear two friends talking about new clubs at school. Which club will each person join?",
+    audio: "js/data/A2/listening/audio/p5_9.mp3",
+    context: "You will hear Ella and Jacob talking about school clubs. Which club will each person join this year?",
+    left_title: "Students",
+    right_title: "Clubs",
+    questions: [
+      {
+        id: "a2_l_p5_e9_q21",
+        num: 21,
+        item: "Ella",
+        answer: "A",
+        explanation: "She did drama last year, but she wants to do something different: chess."
+      },
+      {
+        id: "a2_l_p5_e9_q22",
+        num: 22,
+        item: "Jacob",
+        answer: "E",
+        explanation: "He loves food, so he is going to join the cooking club."
+      },
+      {
+        id: "a2_l_p5_e9_q23",
+        num: 23,
+        item: "Marcus",
+        answer: "D",
+        explanation: "He wants to get fit for football, so he will do running."
+      },
+      {
+        id: "a2_l_p5_e9_q24",
+        num: 24,
+        item: "Freya",
+        answer: "F",
+        explanation: "She got a camera for her birthday."
+      },
+      {
+        id: "a2_l_p5_e9_q25",
+        num: 25,
+        item: "Daniel",
+        answer: "H",
+        explanation: "He can't sing, but he draws very well, so he will do art."
+      }
+    ],
+    options: {
+      A: "chess",
+      B: "football",
+      C: "drama",
+      D: "running",
+      E: "cooking",
+      F: "photography",
+      G: "music",
+      H: "art"
+    },
+    script: [
+      ["G", "Ella", "Look, Jacob, here's the list of school clubs for this year. What are you going to do?"],
+      ["B", "Jacob", "I don't know. Are you going to do drama again, Ella?"],
+      ["G", "Ella", "No, I did that last year. I want to do something different. My grandpa taught me to play chess this summer, so I'm going to join the chess club."],
+      ["B", "Jacob", "Cool! Well, I love food, so maybe I'll do cooking."],
+      ["G", "Ella", "You always burn the toast!"],
+      ["B", "Jacob", "That's why I need a club! OK, I'm going to write my name down for cooking."],
+      ["G", "Ella", "What about Marcus? He's in the football team, isn't he?"],
+      ["B", "Jacob", "Yes, but the trainer says he's too slow! So he's going to go to the running club."],
+      ["G", "Ella", "Poor Marcus! And Freya? She plays the piano so well."],
+      ["B", "Jacob", "She does, but she doesn't want to do music at school. She got a camera for her birthday, so she'll do photography."],
+      ["G", "Ella", "And your brother, Daniel? Is he going to sing?"],
+      ["B", "Jacob", "Daniel can't sing at all! But he draws really well, so he wants to join the art club."],
+      ["G", "Ella", "We'll all have lots of things to talk about!"]
+    ]
+  },
+  {
+    title: "Finding things",
+    text_preview: "You will hear a teacher talking to a student about lost things. Where was each thing?",
+    audio: "js/data/A2/listening/audio/p5_10.mp3",
+    context: "You will hear a teacher, Mrs Young, talking to Robbie about lost things. Where did they find each thing?",
+    left_title: "Things",
+    right_title: "Places",
+    questions: [
+      {
+        id: "a2_l_p5_e10_q21",
+        num: 21,
+        item: "the umbrella",
+        answer: "D",
+        explanation: "The driver found the umbrella on the school bus."
+      },
+      {
+        id: "a2_l_p5_e10_q22",
+        num: 22,
+        item: "the watch",
+        answer: "B",
+        explanation: "It was in the bathroom, next to the soap."
+      },
+      {
+        id: "a2_l_p5_e10_q23",
+        num: 23,
+        item: "the football boots",
+        answer: "F",
+        explanation: "They were in the car park, under a car."
+      },
+      {
+        id: "a2_l_p5_e10_q24",
+        num: 24,
+        item: "the glasses",
+        answer: "H",
+        explanation: "They were inside a book in the library."
+      },
+      {
+        id: "a2_l_p5_e10_q25",
+        num: 25,
+        item: "the jacket",
+        answer: "C",
+        explanation: "It was on the piano in the music room."
+      }
+    ],
+    options: {
+      A: "playground",
+      B: "bathroom",
+      C: "music room",
+      D: "bus",
+      E: "kitchen",
+      F: "car park",
+      G: "gym",
+      H: "library"
+    },
+    script: [
+      ["B", "Robbie", "Good morning, Mrs Young. Did you want to see me?"],
+      ["F", "Mrs Young", "Yes, Robbie. Can you help me? This box is full of lost things. I want to write where we found them all."],
+      ["B", "Robbie", "OK. That umbrella is mine! I thought I left it in the playground."],
+      ["F", "Mrs Young", "No, it was on the bus. The driver gave it to me yesterday."],
+      ["B", "Robbie", "Thank you! And whose is that watch?"],
+      ["F", "Mrs Young", "I don't know. The cleaner found it in the bathroom, next to the soap."],
+      ["B", "Robbie", "I think it's Miss Hill's. And these football boots are Jamie's. Were they in the gym?"],
+      ["F", "Mrs Young", "No. It's very strange. They were in the car park, under my car!"],
+      ["B", "Robbie", "That sounds like Jamie! What about the glasses?"],
+      ["F", "Mrs Young", "Oh, they were in the library, inside a book about sharks. Somebody was really tired!"],
+      ["B", "Robbie", "And that's a nice jacket. It's too big for a student. Is it the cook's?"],
+      ["F", "Mrs Young", "Yes, I think so. But it wasn't in the kitchen. It was in the music room, on the piano."],
+      ["B", "Robbie", "Perhaps he's learning to play!"],
+      ["F", "Mrs Young", "Perhaps he is! Thanks, Robbie. You can take your umbrella now."]
+    ]
   }
 ];

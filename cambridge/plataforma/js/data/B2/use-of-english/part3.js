@@ -205,6 +205,295 @@ export const EXERCISES_B2_UOE_P3 = [
       { "id": "b2_uoe_p3_e12_q23", "text": "...does not have to result in environmental (23) ____. [DESTROY]", "answer": "DESTRUCTION", "explanation": "Noun form required after 'environmental': 'destruction'." },
       { "id": "b2_uoe_p3_e12_q24", "text": "...create a harmonious (24) ____ between... [EXIST]", "answer": "COEXISTENCE", "explanation": "Noun form incorporating a prefix 'co-' to mean living together: 'coexistence'." }
     ]
+  },
+  {
+    title: "The Power of Colour",
+    text_preview: "Most of us have a favourite colour, but we are often unaware of the influence that colours have on us...",
+    reading_text: `<h2>The Power of Colour</h2>
+<p>Most of us have a favourite colour, but we are often (17) ____ of the influence that colours have on our behaviour. Companies, however, take the matter very (18) ____. Red, for example, is thought to create a feeling of urgency, which is why it is so common in the (19) ____ we see during the sales. Blue, on the other hand, suggests honesty and (20) ____, and is used by many banks.</p>
+<p>There is some (21) ____ evidence that colours affect our bodies as well. In one experiment, people sitting in a blue room felt (22) ____ colder than those in a red one, although the temperature was identical. It would be (23) ____, though, to say that everybody reacts in the same way. The (24) ____ of a colour can change completely from one culture to another: in some countries white is worn at weddings, and in others it is a sign of sadness.</p>`,
+    questions: [
+      {
+        id: "b2_uoe_p3_x13_q17",
+        text: "Most of us have a favourite colour, but we are often (17) ____ of the influence that colours have on our behaviour. [AWARE]",
+        answer: "UNAWARE",
+        explanation: "The negative adjective is needed: we don't notice it, so we are \"unaware\"."
+      },
+      {
+        id: "b2_uoe_p3_x13_q18",
+        text: "Companies, however, take the matter very (18) ____. [SERIOUS]",
+        answer: "SERIOUSLY",
+        explanation: "An adverb is needed after the verb: \"take something seriously\"."
+      },
+      {
+        id: "b2_uoe_p3_x13_q19",
+        text: "Red, for example, is thought to create a feeling of urgency, which is why it is so common in the (19) ____ we see during the sales. [ADVERTISE]",
+        answer: "ADVERTISEMENTS/ADVERTISING/ADVERTS",
+        explanation: "A noun is needed: \"the advertisements we see\"."
+      },
+      {
+        id: "b2_uoe_p3_x13_q20",
+        text: "Blue, on the other hand, suggests honesty and (20) ____, and is used by many banks. [RELY]",
+        answer: "RELIABILITY",
+        explanation: "A noun is needed after \"honesty and\"."
+      },
+      {
+        id: "b2_uoe_p3_x13_q21",
+        text: "There is some (21) ____ evidence that colours affect our bodies as well. [SCIENCE]",
+        answer: "SCIENTIFIC",
+        explanation: "An adjective is needed before \"evidence\"."
+      },
+      {
+        id: "b2_uoe_p3_x13_q22",
+        text: "In one experiment, people sitting in a blue room felt (22) ____ colder than those in a red one, although the temperature was identical. [NOTICE]",
+        answer: "NOTICEABLY",
+        explanation: "An adverb is needed to modify \"colder\"."
+      },
+      {
+        id: "b2_uoe_p3_x13_q23",
+        text: "It would be (23) ____, though, to say that everybody reacts in the same way. [LEAD]",
+        answer: "MISLEADING",
+        explanation: "\"Misleading\" = giving the wrong idea."
+      },
+      {
+        id: "b2_uoe_p3_x13_q24",
+        text: "The (24) ____ of a colour can change completely from one culture to another: in some countries white is worn at weddings, and in others it is a sign of sadness. [SIGNIFY]",
+        answer: "SIGNIFICANCE",
+        explanation: "A noun is needed: \"the significance of a colour\" = its meaning."
+      }
+    ]
+  },
+  {
+    title: "Overcoming a Fear of Flying",
+    text_preview: "Statistically, flying is by far the safest way to travel, yet a surprising number of people are terrified of it...",
+    reading_text: `<h2>Overcoming a Fear of Flying</h2>
+<p>Statistically, flying is by far the safest way to travel, yet a (17) ____ number of people are terrified of it. For some, the fear is so strong that they have never been on an (18) ____ flight, and have turned down jobs as a result.</p>
+<p>Several airlines now offer courses for (19) ____ passengers. These usually begin with an (20) ____ by a pilot of how a plane stays in the air and what causes the strange noises that people find so (21) ____. In the afternoon, a psychologist teaches breathing techniques, and the day ends with a short flight.</p>
+<p>The results are impressive. Around ninety per cent of people who take the course are able to fly (22) ____ afterwards. 'I used to think that my fear was a (23) ____,' says Martin Crowe, who flew for the first time at the age of fifty. 'Now I see it as something (24) ____ normal that can be dealt with. I've just booked a trip to Japan!'</p>`,
+    questions: [
+      {
+        id: "b2_uoe_p3_x14_q17",
+        text: "Statistically, flying is by far the safest way to travel, yet a (17) ____ number of people are terrified of it. [SURPRISE]",
+        answer: "SURPRISING",
+        explanation: "An adjective is needed before \"number\"."
+      },
+      {
+        id: "b2_uoe_p3_x14_q18",
+        text: "For some, the fear is so strong that they have never been on an (18) ____ flight, and have turned down jobs as a result. [NATION]",
+        answer: "INTERNATIONAL",
+        explanation: "The adjective formed with the prefix \"inter-\"."
+      },
+      {
+        id: "b2_uoe_p3_x14_q19",
+        text: "Several airlines now offer courses for (19) ____ passengers. [ANXIETY]",
+        answer: "ANXIOUS",
+        explanation: "An adjective is needed to describe the passengers."
+      },
+      {
+        id: "b2_uoe_p3_x14_q20",
+        text: "These usually begin with an (20) ____ by a pilot of how a plane stays in the air and what causes the strange noises that people find so (21) ____. [EXPLAIN]",
+        answer: "EXPLANATION",
+        explanation: "A noun is needed after \"an\"."
+      },
+      {
+        id: "b2_uoe_p3_x14_q21",
+        text: "These usually begin with an (20) ____ by a pilot of how a plane stays in the air and what causes the strange noises that people find so (21) ____. [WORRY]",
+        answer: "WORRYING",
+        explanation: "\"Find something worrying\": the -ing adjective describes the noises."
+      },
+      {
+        id: "b2_uoe_p3_x14_q22",
+        text: "Around ninety per cent of people who take the course are able to fly (22) ____ afterwards. [COMFORT]",
+        answer: "COMFORTABLY",
+        explanation: "An adverb is needed after the verb \"fly\"."
+      },
+      {
+        id: "b2_uoe_p3_x14_q23",
+        text: "'I used to think that my fear was a (23) ____,' says Martin Crowe, who flew for the first time at the age of fifty. [WEAK]",
+        answer: "WEAKNESS",
+        explanation: "A noun is needed after \"a\"."
+      },
+      {
+        id: "b2_uoe_p3_x14_q24",
+        text: "'Now I see it as something (24) ____ normal that can be dealt with. [PERFECT]",
+        answer: "PERFECTLY",
+        explanation: "An adverb is needed to modify the adjective \"normal\"."
+      }
+    ]
+  },
+  {
+    title: "A Career in Archaeology",
+    text_preview: "Films have given us an exciting picture of archaeologists, but the reality of the job is rather different...",
+    reading_text: `<h2>A Career in Archaeology</h2>
+<p>Films have given us an exciting picture of archaeologists, who jump from moving trains and escape from (17) ____ snakes. The reality is rather different. Most of the work is slow and (18) ____, and it often takes place in terrible weather.</p>
+<p>Before any digging can begin, months of (19) ____ are necessary. Once the work is under way, every object, however small, has to be cleaned, measured and photographed. A piece of broken pot may look (20) ____ to you or me, but to an expert it can provide (21) ____ information about what people ate and who they traded with.</p>
+<p>(22) ____, jobs are hard to find, and salaries are low. So why do people do it? 'It's the thrill of (23) ____,' says Lena Ortiz, who has worked on sites in four countries. 'Last summer I picked up a child's toy that nobody had touched for two thousand years. For a moment, all that time simply (24) ____.'</p>`,
+    questions: [
+      {
+        id: "b2_uoe_p3_x15_q17",
+        text: "Films have given us an exciting picture of archaeologists, who jump from moving trains and escape from (17) ____ snakes. [POISON]",
+        answer: "POISONOUS",
+        explanation: "An adjective is needed to describe the snakes."
+      },
+      {
+        id: "b2_uoe_p3_x15_q18",
+        text: "Most of the work is slow and (18) ____, and it often takes place in terrible weather. [REPEAT]",
+        answer: "REPETITIVE",
+        explanation: "An adjective is needed after \"slow and\"."
+      },
+      {
+        id: "b2_uoe_p3_x15_q19",
+        text: "Before any digging can begin, months of (19) ____ are necessary. [PREPARE]",
+        answer: "PREPARATION",
+        explanation: "A noun is needed after \"months of\"."
+      },
+      {
+        id: "b2_uoe_p3_x15_q20",
+        text: "A piece of broken pot may look (20) ____ to you or me, but to an expert it can provide (21) ____ information about what people ate and who they traded with. [WORTH]",
+        answer: "WORTHLESS",
+        explanation: "The negative adjective: it looks as if it has no value."
+      },
+      {
+        id: "b2_uoe_p3_x15_q21",
+        text: "A piece of broken pot may look (20) ____ to you or me, but to an expert it can provide (21) ____ information about what people ate and who they traded with. [VALUE]",
+        answer: "VALUABLE",
+        explanation: "An adjective is needed before \"information\"."
+      },
+      {
+        id: "b2_uoe_p3_x15_q22",
+        text: "(22) ____, jobs are hard to find, and salaries are low. [FORTUNE]",
+        answer: "UNFORTUNATELY",
+        explanation: "A negative adverb is needed to introduce bad news."
+      },
+      {
+        id: "b2_uoe_p3_x15_q23",
+        text: "'It's the thrill of (23) ____,' says Lena Ortiz, who has worked on sites in four countries. [DISCOVER]",
+        answer: "DISCOVERY",
+        explanation: "A noun is needed after \"the thrill of\"."
+      },
+      {
+        id: "b2_uoe_p3_x15_q24",
+        text: "For a moment, all that time simply (24) ____.' [APPEAR]",
+        answer: "DISAPPEARED",
+        explanation: "A negative verb in the past: the time stopped existing for a moment."
+      }
+    ]
+  },
+  {
+    title: "Living Without Plastic",
+    text_preview: "When the Harper family decided to spend a year without buying any plastic, their friends thought they had gone mad...",
+    reading_text: `<h2>Living Without Plastic</h2>
+<p>When the Harper family decided to spend a year without buying any plastic, their friends thought they had gone mad. 'They told us it was completely (17) ____,' says Jo Harper, 'and for the first two weeks I was sure they were right.'</p>
+<p>Food shopping was the greatest (18) ____. Almost everything in their local supermarket was wrapped in plastic, so they had to find (19) ____ at markets and small shops. They made their own toothpaste, with varying degrees of (20) ____, and gave up crisps altogether.</p>
+<p>There were (21) ____ benefits, however. The family ate more (22) ____, because most snacks were no longer available to them, and they saved a considerable amount of money. They were also touched by the (23) ____ of their neighbours, who began to leave glass jars outside their door.</p>
+<p>The year is over now, but the Harpers have no (24) ____ of going back to their old habits. 'I do miss crisps, though,' Jo confesses.</p>`,
+    questions: [
+      {
+        id: "b2_uoe_p3_x16_q17",
+        text: "'They told us it was completely (17) ____,' says Jo Harper, 'and for the first two weeks I was sure they were right.' [REAL]",
+        answer: "UNREALISTIC",
+        explanation: "The negative adjective: the plan didn't seem possible."
+      },
+      {
+        id: "b2_uoe_p3_x16_q18",
+        text: "Food shopping was the greatest (18) ____. [DIFFICULT]",
+        answer: "DIFFICULTY",
+        explanation: "A noun is needed after \"the greatest\"."
+      },
+      {
+        id: "b2_uoe_p3_x16_q19",
+        text: "Almost everything in their local supermarket was wrapped in plastic, so they had to find (19) ____ at markets and small shops. [ALTERNATE]",
+        answer: "ALTERNATIVES",
+        explanation: "A plural noun is needed: other options."
+      },
+      {
+        id: "b2_uoe_p3_x16_q20",
+        text: "They made their own toothpaste, with varying degrees of (20) ____, and gave up crisps altogether. [SUCCEED]",
+        answer: "SUCCESS",
+        explanation: "A noun is needed after \"degrees of\"."
+      },
+      {
+        id: "b2_uoe_p3_x16_q21",
+        text: "There were (21) ____ benefits, however. [EXPECT]",
+        answer: "UNEXPECTED",
+        explanation: "The negative adjective: they hadn't predicted these benefits."
+      },
+      {
+        id: "b2_uoe_p3_x16_q22",
+        text: "The family ate more (22) ____, because most snacks were no longer available to them, and they saved a considerable amount of money. [HEALTH]",
+        answer: "HEALTHILY",
+        explanation: "An adverb is needed after \"ate more\"."
+      },
+      {
+        id: "b2_uoe_p3_x16_q23",
+        text: "They were also touched by the (23) ____ of their neighbours, who began to leave glass jars outside their door. [GENEROUS]",
+        answer: "GENEROSITY",
+        explanation: "A noun is needed after \"the\"."
+      },
+      {
+        id: "b2_uoe_p3_x16_q24",
+        text: "The year is over now, but the Harpers have no (24) ____ of going back to their old habits. [INTEND]",
+        answer: "INTENTION",
+        explanation: "\"Have no intention of doing something\" = not plan to do it."
+      }
+    ]
+  },
+  {
+    title: "The Art of Fireworks",
+    text_preview: "For most of us, a firework display is a few minutes of noise and colour. For Yuto Mori, it is the result of a year's work...",
+    reading_text: `<h2>The Art of Fireworks</h2>
+<p>For most of us, a firework display is a few minutes of noise and colour. For Yuto Mori, it is the result of a year's work. He belongs to a family of (17) ____ firework makers whose (18) ____ has been passed down for six generations.</p>
+<p>Each firework is made by hand. Small balls of chemicals are placed very (19) ____ inside a paper shell, and the (20) ____ of these balls decides the shape that we see in the sky. One mistake can be extremely (21) ____, so Yuto and his team wear special cotton clothes and never work when they are tired.</p>
+<p>(22) ____, fireworks in Japan are launched in summer, when enormous crowds gather beside the rivers. The (23) ____ applause is usually for the finale, but Yuto himself prefers the moment just after it. 'Everything goes dark, and there is complete (24) ____,' he says. 'That's when I know whether people have really felt something.'</p>`,
+    questions: [
+      {
+        id: "b2_uoe_p3_x17_q17",
+        text: "He belongs to a family of (17) ____ firework makers whose (18) ____ has been passed down for six generations. [PROFESSION]",
+        answer: "PROFESSIONAL",
+        explanation: "An adjective is needed before \"firework makers\"."
+      },
+      {
+        id: "b2_uoe_p3_x17_q18",
+        text: "He belongs to a family of (17) ____ firework makers whose (18) ____ has been passed down for six generations. [KNOW]",
+        answer: "KNOWLEDGE",
+        explanation: "A noun is needed after \"whose\"."
+      },
+      {
+        id: "b2_uoe_p3_x17_q19",
+        text: "Small balls of chemicals are placed very (19) ____ inside a paper shell, and the (20) ____ of these balls decides the shape that we see in the sky. [CARE]",
+        answer: "CAREFULLY",
+        explanation: "An adverb is needed to describe how they are placed."
+      },
+      {
+        id: "b2_uoe_p3_x17_q20",
+        text: "Small balls of chemicals are placed very (19) ____ inside a paper shell, and the (20) ____ of these balls decides the shape that we see in the sky. [ARRANGE]",
+        answer: "ARRANGEMENT",
+        explanation: "A noun is needed after \"the\"."
+      },
+      {
+        id: "b2_uoe_p3_x17_q21",
+        text: "One mistake can be extremely (21) ____, so Yuto and his team wear special cotton clothes and never work when they are tired. [DANGER]",
+        answer: "DANGEROUS",
+        explanation: "An adjective is needed after \"can be extremely\"."
+      },
+      {
+        id: "b2_uoe_p3_x17_q22",
+        text: "(22) ____, fireworks in Japan are launched in summer, when enormous crowds gather beside the rivers. [TRADITION]",
+        answer: "TRADITIONALLY",
+        explanation: "An adverb is needed at the beginning of the sentence."
+      },
+      {
+        id: "b2_uoe_p3_x17_q23",
+        text: "The (23) ____ applause is usually for the finale, but Yuto himself prefers the moment just after it. [LOUD]",
+        answer: "LOUDEST",
+        explanation: "The superlative: the applause for the finale is louder than any other."
+      },
+      {
+        id: "b2_uoe_p3_x17_q24",
+        text: "'Everything goes dark, and there is complete (24) ____,' he says. [SILENT]",
+        answer: "SILENCE",
+        explanation: "A noun is needed after \"complete\"."
+      }
+    ]
   }
-
 ];

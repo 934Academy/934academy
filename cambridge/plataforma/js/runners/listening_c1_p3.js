@@ -1,4 +1,5 @@
 import { saveResult } from '../auth.js';
+import { audioscript } from './audioscript.js';
 
 let exercise = null;
 let answers = {};
@@ -97,6 +98,6 @@ function showReview(exercises) {
       </div>`;
   });
 
-  c.innerHTML = reviewHtml + '</div>';
+  c.innerHTML = reviewHtml + '</div>' + audioscript(exercise.script);
   document.getElementById('btn-back').addEventListener('click', () => finishQuiz(exercises, false));
 }

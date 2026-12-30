@@ -86,5 +86,270 @@ export const EXERCISES_A2_READING_P4 = [
       { id: "a2_r_p4_e5_q23", text: "It opened in London in 1952 and you can (23) ___ see it there today.", options: ["yet", "still", "already"], answer: 1, explanation: "'Still' shows that something continues: the play opened in 1952 and it hasn't stopped." },
       { id: "a2_r_p4_e5_q24", text: "The actors ask the audience to (24) ___ the secret.", options: ["stay", "save", "keep"], answer: 2, explanation: "The expression is 'keep a secret', which means not to tell it to anyone." }
     ]
+  },
+  {
+    title: "The octopus",
+    text_preview: "A short text about a very clever sea animal. Choose the correct word for each gap",
+    first_question: 19,
+    reading_text: `<h2>The octopus</h2>
+<p>The octopus is one of the most (19)___ animals in the sea. It has eight arms, three hearts and blue blood! It can also (20)___ its colour in less than a second, so other animals can't see it.</p>
+<p>Octopuses are very clever. In one zoo, an octopus (21)___ how to open bottles to get the food inside. Another one left its water at night, walked across the floor and ate the fish in the next room. In the morning, nobody could understand (22)___ there were so few fish!</p>
+<p>Most octopuses live (23)___ and don't have a long life. Many of them die when they are one or two years (24)___.</p>`,
+    questions: [
+      {
+        id: "a2_r_p4_e6_q19",
+        text: "The octopus is one of the most (19)___ animals in the sea.",
+        options: ["interested", "bored", "interesting"],
+        answer: 2,
+        explanation: "\"Interesting\" describes the animal. \"Interested\" and \"bored\" describe how a person feels."
+      },
+      {
+        id: "a2_r_p4_e6_q20",
+        text: "It can also (20)___ its colour in less than a second, so other animals can't see it.",
+        options: ["turn", "change", "move"],
+        answer: 1,
+        explanation: "\"Change colour\" is the correct expression."
+      },
+      {
+        id: "a2_r_p4_e6_q21",
+        text: "In one zoo, an octopus (21)___ how to open bottles to get the food inside.",
+        options: ["became", "learned", "said"],
+        answer: 1,
+        explanation: "\"Learned how to\" = started to be able to do something new. \"Became\" and \"said\" are not used with \"how to\" in this way."
+      },
+      {
+        id: "a2_r_p4_e6_q22",
+        text: "In the morning, nobody could understand (22)___ there were so few fish!",
+        options: ["why", "what", "which"],
+        answer: 0,
+        explanation: "They didn't understand the reason, so we use \"why\"."
+      },
+      {
+        id: "a2_r_p4_e6_q23",
+        text: "Most octopuses live (23)___ and don't have a long life.",
+        options: ["only", "single", "alone"],
+        answer: 2,
+        explanation: "\"Live alone\" = without others. \"Only\" and \"single\" can't be used here."
+      },
+      {
+        id: "a2_r_p4_e6_q24",
+        text: "Many of them die when they are one or two years (24)___.",
+        options: ["old", "age", "long"],
+        answer: 0,
+        explanation: "We say \"one or two years old\" to talk about age."
+      }
+    ]
+  },
+  {
+    title: "The history of pizza",
+    text_preview: "A short text about one of the world's favourite foods. Choose the correct word for each gap",
+    first_question: 19,
+    reading_text: `<h2>The history of pizza</h2>
+<p>People have eaten flat bread with different things on (19)___ for thousands of years. But the pizza that we know today comes (20)___ Naples, in Italy. At first it was food for poor people, because it was cheap and they could eat it in the street (21)___ a plate.</p>
+<p>There is a famous story about the pizza Margherita. In 1889, a cook made a pizza for the queen of Italy. It was red, white and green, (22)___ the Italian flag. The queen loved it, and the cook gave the pizza her (23)___.</p>
+<p>Later, Italian families took their recipes to other countries. Today, people all over the world (24)___ millions of pizzas every day.</p>`,
+    questions: [
+      {
+        id: "a2_r_p4_e7_q19",
+        text: "People have eaten flat bread with different things on (19)___ for thousands of years.",
+        options: ["high", "top", "up"],
+        answer: 1,
+        explanation: "\"On top\" means on the highest part of something."
+      },
+      {
+        id: "a2_r_p4_e7_q20",
+        text: "But the pizza that we know today comes (20)___ Naples, in Italy.",
+        options: ["of", "from", "by"],
+        answer: 1,
+        explanation: "We use \"come from\" to say where something started."
+      },
+      {
+        id: "a2_r_p4_e7_q21",
+        text: "At first it was food for poor people, because it was cheap and they could eat it in the street (21)___ a plate.",
+        options: ["instead", "except", "without"],
+        answer: 2,
+        explanation: "They didn't need a plate: \"without a plate\". \"Instead\" needs \"of\"."
+      },
+      {
+        id: "a2_r_p4_e7_q22",
+        text: "It was red, white and green, (22)___ the Italian flag.",
+        options: ["as", "than", "like"],
+        answer: 2,
+        explanation: "We use \"like\" to say that two things are similar."
+      },
+      {
+        id: "a2_r_p4_e7_q23",
+        text: "The queen loved it, and the cook gave the pizza her (23)___.",
+        options: ["name", "word", "letter"],
+        answer: 0,
+        explanation: "The pizza is called Margherita, the same as the queen, so he gave it her name."
+      },
+      {
+        id: "a2_r_p4_e7_q24",
+        text: "Today, people all over the world (24)___ millions of pizzas every day.",
+        options: ["order", "ask", "tell"],
+        answer: 0,
+        explanation: "We \"order\" food in a restaurant or by phone. \"Ask\" needs \"for\"."
+      }
+    ]
+  },
+  {
+    title: "Laura and the sea",
+    text_preview: "A short text about a teenager who sailed around the world. Choose the correct word for each gap",
+    first_question: 19,
+    reading_text: `<h2>Laura and the sea</h2>
+<p>Laura Dekker was born on a boat, and she has always (19)___ being near the sea. She got her first small boat when she was six. When she was thirteen, she told her parents that she wanted to sail around the world (20)___ herself.</p>
+<p>Many people said that she was too young, and she had to (21)___ for permission. In the end, she started her journey in 2010, when she was fourteen. She stopped in many places (22)___ the trip and did her school work on the boat.</p>
+<p>Laura finished her journey in January 2012. She was only sixteen, and she was the (23)___ person to do it alone. She has also (24)___ a book about her adventure.</p>`,
+    questions: [
+      {
+        id: "a2_r_p4_e8_q19",
+        text: "Laura Dekker was born on a boat, and she has always (19)___ being near the sea.",
+        options: ["decided", "wanted", "loved"],
+        answer: 2,
+        explanation: "\"Love doing something\" is correct. \"Want\" and \"decide\" are followed by \"to\" + verb."
+      },
+      {
+        id: "a2_r_p4_e8_q20",
+        text: "When she was thirteen, she told her parents that she wanted to sail around the world (20)___ herself.",
+        options: ["on", "with", "by"],
+        answer: 2,
+        explanation: "\"By herself\" means alone."
+      },
+      {
+        id: "a2_r_p4_e8_q21",
+        text: "Many people said that she was too young, and she had to (21)___ for permission.",
+        options: ["wait", "stay", "expect"],
+        answer: 0,
+        explanation: "We say \"wait for\" something."
+      },
+      {
+        id: "a2_r_p4_e8_q22",
+        text: "She stopped in many places (22)___ the trip and did her school work on the boat.",
+        options: ["while", "during", "between"],
+        answer: 1,
+        explanation: "We use \"during\" + noun (\"the trip\"). \"While\" goes with a subject and a verb."
+      },
+      {
+        id: "a2_r_p4_e8_q23",
+        text: "She was only sixteen, and she was the (23)___ person to do it alone.",
+        options: ["youngest", "younger", "young"],
+        answer: 0,
+        explanation: "We need the superlative: \"the youngest person\"."
+      },
+      {
+        id: "a2_r_p4_e8_q24",
+        text: "She has also (24)___ a book about her adventure.",
+        options: ["wrote", "written", "made"],
+        answer: 1,
+        explanation: "Present perfect: \"has written\" a book. \"Wrote\" is the past simple and we don't \"make\" a book."
+      }
+    ]
+  },
+  {
+    title: "Why do cats sleep so much?",
+    text_preview: "A short text about cats and sleep. Choose the correct word for each gap",
+    first_question: 19,
+    reading_text: `<h2>Why do cats sleep so much?</h2>
+<p>If you have a cat, you know that it (19)___ a lot of time sleeping. Most cats sleep for between twelve and sixteen hours a day, and very young cats sleep even (20)___!</p>
+<p>There is a good reason for this. Long ago, all cats were wild and had to (21)___ their food. Running after small animals is hard work, so they needed to rest. Your cat gets its dinner from a tin, but its body hasn't (22)___.</p>
+<p>Cats don't always sleep deeply. They often keep their ears up, (23)___ to jump if they hear a noise. They also like to be awake early in the morning and in the evening. That's why your cat may (24)___ you up at five o'clock, when you want to stay in bed!</p>`,
+    questions: [
+      {
+        id: "a2_r_p4_e9_q19",
+        text: "If you have a cat, you know that it (19)___ a lot of time sleeping.",
+        options: ["uses", "spends", "passes"],
+        answer: 1,
+        explanation: "\"Spend time doing something\" is the correct expression."
+      },
+      {
+        id: "a2_r_p4_e9_q20",
+        text: "Most cats sleep for between twelve and sixteen hours a day, and very young cats sleep even (20)___!",
+        options: ["more", "much", "most"],
+        answer: 0,
+        explanation: "We use \"even more\" to compare."
+      },
+      {
+        id: "a2_r_p4_e9_q21",
+        text: "Long ago, all cats were wild and had to (21)___ their food.",
+        options: ["hit", "throw", "catch"],
+        answer: 2,
+        explanation: "Wild cats had to catch small animals to eat."
+      },
+      {
+        id: "a2_r_p4_e9_q22",
+        text: "Your cat gets its dinner from a tin, but its body hasn't (22)___.",
+        options: ["become", "moved", "changed"],
+        answer: 2,
+        explanation: "Its body is still the same as in the past: it hasn't changed."
+      },
+      {
+        id: "a2_r_p4_e9_q23",
+        text: "They often keep their ears up, (23)___ to jump if they hear a noise.",
+        options: ["ready", "early", "easy"],
+        answer: 0,
+        explanation: "\"Ready to jump\" = prepared to jump."
+      },
+      {
+        id: "a2_r_p4_e9_q24",
+        text: "That's why your cat may (24)___ you up at five o'clock, when you want to stay in bed!",
+        options: ["get", "wake", "stand"],
+        answer: 1,
+        explanation: "\"Wake someone up\" = make someone stop sleeping."
+      }
+    ]
+  },
+  {
+    title: "The first Olympic Games",
+    text_preview: "A short text about the Olympic Games in the past. Choose the correct word for each gap",
+    first_question: 19,
+    reading_text: `<h2>The first Olympic Games</h2>
+<p>The first Olympic Games (19)___ place in Greece almost three thousand years ago. At the beginning there was only one race, and it was (20)___ 190 metres long. Later, they added more sports, and the games lasted for five days.</p>
+<p>The winners didn't get gold medals. They got a crown made (21)___ leaves, but when they went home, they were very famous. Some of them never had to (22)___ for food again!</p>
+<p>The games stopped for many hundreds of years. Then a Frenchman called Pierre de Coubertin (23)___ to start them again. The first modern Olympic Games were in Athens in 1896. Women couldn't take (24)___ until the next games, in Paris in 1900.</p>`,
+    questions: [
+      {
+        id: "a2_r_p4_e10_q19",
+        text: "The first Olympic Games (19)___ place in Greece almost three thousand years ago.",
+        options: ["had", "took", "made"],
+        answer: 1,
+        explanation: "\"Take place\" means \"happen\". The past is \"took place\"."
+      },
+      {
+        id: "a2_r_p4_e10_q20",
+        text: "At the beginning there was only one race, and it was (20)___ 190 metres long.",
+        options: ["about", "near", "next"],
+        answer: 0,
+        explanation: "\"About 190 metres\" = more or less 190 metres."
+      },
+      {
+        id: "a2_r_p4_e10_q21",
+        text: "They got a crown made (21)___ leaves, but when they went home, they were very famous.",
+        options: ["in", "by", "of"],
+        answer: 2,
+        explanation: "We say \"made of\" to talk about the material."
+      },
+      {
+        id: "a2_r_p4_e10_q22",
+        text: "Some of them never had to (22)___ for food again!",
+        options: ["cost", "buy", "pay"],
+        answer: 2,
+        explanation: "\"Pay for\" something. \"Buy\" and \"cost\" don't go with \"for\" here."
+      },
+      {
+        id: "a2_r_p4_e10_q23",
+        text: "Then a Frenchman called Pierre de Coubertin (23)___ to start them again.",
+        options: ["thought", "decided", "believed"],
+        answer: 1,
+        explanation: "\"Decide to do something\". \"Think\" and \"believe\" aren't used with \"to\" + verb here."
+      },
+      {
+        id: "a2_r_p4_e10_q24",
+        text: "Women couldn't take (24)___ until the next games, in Paris in 1900.",
+        options: ["part", "place", "turn"],
+        answer: 0,
+        explanation: "\"Take part\" means to be one of the people in a competition or activity."
+      }
+    ]
   }
 ];

@@ -416,4 +416,294 @@ export const EXERCISES_B2_READING_P6 = [
       "extra": "Sentence C contradicts the idea of a museum protecting the painting from visitors, and no gap is followed by anything about touching."
     }
   },
+  {
+    title: "The Seed Vault",
+    text_preview: "Deep inside a frozen mountain in the Arctic, the world keeps a copy of its most important plants...",
+    reading_text: `<h2>The Seed Vault</h2>
+<p>On an island halfway between Norway and the North Pole, a narrow concrete entrance sticks out of the side of a mountain. There is no sign, and visitors are not allowed in. [31] It is the Svalbard Global Seed Vault, and it contains more than a million packets of seeds from almost every country on Earth.</p>
+<p>The idea behind it is simple. Around the world there are about 1,700 seed banks, where scientists keep examples of the plants that we depend on for food. These collections are more fragile than you might imagine. [32] When that happens, varieties of wheat or rice that farmers developed over thousands of years can be lost overnight. Svalbard is the back-up copy.</p>
+<p>The location was chosen with great care. The vault lies more than a hundred metres inside the mountain, where the rock is permanently frozen. [33] The site is also high enough above the sea to remain dry if all the ice in the world were to melt, and the island has very few earthquakes.</p>
+<p>Each country remains the owner of the seeds that it sends. They arrive in sealed boxes, which the staff are not permitted to open. [34] As a result, boxes from countries that are hardly on speaking terms sit peacefully side by side on the same shelves.</p>
+<p>Most people assumed that nobody would need to take anything out for centuries. They were wrong. In 2015, only seven years after the opening, scientists asked for some of their boxes back. [35] The seeds were planted in Lebanon and Morocco, and grew well. Two years later, the researchers were able to return fresh ones to Svalbard, and the gaps on the shelves were filled.</p>
+<p>The vault has not been without its problems. During an unusually warm autumn, water got into the entrance tunnel and froze there. [36] They have since made the walls waterproof and moved some of the equipment that produced heat. It was an uncomfortable reminder that even a mountain in the Arctic is not completely safe from a changing climate.</p>`,
+    sentences: [
+      {
+        letter: "A",
+        text: "Some have been destroyed by wars and floods, and others by something as ordinary as a broken freezer."
+      },
+      {
+        letter: "B",
+        text: "Yet what lies behind that door may one day save millions of lives."
+      },
+      {
+        letter: "C",
+        text: "Their own collection, in the Syrian city of Aleppo, could no longer be reached because of the war."
+      },
+      {
+        letter: "D",
+        text: "No seeds were damaged, but the incident worried the engineers."
+      },
+      {
+        letter: "E",
+        text: "It works, in other words, rather like the safe of a bank."
+      },
+      {
+        letter: "F",
+        text: "Most of them prefer to visit in summer, when it is light all night."
+      },
+      {
+        letter: "G",
+        text: "Even if the electricity failed, the seeds would stay cold for many years."
+      }
+    ],
+    answers: {
+      "31": "B",
+      "32": "A",
+      "33": "G",
+      "34": "E",
+      "35": "C",
+      "36": "D"
+    },
+    explanations: {
+      "31": "\"That door\" refers to the entrance in the first sentence, and \"It is the... Seed Vault\" explains what lies behind it.",
+      "32": "\"Some... others\" refers to \"these collections\", and \"When that happens\" refers to their being destroyed.",
+      "33": "It gives the consequence of the rock being permanently frozen.",
+      "34": "The staff can't open the boxes, just as a bank doesn't open what its customers keep in its safe.",
+      "35": "\"Their own collection\" belongs to the scientists who asked for their boxes back, and explains why they did it.",
+      "36": "\"The incident\" is the water in the tunnel. \"They have since...\" refers to the engineers.",
+      extra: "The text says that visitors are not allowed in, so this sentence doesn't fit anywhere."
+    }
+  },
+  {
+    title: "The Rise of the Tiny House",
+    text_preview: "More and more people are choosing to live in homes no bigger than a garage...",
+    reading_text: `<h2>The Rise of the Tiny House</h2>
+<p>When Megan Hollis tells people that her house is eighteen square metres, they usually think that they have misheard. 'They say, you mean your kitchen,' she laughs. [31] There is a kitchen, a bathroom, a sofa that hides a desk, and a bed under the roof that she reaches by a ladder. The entire building sits on wheels.</p>
+<p>Megan is part of what has become known as the tiny house movement. It began in the United States and grew rapidly after the financial crisis of 2008, when many families could no longer afford their homes. [32] Today, however, a good number of the people who join have well-paid jobs and could easily rent something larger.</p>
+<p>So what is the attraction? Money is certainly part of the answer. A tiny house costs a fraction of the price of an ordinary one, and it is cheap to heat. [33] Without a large debt to the bank, they can work less, travel more or change career. Megan herself used to be an accountant. She now makes furniture three days a week and spends the rest of her time as she pleases.</p>
+<p>There is a price to pay, of course. Before moving in, she had to get rid of about eighty per cent of what she owned. [34] In the end she kept twenty of them, and she has a strict rule: if a new one comes in, an old one has to go out.</p>
+<p>Living with another person in such a space presents a different challenge. Couples who have tried it say that you learn to be tidy, and you learn to be honest. [35] One pair told me that they had solved the problem by agreeing that whoever was wearing headphones was officially 'not at home'.</p>
+<p>The greatest difficulty, though, is often a legal one. In many places the law says nothing about houses on wheels, or treats them as caravans that can be used only for holidays. [36] Some towns have begun to change the rules, in the hope that tiny houses might help young people who can't afford anything else. Megan, who has had to move three times, is optimistic. 'They'll catch up with us eventually,' she says.</p>`,
+    sentences: [
+      {
+        letter: "A",
+        text: "But ask the owners, and they will probably talk about freedom first."
+      },
+      {
+        letter: "B",
+        text: "Owners may therefore find that they have a home but nowhere to put it."
+      },
+      {
+        letter: "C",
+        text: "It is, in fact, the whole thing."
+      },
+      {
+        letter: "D",
+        text: "There is simply no room for a bad mood."
+      },
+      {
+        letter: "E",
+        text: "Clothes and kitchen equipment were easy, but the books nearly broke her heart."
+      },
+      {
+        letter: "F",
+        text: "For them, living in a smaller space was a necessity rather than a choice."
+      },
+      {
+        letter: "G",
+        text: "This is why most of them are built without any windows."
+      }
+    ],
+    answers: {
+      "31": "C",
+      "32": "F",
+      "33": "A",
+      "34": "E",
+      "35": "D",
+      "36": "B"
+    },
+    explanations: {
+      "31": "It corrects the people who think she means only her kitchen. The list of rooms follows.",
+      "32": "\"For them\" refers to the families who couldn't afford their homes. \"Today, however\" introduces the contrast.",
+      "33": "\"But\" contrasts freedom with money, and the next sentence gives examples of that freedom.",
+      "34": "It explains what she had to get rid of. \"Twenty of them\" refers to the books.",
+      "35": "It develops the idea of living with somebody else, and the headphones are the solution to \"a bad mood\".",
+      "36": "\"Therefore\" gives the result of the legal problem, and Megan \"has had to move three times\".",
+      extra: "Nothing in the text says that the houses have no windows."
+    }
+  },
+  {
+    title: "How the World Learned to Tell the Time",
+    text_preview: "Before the railways, every town had its own time, and nobody minded...",
+    reading_text: `<h2>How the World Learned to Tell the Time</h2>
+<p>Two hundred years ago, a traveller going from London to Bristol had to do something that would seem very odd to us. On arriving, he had to change his watch by ten minutes. [31] Every town in Britain had its own time, and since the journey took most of the day, nobody considered it a problem.</p>
+<p>Then came the railways. Trains were fast, and they needed a timetable. [32] It was also dangerous. When two trains shared the same track, a misunderstanding of a few minutes could end in disaster, and more than once it did.</p>
+<p>In 1840 one of the railway companies decided to use London time at all its stations, and the others soon followed. The public did not welcome the change. [33] Several towns put a second minute hand on the clock in the main square, so that it showed both local time and 'railway time'. In Bristol, you can still see one of these today.</p>
+<p>In larger countries the situation was far more complicated. The United States had over three hundred local times, and one station had six different clocks on its wall. [34] In 1883 the railway companies divided the country into zones, without asking the government for permission. On the day of the change, some towns had two noons.</p>
+<p>The final step was to bring the whole planet into the system. [35] They agreed that the world's time would be measured from Greenwich, in London, largely because most of the world's ships already used British maps. France did not vote in favour, and continued to use Paris time for another twenty-seven years.</p>
+<p>It is easy to smile at all this. We are now so used to living by the clock that we forget it was an invention, and one that people had to be persuaded to accept. [36] They believed that time belonged to the place where you were standing, and that there was no need to hurry it. Anyone who has ever run for a train may feel that they had a point.</p>`,
+    sentences: [
+      {
+        letter: "A",
+        text: "In some cities people felt that the capital was stealing their time."
+      },
+      {
+        letter: "B",
+        text: "If each station used a different clock, making one was a nightmare."
+      },
+      {
+        letter: "C",
+        text: "For this purpose, representatives of twenty-five nations met in Washington in 1884."
+      },
+      {
+        letter: "D",
+        text: "Noon, after all, was the moment when the sun was highest, and that happened later in the west."
+      },
+      {
+        letter: "E",
+        text: "A passenger who read the wrong one could easily miss his connection."
+      },
+      {
+        letter: "F",
+        text: "Fortunately, watches were much cheaper by then."
+      },
+      {
+        letter: "G",
+        text: "Perhaps we have something to learn from those who objected."
+      }
+    ],
+    answers: {
+      "31": "D",
+      "32": "B",
+      "33": "A",
+      "34": "E",
+      "35": "C",
+      "36": "G"
+    },
+    explanations: {
+      "31": "It explains why the traveller had to change his watch: noon was at a different moment in each place.",
+      "32": "\"Making one\" refers to making a timetable. \"It was also dangerous\" adds a second problem.",
+      "33": "It explains why the public didn't welcome London time.",
+      "34": "\"The wrong one\" refers to one of the six clocks on the station wall.",
+      "35": "\"For this purpose\" refers to bringing the whole planet into the system. \"They\" are the representatives.",
+      "36": "\"Those who objected\" are the people who had to be persuaded, and \"They believed\" refers to them.",
+      extra: "The text says nothing about the price of watches."
+    }
+  },
+  {
+    title: "The Accidental Beekeeper of Notre-Dame Street",
+    text_preview: "A family find something unexpected in the wall of their new house...",
+    reading_text: `<h2>The Accidental Beekeeper of Notre-Dame Street</h2>
+<p>The estate agent had mentioned the damp, the old windows and the neighbours' piano. [31] It was faint, and seemed to come from the wall behind the bed. For the first week Claire and Hassan Dumont told each other that it must be the fridge.</p>
+<p>It was their six-year-old, Inès, who worked it out. She came downstairs one morning with her ear red from being pressed against the wallpaper, and announced that the house was full of cats. [32] That afternoon, in the garden, Hassan looked up and saw a small dark cloud going in and out of a crack beneath the roof. They were not cats. They were bees.</p>
+<p>Their first thought was to call somebody who would get rid of them. The man who came took one look and shook his head. Honeybees, he explained, were in enough trouble already, and he didn't kill them. [33] It belonged to a retired teacher named Odile, who arrived the next day on a bicycle with a box tied to the back and a saw under her arm.</p>
+<p>She cut a neat square out of the bedroom wall. None of them was prepared for what they saw. [34] Odile thought that the bees had been there for at least fifteen years. There were about fifty thousand of them, and nearly forty kilos of honey.</p>
+<p>Moving them took two days. Odile worked slowly, with bare hands, talking to the insects as if they were nervous guests. The essential thing was to find the queen. [35] And so they did, in a long, dark line that crossed the bedroom carpet, while the family watched from the doorway without daring to speak.</p>
+<p>The plan had been for Odile to take the bees to a farm outside the city. But when the time came, nobody seemed to be in a hurry to say goodbye. The house, Claire noticed, had become terribly quiet. [36] Today there are three white boxes at the end of the garden, and a square of glass in the bedroom wall, where the hole used to be. Inès, who is now eleven, sells the honey at the school fair. On the label there is a picture of a cat.</p>`,
+    sentences: [
+      {
+        letter: "A",
+        text: "Once she was safely in the box, the others would follow her."
+      },
+      {
+        letter: "B",
+        text: "That evening, she asked Odile how hard it would be to keep them."
+      },
+      {
+        letter: "C",
+        text: "What he had not mentioned was the humming."
+      },
+      {
+        letter: "D",
+        text: "The whole space was filled with golden sheets of honeycomb, some of them taller than Inès."
+      },
+      {
+        letter: "E",
+        text: "Instead, he wrote a telephone number on the back of his card."
+      },
+      {
+        letter: "F",
+        text: "Her parents laughed, but they went up and listened again."
+      },
+      {
+        letter: "G",
+        text: "It was the third time that they had moved house that year."
+      }
+    ],
+    answers: {
+      "31": "C",
+      "32": "F",
+      "33": "E",
+      "34": "D",
+      "35": "A",
+      "36": "B"
+    },
+    explanations: {
+      "31": "\"What he had not mentioned\" contrasts with the list of things that he had mentioned. \"It was faint\" refers to the humming.",
+      "32": "They laughed at the idea of cats, but it led Hassan to look up that afternoon.",
+      "33": "\"Instead\" of killing the bees, he gave them a number. \"It belonged to...\" refers to the telephone number.",
+      "34": "It describes what they saw inside the wall.",
+      "35": "\"She\" is the queen. \"And so they did\" means that the others followed her.",
+      "36": "Claire misses the noise, so she asks about keeping the bees. The boxes in the garden are the result.",
+      extra: "Nothing in the text says that the family had moved several times."
+    }
+  },
+  {
+    title: "Why We Can't Resist a Queue",
+    text_preview: "Standing in line is something that everybody hates, and everybody does...",
+    reading_text: `<h2>Why We Can't Resist a Queue</h2>
+<p>It has been calculated that the average person spends between one and two years of their life waiting in line. Nobody enjoys it. [31] We will forgive a stranger for stepping on our foot, but not for stepping in front of us.</p>
+<p>Psychologists have long been interested in the subject. In one well-known study, researchers pushed into queues at railway stations and simply waited to see what would happen. About half of the time, somebody complained. [32] Those further back were losing just as much time, but seemed to feel that it wasn't their responsibility.</p>
+<p>The most curious discovery, however, is that the length of the wait matters less than we think. An airport in Texas once received a stream of complaints about the time that passengers had to wait for their bags. [33] The complaints continued. Then somebody noticed that it took one minute to walk to the baggage hall and seven to stand there. So they moved the arrival gates further away. Passengers now had to walk for six minutes, and stood for only two. [34]</p>
+<p>The lesson is that empty time feels longer than time that is filled. This is why there are mirrors next to so many lifts, and why theme parks show films to the people waiting for a ride. [35] We aren't necessarily hungry. We are bored, and it is there.</p>
+<p>We also care deeply about fairness. Given the choice, most people prefer a single long queue that serves several desks to a number of short ones, even when it moves no faster. [36] With separate queues we are always certain that we have chosen the slow one, and we are usually right: if there are four lines, the chances are three to one that another will be quicker.</p>
+<p>Machines may put an end to all this. We can already book, order and pay with our phones, and some shops have no checkouts at all. But I suspect that something would be lost. For a few minutes, a queue makes equals of us all, the rich and the poor, the patient and the impatient. And there is no feeling in the world quite like looking over your shoulder and seeing how many people are behind you.</p>`,
+    sentences: [
+      {
+        letter: "A",
+        text: "That way, at least, nobody who came after us can be served before us."
+      },
+      {
+        letter: "B",
+        text: "It also explains why we buy so much chocolate at the supermarket checkout."
+      },
+      {
+        letter: "C",
+        text: "And yet there is something about a queue that brings out surprisingly strong feelings in us."
+      },
+      {
+        letter: "D",
+        text: "For this reason, most airports no longer accept large bags."
+      },
+      {
+        letter: "E",
+        text: "The total time was exactly the same, but the complaints practically stopped."
+      },
+      {
+        letter: "F",
+        text: "It was nearly always the person directly behind the intruder."
+      },
+      {
+        letter: "G",
+        text: "The managers employed more staff, and the average wait fell to eight minutes."
+      }
+    ],
+    answers: {
+      "31": "C",
+      "32": "F",
+      "33": "G",
+      "34": "E",
+      "35": "B",
+      "36": "A"
+    },
+    explanations: {
+      "31": "\"And yet\" contrasts with \"Nobody enjoys it\". The next sentence is an example of the strong feelings.",
+      "32": "It tells us who complained. \"Those further back\" contrasts with \"directly behind\".",
+      "33": "It was the first attempt to solve the problem. \"The complaints continued\" shows that it failed.",
+      "34": "It gives the result of moving the gates: six minutes walking and two standing is still eight.",
+      "35": "\"It also explains\" adds another example of how we fill empty time. \"It is there\" refers to the chocolate.",
+      "36": "\"That way\" refers to the single queue, and it explains why we find it fair.",
+      extra: "The text is about waiting for bags, not about their size."
+    }
+  }
 ];

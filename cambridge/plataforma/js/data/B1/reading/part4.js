@@ -509,5 +509,295 @@ export const EXERCISES_B1_READING_P4 = [
       19: "H — 'These designated green zones attract art lovers' links directly to the idea of cities 'inviting famous artists to paint walls legally' and its economic benefits.",
       20: "C — 'Today, his stencil paintings sell for millions' contrasts sharply with Banksy's beginnings painting 'illegal graffiti on train tracks', fulfilling the 'paradox' mentioned next."
     }
+  },
+  {
+    title: "A Hotel Made of Ice",
+    text_preview: "Five sentences have been removed from this text about an unusual hotel in Sweden. Choose the correct sentence for each gap...",
+    reading_text: `<h2>A Hotel Made of Ice</h2>
+<p>Every winter, in a small village in the north of Sweden, a group of artists and builders create a hotel that will exist for only a few months. Everything in it, from the walls to the beds, is made of ice and snow. [16] Guests come from all over the world to sleep there.</p>
+<p>The ice comes from the river that runs past the village. [17] These are kept in a special building through the summer, and the construction begins again when the cold weather returns. Every year the design is new, so nobody ever sees the same hotel twice.</p>
+<p>People often ask how it is possible to sleep in a room where the temperature is around five degrees below zero. The secret is in the bed. [18] Most of them say that they were perfectly warm, although not everyone sleeps well. In the morning, a member of staff wakes them up with a cup of hot juice.</p>
+<p>Not everybody stays for the whole night in the cold rooms. [19] It is open twenty-four hours a day, and it is also where guests leave their luggage, because bags would freeze in the ice rooms.</p>
+<p>By April, the sun is getting stronger and the walls start to become thinner. [20] The artists don't seem to be sad about this. For them, it is part of the beauty of the project: next winter they will have the chance to start again.</p>`,
+    sentences: [
+      {
+        id: "A",
+        text: "Little by little, the whole hotel returns to the river it came from."
+      },
+      {
+        id: "B",
+        text: "However, the price of a room has gone up in recent years."
+      },
+      {
+        id: "C",
+        text: "Those who change their minds can move to a normal, heated building next door."
+      },
+      {
+        id: "D",
+        text: "Guests lie on thick animal skins and use sleeping bags made for the Arctic."
+      },
+      {
+        id: "E",
+        text: "Workers cut it into enormous blocks in spring, when it is thickest."
+      },
+      {
+        id: "F",
+        text: "Even the glasses in the bar are cut from frozen water."
+      },
+      {
+        id: "G",
+        text: "The hotel is closed during the winter because of the low temperatures."
+      },
+      {
+        id: "H",
+        text: "The rooms are painted in bright colours to make them look warmer."
+      }
+    ],
+    answers: {
+      "16": "F",
+      "17": "E",
+      "18": "D",
+      "19": "C",
+      "20": "A"
+    },
+    explanations: {
+      "16": "F — \"Even the glasses\" gives another surprising example after \"everything in it... is made of ice and snow\".",
+      "17": "E — \"It\" is the ice from the river, and \"These\" in the next sentence are the \"enormous blocks\".",
+      "18": "D — This explains \"The secret is in the bed\" and why guests \"were perfectly warm\".",
+      "19": "C — \"Those who change their minds\" are the people who don't stay all night. \"It is open twenty-four hours\" refers to the heated building.",
+      "20": "A — The walls \"start to become thinner\" in April, and the ice came from the river at the beginning of the text."
+    }
+  },
+  {
+    title: "The Humble Pencil",
+    text_preview: "Five sentences have been removed from this text about the history of the pencil. Choose the correct sentence for each gap...",
+    reading_text: `<h2>The Humble Pencil</h2>
+<p>Most of us have a drawer full of pencils that we never think about. Yet this simple object has a surprising history, and it begins in the north of England in the sixteenth century. According to the story, a storm blew down a tree, and local people discovered a strange black material under it. [16] They had no idea how important their discovery was.</p>
+<p>The material was graphite, but people believed that it was a type of lead. [17] In fact, there has never been any lead inside.</p>
+<p>Graphite made excellent dark lines, but it was soft and it left your hands completely black. [18] Later, someone had the idea of putting it between two pieces of wood, and the modern pencil was born.</p>
+<p>England had the best graphite in the world, and other countries had to buy it. During a war at the end of the eighteenth century, this became impossible for France. [19] He found that by changing the amount of clay, he could make pencils that were harder or softer. The same method is used in factories now.</p>
+<p>The next great improvement came from the United States in 1858, when a man fixed a small piece of rubber to the end of a pencil. [20] Since then, very little has changed. In a world of screens and keyboards, billions of pencils are still made each year, and they work without electricity, underwater and even in space.</p>`,
+    sentences: [
+      {
+        id: "A",
+        text: "To solve this problem, people tied string around it."
+      },
+      {
+        id: "B",
+        text: "At first, farmers used it to mark their sheep."
+      },
+      {
+        id: "C",
+        text: "The tree is still standing in the same place today."
+      },
+      {
+        id: "D",
+        text: "For this reason, schools stopped using them for many years."
+      },
+      {
+        id: "E",
+        text: "This mistake explains why we still talk about the 'lead' in a pencil today."
+      },
+      {
+        id: "F",
+        text: "A French scientist therefore mixed graphite powder with clay and baked it in an oven."
+      },
+      {
+        id: "G",
+        text: "Writers could now correct their mistakes without looking for anything else on their desks."
+      },
+      {
+        id: "H",
+        text: "Pencils are usually cheaper than pens in most countries."
+      }
+    ],
+    answers: {
+      "16": "B",
+      "17": "E",
+      "18": "A",
+      "19": "F",
+      "20": "G"
+    },
+    explanations: {
+      "16": "B — \"They had no idea how important their discovery was\" follows the simple use that farmers gave it.",
+      "17": "E — \"This mistake\" is the belief that graphite was a type of lead.",
+      "18": "A — \"This problem\" is that graphite was soft and made your hands black. \"Later\" introduces the next solution.",
+      "19": "F — \"Therefore\" shows the result: France couldn't buy English graphite. \"He\" in the next sentence is the French scientist.",
+      "20": "G — The rubber on the end is for correcting mistakes."
+    }
+  },
+  {
+    title: "A Day Without Cars",
+    text_preview: "Five sentences have been removed from this text about a weekly event in Bogotá. Choose the correct sentence for each gap...",
+    reading_text: `<h2>A Day Without Cars</h2>
+<p>It is seven o'clock on a Sunday morning in Bogotá, the capital of Colombia. On any other day, the main roads would already be full of buses, taxis and noise. [16] Instead, thousands of people are cycling, skating, running or simply walking down the middle of the street.</p>
+<p>The event is called the Ciclovía, and it takes place every Sunday and on public holidays. [17] In those days only a few streets were closed for a few hours. Now, more than a hundred kilometres of road belong to the people from early morning until two in the afternoon.</p>
+<p>What makes the Ciclovía special is that everyone is welcome and nobody has to pay. [18] Doctors say that it has improved the health of the city, but many residents have a simpler explanation for its success: they come to meet their friends.</p>
+<p>There is much more to do than cycling. In many parks along the route, teachers stand on stages and give free dance and exercise classes. [19] Afterwards, they buy fresh fruit juice from the stalls at the side of the road.</p>
+<p>Naturally, some drivers were against the idea at first. [20] But over the years most of them have got used to it, and some now leave their keys at home and join in. Cities all over the world, from Mexico to India, have copied the Ciclovía, and mayors often visit Bogotá to find out how it is organised.</p>`,
+    sentences: [
+      {
+        id: "A",
+        text: "They complained that they couldn't get across the city."
+      },
+      {
+        id: "B",
+        text: "These buses are free for anyone who is over sixty."
+      },
+      {
+        id: "C",
+        text: "It takes place only once a year, at the beginning of spring."
+      },
+      {
+        id: "D",
+        text: "Today, however, there is not a single engine to be heard."
+      },
+      {
+        id: "E",
+        text: "It began in the 1970s, when a small group of cyclists asked for more space."
+      },
+      {
+        id: "F",
+        text: "As a result, bicycles have become more expensive."
+      },
+      {
+        id: "G",
+        text: "You can see company directors riding next to students and street sellers."
+      },
+      {
+        id: "H",
+        text: "Hundreds of people of all ages follow their movements together."
+      }
+    ],
+    answers: {
+      "16": "D",
+      "17": "E",
+      "18": "G",
+      "19": "H",
+      "20": "A"
+    },
+    explanations: {
+      "16": "D — \"Today, however\" contrasts with \"On any other day\" and the noise of traffic.",
+      "17": "E — \"In those days\" in the next sentence refers to the 1970s.",
+      "18": "G — This is an example of \"everyone is welcome\".",
+      "19": "H — \"Their movements\" are the movements of the teachers on the stages.",
+      "20": "A — \"They\" are the drivers who were against the idea, and \"But\" in the next sentence introduces the change."
+    }
+  },
+  {
+    title: "The Map That Changed the City",
+    text_preview: "Five sentences have been removed from this text about the London Underground map. Choose the correct sentence for each gap...",
+    reading_text: `<h2>The Map That Changed the City</h2>
+<p>If you have ever travelled on an underground train, you have probably used a map with straight, coloured lines and small marks for the stations. It looks so natural that we never think about who invented it. [16] He was not an artist or a map-maker. His job was to draw plans of electrical systems.</p>
+<p>The old maps of the London Underground showed exactly where each line went, with all its curves. [17] Those outside the city, on the other hand, were so far away that they sometimes didn't fit on the paper.</p>
+<p>Beck realised something important. When you are under the ground, you don't care about the streets above your head. [18] So he decided to forget about real distances. He made all the lines straight and put the stations at an equal distance from each other, just like in his electrical drawings.</p>
+<p>He showed his idea to his bosses, but they said no. They thought that passengers would find it too strange. [19] This time they agreed to print a small number, to see what the public thought.</p>
+<p>People loved it. [20] Beck continued to improve his map for many years, often working at home in the evenings. He received very little money for it, and for a long time few people knew his name. Today, however, it appears at the bottom of every map, and cities all over the world have copied his design.</p>`,
+    sentences: [
+      {
+        id: "A",
+        text: "You only want to know how to get from one station to another and where to change."
+      },
+      {
+        id: "B",
+        text: "He had always wanted to be a famous painter."
+      },
+      {
+        id: "C",
+        text: "Beck didn't give up, and a year later he tried again."
+      },
+      {
+        id: "D",
+        text: "The stations in the centre were so close together that it was hard to read their names."
+      },
+      {
+        id: "E",
+        text: "The answer is a young man called Harry Beck, who worked in London in the 1930s."
+      },
+      {
+        id: "F",
+        text: "Because of this, many passengers preferred to travel by bus."
+      },
+      {
+        id: "G",
+        text: "This is why the trains were often late in those years."
+      },
+      {
+        id: "H",
+        text: "All the copies disappeared within a few days, and thousands more had to be printed."
+      }
+    ],
+    answers: {
+      "16": "E",
+      "17": "D",
+      "18": "A",
+      "19": "C",
+      "20": "H"
+    },
+    explanations: {
+      "16": "E — It answers the question about \"who invented it\". \"He\" in the next sentence is Harry Beck.",
+      "17": "D — \"Those outside the city, on the other hand\" contrasts with \"the stations in the centre\".",
+      "18": "A — It explains what passengers really need, after \"you don't care about the streets\".",
+      "19": "C — \"This time\" in the next sentence refers to his second attempt.",
+      "20": "H — It shows that \"people loved it\"."
+    }
+  },
+  {
+    title: "Why Do People Keep Diaries?",
+    text_preview: "Five sentences have been removed from this text about writing a diary. Choose the correct sentence for each gap...",
+    reading_text: `<h2>Why Do People Keep Diaries?</h2>
+<p>For hundreds of years, people have sat down at the end of the day to write about what has happened to them. Some do it for a few weeks and then forget. [16] What makes a person write something that nobody else is supposed to read?</p>
+<p>One reason is that writing helps us to think. When we are worried, the same ideas go round and round in our heads. [17] Several studies have shown that people who write about their problems for fifteen minutes a day sleep better and feel calmer.</p>
+<p>Diaries are also a way of remembering. We believe that we will never forget important moments, but we do. [18] Many people say that their favourite entries are not about weddings or holidays, but about ordinary days.</p>
+<p>Historians love diaries for the same reason. Official documents tell us about kings and battles. [19] The diary of an unknown farmer can teach us more about daily life in the past than a hundred serious books.</p>
+<p>Of course, keeping a diary takes time, and today many people prefer to share their lives on social media. But there is an important difference. Online, we show the best version of ourselves, because we know that others are watching. [20] We can be bored, silly, jealous or wrong. Perhaps that is why, in spite of all our technology, shops still sell millions of diaries every January, and why some of them still have a small lock.</p>`,
+    sentences: [
+      {
+        id: "A",
+        text: "Once they are on paper, they often seem less frightening."
+      },
+      {
+        id: "B",
+        text: "Others fill one notebook after another for their whole lives."
+      },
+      {
+        id: "C",
+        text: "In a diary, there is no need to impress anybody."
+      },
+      {
+        id: "D",
+        text: "For example, most phones have a very good camera now."
+      },
+      {
+        id: "E",
+        text: "He wrote more than a million words before he stopped."
+      },
+      {
+        id: "F",
+        text: "A few lines written that evening can bring back sounds, smells and conversations."
+      },
+      {
+        id: "G",
+        text: "It is therefore a good idea to write in a foreign language."
+      },
+      {
+        id: "H",
+        text: "They don't usually explain what a family had for breakfast or what made them laugh."
+      }
+    ],
+    answers: {
+      "16": "B",
+      "17": "A",
+      "18": "F",
+      "19": "H",
+      "20": "C"
+    },
+    explanations: {
+      "16": "B — \"Some... Others\" gives the contrast between people who stop and people who continue.",
+      "17": "A — \"They\" refers to the worrying ideas that go round in our heads.",
+      "18": "F — It explains how a diary helps us remember. \"That evening\" refers to the important moments.",
+      "19": "H — \"They\" are the official documents, which only tell us about kings and battles.",
+      "20": "C — It contrasts with \"Online, we show the best version of ourselves\"."
+    }
   }
 ];

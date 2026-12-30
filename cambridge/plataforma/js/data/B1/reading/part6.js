@@ -688,6 +688,235 @@ export const EXERCISES_B1_READING_P6 = [
         explanation: "The adjective 'capable' forms a strict grammatical dependency with the preposition 'of' before a gerund."
       }
     ]
+  },
+  {
+    title: "My First Job",
+    text_preview: "An open cloze text about working in a restaurant kitchen...",
+    reading_text: `<h2>My First Job</h2>
+<p>I got my first job last summer, when I was sixteen. I worked in the kitchen of a restaurant (27)___ belongs to my uncle. I thought it would be easy, but I was wrong! On the first day, I (28)___ to wash more than three hundred plates.</p>
+<p>At the beginning I was so slow (29)___ the other people in the kitchen laughed at me. But they were friendly, and they showed me how to do things properly. By the end of the month I was much faster (30)___ before.</p>
+<p>I didn't earn a (31)___ of money, but I learned to work in a team. I'm going to do it again next summer, (32)___ my uncle asks me!</p>`,
+    questions: [
+      {
+        id: "b1_r_p6_e16_q27",
+        text: "I worked in the kitchen of a restaurant (27)___ belongs to my uncle.",
+        answer: "which/that",
+        explanation: "We need a relative pronoun for a thing: \"a restaurant which belongs to my uncle\"."
+      },
+      {
+        id: "b1_r_p6_e16_q28",
+        text: "On the first day, I (28)___ to wash more than three hundred plates.",
+        answer: "had",
+        explanation: "\"Had to\" expresses obligation in the past."
+      },
+      {
+        id: "b1_r_p6_e16_q29",
+        text: "At the beginning I was so slow (29)___ the other people in the kitchen laughed at me.",
+        answer: "that",
+        explanation: "\"So... that...\" shows the result."
+      },
+      {
+        id: "b1_r_p6_e16_q30",
+        text: "By the end of the month I was much faster (30)___ before.",
+        answer: "than",
+        explanation: "Comparative + \"than\": \"faster than before\"."
+      },
+      {
+        id: "b1_r_p6_e16_q31",
+        text: "I didn't earn a (31)___ of money, but I learned to work in a team.",
+        answer: "lot",
+        explanation: "\"A lot of money\"."
+      },
+      {
+        id: "b1_r_p6_e16_q32",
+        text: "I'm going to do it again next summer, (32)___ my uncle asks me!",
+        answer: "if",
+        explanation: "\"If my uncle asks me\" is the condition."
+      }
+    ]
+  },
+  {
+    title: "A Museum Under the Sea",
+    text_preview: "An open cloze text about an unusual museum in Mexico...",
+    reading_text: `<h2>A Museum Under the Sea</h2>
+<p>Most museums ask you not to touch anything. In this one, you have to bring your own mask and swimming costume! The museum is (27)___ the sea near Cancún, in Mexico, and it opened more (28)___ ten years ago.</p>
+<p>There are hundreds of statues, and (29)___ of them look like real people from a local village. They are made (30)___ a special material that is good for sea life. As time passes, the statues change because plants and small animals start to grow on (31)___.</p>
+<p>The artist had two reasons for creating the museum. He wanted to make something beautiful, but he also hoped to attract tourists away from the natural coral, which was (32)___ damaged by too many visitors.</p>`,
+    questions: [
+      {
+        id: "b1_r_p6_e17_q27",
+        text: "The museum is (27)___ the sea near Cancún, in Mexico, and it opened more (28)___ ten years ago.",
+        answer: "under/in/beneath/below",
+        explanation: "The statues are below the water, so \"under\", \"in\", \"beneath\" and \"below\" the sea are possible."
+      },
+      {
+        id: "b1_r_p6_e17_q28",
+        text: "The museum is (27)___ the sea near Cancún, in Mexico, and it opened more (28)___ ten years ago.",
+        answer: "than",
+        explanation: "\"More than ten years ago\"."
+      },
+      {
+        id: "b1_r_p6_e17_q29",
+        text: "There are hundreds of statues, and (29)___ of them look like real people from a local village.",
+        answer: "most/many/some/several",
+        explanation: "A quantity word is needed before \"of them\"."
+      },
+      {
+        id: "b1_r_p6_e17_q30",
+        text: "They are made (30)___ a special material that is good for sea life.",
+        answer: "of/from",
+        explanation: "\"Made of\" a material."
+      },
+      {
+        id: "b1_r_p6_e17_q31",
+        text: "As time passes, the statues change because plants and small animals start to grow on (31)___.",
+        answer: "them",
+        explanation: "We need an object pronoun for the statues: \"them\"."
+      },
+      {
+        id: "b1_r_p6_e17_q32",
+        text: "He wanted to make something beautiful, but he also hoped to attract tourists away from the natural coral, which was (32)___ damaged by too many visitors.",
+        answer: "being/getting",
+        explanation: "Past continuous passive: \"was being damaged\"."
+      }
+    ]
+  },
+  {
+    title: "Learning to Drive",
+    text_preview: "An open cloze text about a young person's driving lessons...",
+    reading_text: `<h2>Learning to Drive</h2>
+<p>I started learning to drive as soon (27)___ I was old enough. My dad offered to teach me, but after two lessons we decided that it was (28)___ bad idea. We argued about everything!</p>
+<p>So I found a teacher called Mrs Lamb. She has (29)___ teaching people to drive for thirty years, and nothing makes her nervous. Once, I drove straight into a hedge, and she (30)___ smiled and asked me what I had learned.</p>
+<p>I took my test in May, but I didn't pass because I was driving (31)___ fast. I was disappointed, but Mrs Lamb told me not to give (32)___. In July I tried again, and this time I passed!</p>`,
+    questions: [
+      {
+        id: "b1_r_p6_e18_q27",
+        text: "I started learning to drive as soon (27)___ I was old enough.",
+        answer: "as",
+        explanation: "\"As soon as\" = immediately when."
+      },
+      {
+        id: "b1_r_p6_e18_q28",
+        text: "My dad offered to teach me, but after two lessons we decided that it was (28)___ bad idea.",
+        answer: "a",
+        explanation: "\"A bad idea\": we need the indefinite article."
+      },
+      {
+        id: "b1_r_p6_e18_q29",
+        text: "She has (29)___ teaching people to drive for thirty years, and nothing makes her nervous.",
+        answer: "been",
+        explanation: "Present perfect continuous: \"has been teaching... for thirty years\"."
+      },
+      {
+        id: "b1_r_p6_e18_q30",
+        text: "Once, I drove straight into a hedge, and she (30)___ smiled and asked me what I had learned.",
+        answer: "just/only/simply",
+        explanation: "\"She just smiled\" = she did nothing more than smile."
+      },
+      {
+        id: "b1_r_p6_e18_q31",
+        text: "I took my test in May, but I didn't pass because I was driving (31)___ fast.",
+        answer: "too",
+        explanation: "\"Too fast\" = faster than is allowed."
+      },
+      {
+        id: "b1_r_p6_e18_q32",
+        text: "I was disappointed, but Mrs Lamb told me not to give (32)___.",
+        answer: "up",
+        explanation: "\"Give up\" = stop trying."
+      }
+    ]
+  },
+  {
+    title: "The Village With No Shoes",
+    text_preview: "An open cloze text about a village in India with an unusual custom...",
+    reading_text: `<h2>The Village With No Shoes</h2>
+<p>In a small village in the south of India, nobody wears shoes. People take them off at the entrance to the village, next (27)___ a large tree, and carry them in their hands. Visitors are asked to do (28)___ same, although nobody is forced to.</p>
+<p>The custom is very old. People there believe that a goddess looks (29)___ the village, so they walk without shoes to show their respect, just (30)___ they would in a temple. Children learn the custom from their parents and grandparents.</p>
+<p>(31)___ are some exceptions. Older people can wear shoes in the summer, (32)___ the ground gets extremely hot. Some of the young people work in the city now, but when they come home, they take their shoes off again.</p>`,
+    questions: [
+      {
+        id: "b1_r_p6_e19_q27",
+        text: "People take them off at the entrance to the village, next (27)___ a large tree, and carry them in their hands.",
+        answer: "to",
+        explanation: "\"Next to\" = beside."
+      },
+      {
+        id: "b1_r_p6_e19_q28",
+        text: "Visitors are asked to do (28)___ same, although nobody is forced to.",
+        answer: "the",
+        explanation: "\"Do the same\" = do the same thing."
+      },
+      {
+        id: "b1_r_p6_e19_q29",
+        text: "People there believe that a goddess looks (29)___ the village, so they walk without shoes to show their respect, just (30)___ they would in a temple.",
+        answer: "after",
+        explanation: "\"Look after\" = take care of."
+      },
+      {
+        id: "b1_r_p6_e19_q30",
+        text: "People there believe that a goddess looks (29)___ the village, so they walk without shoes to show their respect, just (30)___ they would in a temple.",
+        answer: "as/like",
+        explanation: "\"Just as they would in a temple\" = in the same way."
+      },
+      {
+        id: "b1_r_p6_e19_q31",
+        text: "(31)___ are some exceptions.",
+        answer: "There",
+        explanation: "\"There are\" introduces something that exists."
+      },
+      {
+        id: "b1_r_p6_e19_q32",
+        text: "Older people can wear shoes in the summer, (32)___ the ground gets extremely hot.",
+        answer: "when/because/as/since",
+        explanation: "\"When\" refers to the time (summer). \"Because\", \"as\" and \"since\" would give the reason."
+      }
+    ]
+  },
+  {
+    title: "Swapping Homes",
+    text_preview: "An open cloze text about a different way to go on holiday...",
+    reading_text: `<h2>Swapping Homes</h2>
+<p>If you want to travel but hotels are too expensive, (27)___ don't you swap homes with somebody? The idea is simple. You stay in a family's house while they stay in (28)___.</p>
+<p>My family has done it four times. Last year we lived in (29)___ old farmhouse in Norway for three weeks, and a Norwegian couple stayed in our flat in Valencia. We didn't have to pay for (30)___ except our flights and food. They even left us a cake!</p>
+<p>Some people worry about strangers using their things. My mum felt the same at first, but she has (31)___ had a problem. You write to each (32)___ for months before the trip, so by the time you arrive, you feel like friends.</p>`,
+    questions: [
+      {
+        id: "b1_r_p6_e20_q27",
+        text: "If you want to travel but hotels are too expensive, (27)___ don't you swap homes with somebody?",
+        answer: "why",
+        explanation: "\"Why don't you...?\" is used to make a suggestion."
+      },
+      {
+        id: "b1_r_p6_e20_q28",
+        text: "You stay in a family's house while they stay in (28)___.",
+        answer: "yours",
+        explanation: "\"Yours\" = your house."
+      },
+      {
+        id: "b1_r_p6_e20_q29",
+        text: "Last year we lived in (29)___ old farmhouse in Norway for three weeks, and a Norwegian couple stayed in our flat in Valencia.",
+        answer: "an",
+        explanation: "\"An\" before a vowel sound: \"an old farmhouse\"."
+      },
+      {
+        id: "b1_r_p6_e20_q30",
+        text: "We didn't have to pay for (30)___ except our flights and food.",
+        answer: "anything",
+        explanation: "\"Not... anything except\" = only."
+      },
+      {
+        id: "b1_r_p6_e20_q31",
+        text: "My mum felt the same at first, but she has (31)___ had a problem.",
+        answer: "never",
+        explanation: "\"She has never had a problem\" = not at any time."
+      },
+      {
+        id: "b1_r_p6_e20_q32",
+        text: "You write to each (32)___ for months before the trip, so by the time you arrive, you feel like friends.",
+        answer: "other",
+        explanation: "\"Each other\" shows that both families write."
+      }
+    ]
   }
-
 ];

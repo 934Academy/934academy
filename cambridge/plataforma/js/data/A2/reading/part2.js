@@ -170,5 +170,350 @@ export const EXERCISES_A2_READING_P2 = [
       { id: "a2_r_p2_e5_q12", question: "Who was wrong about an animal?", answer: "A", explanation: "Ivan thought there was a bear outside the tent, but it was a cow." },
       { id: "a2_r_p2_e5_q13", question: "Who had some days of bad weather?", answer: "C", explanation: "It rained for two days, so Yusuf and his cousins stayed at home." }
     ]
+  },
+  {
+    title: "Our pets",
+    text_preview: "Three students write about their pets. Who does each question talk about?",
+    first_question: 7,
+    texts: [
+      {
+        id: "A",
+        name: "Hannah",
+        title: "Hannah",
+        content: "I have a rabbit called Biscuit. My parents didn't want a pet, but I asked them every day for a year! In the end they gave me Biscuit on my tenth birthday. He lives in the garden and he eats everything, even my mum's flowers. She gets angry, but then she always laughs. I clean his house on Saturdays. I don't enjoy that part, but I love him."
+      },
+      {
+        id: "B",
+        name: "Diego",
+        title: "Diego",
+        content: "My dog Luna is twelve years old, so she's older than my little brother. We found her in the street when she was a puppy. She was very thin and she was afraid of people. Now she's friendly with everyone. She can't run fast any more, but she still loves walking on the beach. She sleeps on my bed, but my dad doesn't know that!"
+      },
+      {
+        id: "C",
+        name: "Mei",
+        title: "Mei",
+        content: "I've got six fish. I wanted a cat, but my sister gets ill when she is near animals with hair. At first I thought fish were boring, but now I watch them before I go to bed because it helps me relax. I bought them with my own money. When we go on holiday, our neighbour comes to our flat and gives them food."
+      }
+    ],
+    questions: [
+      {
+        id: "a2_r_p2_e6_q7",
+        question: "Who has a pet that lives outside?",
+        answer: "A",
+        explanation: "Biscuit the rabbit lives in Hannah's garden."
+      },
+      {
+        id: "a2_r_p2_e6_q8",
+        question: "Who has a secret about their pet?",
+        answer: "B",
+        explanation: "Luna sleeps on Diego's bed and his dad doesn't know."
+      },
+      {
+        id: "a2_r_p2_e6_q9",
+        question: "Who wanted a different kind of animal?",
+        answer: "C",
+        explanation: "Mei wanted a cat."
+      },
+      {
+        id: "a2_r_p2_e6_q10",
+        question: "Who had to wait a long time to get a pet?",
+        answer: "A",
+        explanation: "Hannah asked her parents every day for a year."
+      },
+      {
+        id: "a2_r_p2_e6_q11",
+        question: "Who paid for their pets?",
+        answer: "C",
+        explanation: "Mei bought the fish with her own money."
+      },
+      {
+        id: "a2_r_p2_e6_q12",
+        question: "Who has a pet that had a difficult life in the past?",
+        answer: "B",
+        explanation: "Diego found Luna in the street, and she was thin and afraid."
+      },
+      {
+        id: "a2_r_p2_e6_q13",
+        question: "Who doesn't like one of the jobs they have to do?",
+        answer: "A",
+        explanation: "Hannah doesn't enjoy cleaning the rabbit's house."
+      }
+    ]
+  },
+  {
+    title: "How I get to school",
+    text_preview: "Three teenagers write about their journey to school. Who does each question talk about?",
+    first_question: 7,
+    texts: [
+      {
+        id: "A",
+        name: "Lars",
+        title: "Lars",
+        content: "I live on a small island, so I go to school by boat. The journey takes twenty-five minutes. In winter it's still dark when we leave, and sometimes the sea is so bad that the boat can't go. Then I stay at home and my teacher sends me work by email. I always do my homework on the way back, so I'm free when I get home."
+      },
+      {
+        id: "B",
+        name: "Aisha",
+        title: "Aisha",
+        content: "My school is only ten minutes from my house, so I walk there with my best friend. We talk all the way! In the past my mum took me by car, but there was too much traffic and I was often late. Now I'm never late, and I feel better because I do some exercise every morning. When it rains, we just wear our boots."
+      },
+      {
+        id: "C",
+        name: "Oliver",
+        title: "Oliver",
+        content: "I get up at six because my bus leaves at five to seven. The journey takes over an hour, because the bus stops in lots of villages. I don't mind. I listen to music or I sleep. The driver, Mr Bell, knows all our names and tells funny jokes. Next year I'm going to cycle with my cousin when the weather is good."
+      }
+    ],
+    questions: [
+      {
+        id: "a2_r_p2_e7_q7",
+        question: "Who travels for the longest time?",
+        answer: "C",
+        explanation: "Oliver's bus journey takes more than an hour."
+      },
+      {
+        id: "a2_r_p2_e7_q8",
+        question: "Who sometimes can't get to school?",
+        answer: "A",
+        explanation: "When the sea is bad, the boat can't go and Lars stays at home."
+      },
+      {
+        id: "a2_r_p2_e7_q9",
+        question: "Who changed the way they go to school?",
+        answer: "B",
+        explanation: "Aisha went by car in the past, but now she walks."
+      },
+      {
+        id: "a2_r_p2_e7_q10",
+        question: "Who likes the person who takes them to school?",
+        answer: "C",
+        explanation: "Oliver's driver knows all their names and tells funny jokes."
+      },
+      {
+        id: "a2_r_p2_e7_q11",
+        question: "Who studies during the journey?",
+        answer: "A",
+        explanation: "Lars does his homework on the way back."
+      },
+      {
+        id: "a2_r_p2_e7_q12",
+        question: "Who says the journey is good for their health?",
+        answer: "B",
+        explanation: "Aisha feels better because she does some exercise every morning."
+      },
+      {
+        id: "a2_r_p2_e7_q13",
+        question: "Who has a plan to travel in a different way?",
+        answer: "C",
+        explanation: "Oliver is going to cycle next year."
+      }
+    ]
+  },
+  {
+    title: "My favourite place in town",
+    text_preview: "Three young people write about a place they love. Who does each question talk about?",
+    first_question: 7,
+    texts: [
+      {
+        id: "A",
+        name: "Bruno",
+        title: "Bruno",
+        content: "My favourite place is the old market. My grandparents have a cheese shop there, and I help them on Saturday mornings. It's noisy and it smells of fish, but I love it! Everybody knows me, and people often give me fruit. My friends think it's a strange place to like. They only want to go to the new shopping centre, but I think it's boring."
+      },
+      {
+        id: "B",
+        name: "Tess",
+        title: "Tess",
+        content: "I go to the skatepark by the river almost every day. When it opened last year, I didn't know how to skate. The older kids taught me, and now I teach the younger ones. There isn't a café, so I always bring water and a sandwich. The only problem is that there are no lights, so we have to go home when it gets dark."
+      },
+      {
+        id: "C",
+        name: "Yuki",
+        title: "Yuki",
+        content: "I love the city library. It has big windows and you can see the whole town from the third floor. I don't only go there to read. They also have film nights and a chess club, and everything is free. I met my best friend there two years ago. We both wanted to borrow the same book! It closes on Mondays, so Monday is my worst day."
+      }
+    ],
+    questions: [
+      {
+        id: "a2_r_p2_e8_q7",
+        question: "Who helps people in their family?",
+        answer: "A",
+        explanation: "Bruno helps his grandparents in their cheese shop."
+      },
+      {
+        id: "a2_r_p2_e8_q8",
+        question: "Who learned to do something new at this place?",
+        answer: "B",
+        explanation: "Tess learned to skate at the skatepark."
+      },
+      {
+        id: "a2_r_p2_e8_q9",
+        question: "Who likes the view from this place?",
+        answer: "C",
+        explanation: "Yuki can see the whole town from the third floor."
+      },
+      {
+        id: "a2_r_p2_e8_q10",
+        question: "Who has friends with a different opinion about the place?",
+        answer: "A",
+        explanation: "Bruno's friends think it's strange to like the market."
+      },
+      {
+        id: "a2_r_p2_e8_q11",
+        question: "Who made an important friend at this place?",
+        answer: "C",
+        explanation: "Yuki met her best friend at the library."
+      },
+      {
+        id: "a2_r_p2_e8_q12",
+        question: "Who can't stay there late?",
+        answer: "B",
+        explanation: "There are no lights, so Tess has to go home when it gets dark."
+      },
+      {
+        id: "a2_r_p2_e8_q13",
+        question: "Who takes their own food?",
+        answer: "B",
+        explanation: "There isn't a café, so Tess always brings a sandwich."
+      }
+    ]
+  },
+  {
+    title: "A birthday I remember",
+    text_preview: "Three people write about a special birthday. Who does each question talk about?",
+    first_question: 7,
+    texts: [
+      {
+        id: "A",
+        name: "Nadia",
+        title: "Nadia",
+        content: "When I was thirteen, I thought my friends had forgotten my birthday. Nobody said anything at school! I was really sad. But when I got home, they were all in my living room with a huge cake. My brother had planned everything. I cried, but because I was happy. We danced until midnight, and the neighbours came too!"
+      },
+      {
+        id: "B",
+        name: "Sam",
+        title: "Sam",
+        content: "For my twelfth birthday I went camping with my dad. We walked to a lake and cooked fish on a fire. In the night it started to rain and our tent fell down, so we slept in the car. I was wet and cold, but we laughed a lot. My dad gave me his old watch that day, and I still wear it every morning."
+      },
+      {
+        id: "C",
+        name: "Carla",
+        title: "Carla",
+        content: "I had my fifteenth birthday in hospital because I had broken my leg the day before. I was angry, because I had tickets for a concert that night. But the nurses sang to me and brought me an ice cream. The best thing was that the singer heard my story and sent me a video message! I've watched it about a hundred times."
+      }
+    ],
+    questions: [
+      {
+        id: "a2_r_p2_e9_q7",
+        question: "Who had a problem with the weather?",
+        answer: "B",
+        explanation: "It started to rain and Sam's tent fell down."
+      },
+      {
+        id: "a2_r_p2_e9_q8",
+        question: "Who couldn't go to an event?",
+        answer: "C",
+        explanation: "Carla had concert tickets, but she was in hospital."
+      },
+      {
+        id: "a2_r_p2_e9_q9",
+        question: "Who had a surprise party?",
+        answer: "A",
+        explanation: "Nadia's friends were in her living room with a cake."
+      },
+      {
+        id: "a2_r_p2_e9_q10",
+        question: "Who still uses a present from that day?",
+        answer: "B",
+        explanation: "Sam wears his dad's old watch every morning."
+      },
+      {
+        id: "a2_r_p2_e9_q11",
+        question: "Who got a message from someone famous?",
+        answer: "C",
+        explanation: "The singer sent Carla a video message."
+      },
+      {
+        id: "a2_r_p2_e9_q12",
+        question: "Who thanks a brother for organising the day?",
+        answer: "A",
+        explanation: "Nadia's brother had planned everything."
+      },
+      {
+        id: "a2_r_p2_e9_q13",
+        question: "Who had fun although the night was uncomfortable?",
+        answer: "B",
+        explanation: "Sam was wet and cold and slept in the car, but they laughed a lot."
+      }
+    ]
+  },
+  {
+    title: "Three young artists",
+    text_preview: "Three teenagers write about the art they make. Who does each question talk about?",
+    first_question: 7,
+    texts: [
+      {
+        id: "A",
+        name: "Felix",
+        title: "Felix",
+        content: "I make small animals out of old newspapers. I started because I broke my arm and couldn't play football for two months. My art teacher showed me how to do it with one hand! Now my arm is fine, but I haven't stopped. I give the animals to my friends as presents. I've made more than fifty, and my favourite is a blue elephant."
+      },
+      {
+        id: "B",
+        name: "Zoe",
+        title: "Zoe",
+        content: "I draw comics about a girl who can talk to trees. I put a new story on my website every Friday, and people from many countries read it. Some of them write to me, and one boy from Brazil has become a good friend. My parents worry because I go to bed late when I'm drawing. One day I want to write a real book."
+      },
+      {
+        id: "C",
+        name: "Amir",
+        title: "Amir",
+        content: "I take photos of doors. It sounds strange, but every door is different! I use my grandfather's old camera, so I can't see the photos until they are printed. That's the part I like best, because it's always a surprise. Last month a café in my town put ten of my photos on its walls, and I sold three of them."
+      }
+    ],
+    questions: [
+      {
+        id: "a2_r_p2_e10_q7",
+        question: "Who has earned money with their art?",
+        answer: "C",
+        explanation: "Amir sold three of his photos."
+      },
+      {
+        id: "a2_r_p2_e10_q8",
+        question: "Who started because of an accident?",
+        answer: "A",
+        explanation: "Felix broke his arm and couldn't play football."
+      },
+      {
+        id: "a2_r_p2_e10_q9",
+        question: "Who shares their work on the internet?",
+        answer: "B",
+        explanation: "Zoe puts a new story on her website every Friday."
+      },
+      {
+        id: "a2_r_p2_e10_q10",
+        question: "Who uses something that belonged to a family member?",
+        answer: "C",
+        explanation: "Amir uses his grandfather's old camera."
+      },
+      {
+        id: "a2_r_p2_e10_q11",
+        question: "Who gives their work to friends?",
+        answer: "A",
+        explanation: "Felix gives the animals to his friends."
+      },
+      {
+        id: "a2_r_p2_e10_q12",
+        question: "Whose family is worried about something?",
+        answer: "B",
+        explanation: "Zoe's parents worry because she goes to bed late."
+      },
+      {
+        id: "a2_r_p2_e10_q13",
+        question: "Who uses things that other people don't want any more?",
+        answer: "A",
+        explanation: "Felix makes his animals out of old newspapers."
+      }
+    ]
   }
 ];

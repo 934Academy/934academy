@@ -622,5 +622,265 @@ export const EXERCISES_C1_READING_P6 = [
         explanation: "Reviewer A states that Thorne's chapters on physiological stress responses are 'rigorously researched'. Reviewer D echoes this, stating his 'scientific data linking environmental aesthetics to emotional well-being is robust and irrefutable'."
       }
     ]
+  },
+  {
+    title: "Text 13: Should Zoos Have a Future?",
+    text_preview: "Four writers give their opinions on the role of zoos in the modern world...",
+    texts: [
+      {
+        id: "A",
+        title: "Text A",
+        content: "The modern zoo likes to present itself as an ark, and there is some truth in the image. A handful of species that had vanished from the wild have been bred in captivity and released, and those who dismiss such work have generally never seen the figures. What the figures also show, however, is that these animals account for a tiny proportion of those on display. The elephants and the lions are there because they sell tickets. As for the claim that children learn to love nature by looking at it through glass, studies suggest that most visitors stand in front of a cage for less than two minutes and can recall next to nothing afterwards. An animal that has been kept in a well-designed enclosure may live longer than its wild cousins, and I accept that keepers do everything in their power to look after them. Yet none of this seems to me to justify the institution as it stands. Let us keep the breeding centres, close the gates to the public, and be honest about what the rest was for."
+      },
+      {
+        id: "B",
+        title: "Text B",
+        content: "I grew up in a tower block, and the first living thing that I ever saw that was bigger than a dog was a giraffe. It is easy for people who have been on safari to sneer at zoos. For millions of city children there is no other way to stand within a few feet of a wild animal, and I have never met a biologist who couldn't name the one that started it all. Nor should we forget the scientists behind the scenes, whose breeding programmes have brought several species back from the edge. It would be foolish to deny that there are zoos where the animals pace up and down in misery, and even in the best of them, a creature that would roam over fifty miles in a day cannot be said to lead a natural life. It is a price that the animals pay, and we should admit it. But I believe that it is one worth paying, and that our cities would be poorer places without them."
+      },
+      {
+        id: "C",
+        title: "Text C",
+        content: "Those who defend zoos are fond of the word 'conservation', but it does not stand up to close examination. The great majority of animals born in captivity will never be released, and could not survive if they were. The money that is spent on a single panda house would protect thousands of acres of forest, along with everything that lives in it. I have more sympathy with the argument about education. I have watched a class of seven-year-olds fall silent in front of a gorilla, and something was happening in that silence that no film could have produced. But what precisely is being taught? That it is acceptable to lock up a thinking creature because we are curious about it. The boredom of those animals is plain to anyone who cares to look, and no amount of artificial rock will cure it. In a generation's time, I suspect, we will look back on zoos as we now look back on the circus, and wonder what took us so long."
+      },
+      {
+        id: "D",
+        title: "Text D",
+        content: "Much of the debate about zoos is conducted as if nothing had changed since the days of iron bars and concrete floors. Today's enclosures are designed by people who have devoted their careers to understanding what each species needs, and an animal with space, stimulation, medical care and no predators is, by any measure that I know of, doing rather well. The case for their scientific work is just as strong: there are frogs, birds and antelopes alive today for no other reason. I am less convinced by the sentimental notion that a Sunday afternoon at the zoo turns people into environmentalists. Most of them, in my experience, are chiefly interested in the ice cream. That hardly matters, though. Their tickets pay for the laboratories. To shut the doors to the public, as some would like, would be to turn off the tap. Zoos are not perfect, but the world is losing species by the day, and this is no time to be throwing away one of the few tools that we have."
+      }
+    ],
+    questions: [
+      {
+        id: "p6_s13_q1",
+        question: "has a different opinion from the others on the value of zoos' work to save species?",
+        answer: "C",
+        explanation: "A, B and D all accept that breeding programmes have saved some species. C says that the idea of conservation \"does not stand up to close examination\"."
+      },
+      {
+        id: "p6_s13_q2",
+        question: "shares writer A's view of how much visitors learn from zoos?",
+        answer: "D",
+        explanation: "A says that visitors \"can recall next to nothing\". D is also unconvinced that a visit \"turns people into environmentalists\". B and C believe that it has a real effect."
+      },
+      {
+        id: "p6_s13_q3",
+        question: "shares writer B's opinion about the quality of life of the animals?",
+        answer: "C",
+        explanation: "B admits that they \"cannot be said to lead a natural life\", and C mentions their obvious boredom. A and D think that they are well cared for."
+      },
+      {
+        id: "p6_s13_q4",
+        question: "has a different view from writer D on whether zoos should stay open to the public, while agreeing about their scientific value?",
+        answer: "A",
+        explanation: "A would \"keep the breeding centres\" but \"close the gates to the public\". D says that this would \"turn off the tap\". B wants zoos to continue, and C rejects their scientific value."
+      }
+    ]
+  },
+  {
+    title: "Text 14: The Four-Day Week",
+    text_preview: "Four economists discuss proposals to shorten the working week...",
+    texts: [
+      {
+        id: "A",
+        title: "Text A",
+        content: "Whenever a company announces that it has moved to a four-day week with no loss of pay, the headlines are ecstatic: output is up, sick leave is down, everyone is smiling. I don't doubt the figures. People who are rested do work better, and a good deal of what fills the average Friday could disappear without anybody noticing. My reservations have to do with who gets to benefit. It is all very well for a design agency, but a hospital that closes on Fridays is not a hospital. Unless governments are prepared to pay for thousands of extra nurses, bus drivers and carers, we risk creating two classes of worker, one of which waits on the other during its long weekend. Nor do I believe that the change can be left to individual firms, since the ones that need it most will be the last to adopt it. If it is to come at all, it should be by law, and for everybody."
+      },
+      {
+        id: "B",
+        title: "Text B",
+        content: "It is worth remembering that the five-day week was itself once regarded as a dangerous fantasy. The arguments that are being used today, about competitiveness and the national character, are the same ones, word for word. What the trials demonstrate is that people get as much done in four days as in five, and I see no reason why this should apply only to those who sit at desks. A hospital, too, can reorganise its shifts; several have, and have found that fewer nurses leave as a result. I would, however, urge politicians to keep out of it. The strength of the present movement is that each organisation has found its own way, by trial and error. A single rule, imposed from above, would be a gift to the lawyers and a burden on everybody else. Let the good employers show the way. Their competitors will follow soon enough, once they start losing their best staff."
+      },
+      {
+        id: "C",
+        title: "Text C",
+        content: "Most of the studies that are quoted in favour of the four-day week share a weakness: they were carried out in companies that had volunteered. These were well-run firms with motivated staff, and they knew that they were being watched. It is hardly astonishing that they did well for six months. I would be very surprised if the effect lasted, and I would be more surprised still if it could be reproduced in a factory or a care home, where the work cannot simply be done faster. You cannot wash an elderly person in four-fifths of the time. This isn't to say that firms should be prevented from trying. If an employer believes that it will help to attract good people, that is a matter for the employer, and for nobody else. But the idea that parliament should turn a fashionable experiment into an obligation strikes me as reckless."
+      },
+      {
+        id: "D",
+        title: "Text D",
+        content: "We have been told for a century that machines would set us free, and for a century the extra wealth has gone elsewhere. I support the four-day week not because it makes people more productive, although the claim that it does seems to me to rest on rather thin evidence, but because time is the thing that most of us are poorest in. If output falls a little, so be it. There is more to life than output. The usual objection is that it could never work for nurses, or for people in shops. With proper planning, and with the will to pay for it, there is no job that cannot be shared out differently; we managed it when we abolished the twelve-hour day. And that, let us remember, was not brought about by the generosity of employers. It took legislation, passed in the face of furious opposition, and so will this."
+      }
+    ],
+    questions: [
+      {
+        id: "p6_s14_q1",
+        question: "has a similar opinion to writer C on the reliability of the claim that people produce more in a shorter week?",
+        answer: "D",
+        explanation: "C thinks that the studies have \"a weakness\", and D says that the claim rests \"on rather thin evidence\". A and B accept the figures."
+      },
+      {
+        id: "p6_s14_q2",
+        question: "shares writer A's view on how the change should be introduced?",
+        answer: "D",
+        explanation: "Both believe that it requires a law. B and C think that it should be left to employers."
+      },
+      {
+        id: "p6_s14_q3",
+        question: "has the same opinion as writer B on whether the shorter week could be extended to all types of work?",
+        answer: "D",
+        explanation: "B sees \"no reason why this should apply only to those who sit at desks\", and D says that \"there is no job that cannot be shared out differently\". A and C see serious difficulties."
+      },
+      {
+        id: "p6_s14_q4",
+        question: "accepts the results of the trials but expresses concern about unequal treatment of workers?",
+        answer: "A",
+        explanation: "A doesn't \"doubt the figures\", but fears \"two classes of worker\"."
+      }
+    ]
+  },
+  {
+    title: "Text 15: Learning by Heart",
+    text_preview: "Four teachers write about whether students should have to memorise things...",
+    texts: [
+      {
+        id: "A",
+        title: "Text A",
+        content: "When I started teaching, learning poetry by heart was regarded as something close to cruelty. I made my classes do it anyway. Twenty years later, former pupils stop me in the street and recite whole verses, usually with a grin. What you have learned by heart belongs to you; it is there in the hospital waiting room when your phone is not. I have also come to believe that memory is the foundation of thought rather than its enemy. You cannot think critically about a period of history if you have to look up every date. Naturally, there are students who find it hard, and for a few of them it can be a source of real distress, which is why I never ask anyone to perform alone. But I would no more abandon it for that reason than I would abandon mathematics. As for examinations, they are a blunt instrument, and the sooner we find something better than two hours of frantic writing in a silent hall, the happier I shall be."
+      },
+      {
+        id: "B",
+        title: "Text B",
+        content: "Nobody, so far as I am aware, has ever been offered a job on the strength of being able to list the kings of England. We carry the sum of human knowledge around in our pockets. What young people need is to be able to judge what they find there, and every hour spent on repeating facts is an hour stolen from that. I am told that you need facts before you can think. In my classroom it happens the other way round: give students a real problem, and they will pick up whatever facts they need, and remember them, because they had a use for them. I might be more tolerant of the practice if it did no harm. But I have seen too many bright children decide at the age of eight that they are stupid, for no better reason than that they couldn't chant their tables as fast as the child in the next seat. And I notice that the enthusiasts are nearly always the same people who are in love with exams, which reward precisely the skill that matters least."
+      },
+      {
+        id: "C",
+        title: "Text C",
+        content: "I teach music, and in my subject the question scarcely arises. A pianist who is reading the notes isn't yet playing the piece. It's only when the fingers know the way that the mind is free to consider what it all means, and I am convinced that the same applies to a chemist or a translator. The things that we no longer have to think about are what allow us to think. My colleagues worry about the pressure on the less able. In my experience, it is often these very children who shine: the boy who struggled to write a sentence could play forty tunes, and he walked taller for it. I would go further, and say that I'm in favour of testing it. A formal examination is a frightening occasion, but so is a concert. It gives people a reason to prepare, and I have yet to come across any alternative that is half as fair."
+      },
+      {
+        id: "D",
+        title: "Text D",
+        content: "There is a good deal of romantic nonsense talked about memorising, chiefly by people who were good at it. I wasn't. I remember standing beside my desk at the age of nine with my mouth open and nothing coming out, and I remember the laughter. I would not put any child through that, and I don't. And yet I have to admit that something has been lost. My students are quick, and they are clever, but they are like people trying to cook with an empty cupboard: they have to run out to the shop for every egg. Without a certain stock of knowledge, there is nothing for the critical mind to work on. So we do learn things in my lessons, quietly, by means of games and repetition, and nobody is made to stand up. Then, in June, the examination comes round, and I am obliged to say in its defence that it does at least treat everybody in the same way. I have seen what happens when marks depend on whether the teacher likes you."
+      }
+    ],
+    questions: [
+      {
+        id: "p6_s15_q1",
+        question: "has a different opinion from the others on the relationship between memory and the ability to think?",
+        answer: "B",
+        explanation: "A, C and D all say that thinking depends on knowledge that has been stored. B says that \"it happens the other way round\"."
+      },
+      {
+        id: "p6_s15_q2",
+        question: "shares writer D's view of the use of formal examinations?",
+        answer: "C",
+        explanation: "Both defend exams as fair. A calls them \"a blunt instrument\", and B says that they reward \"the skill that matters least\"."
+      },
+      {
+        id: "p6_s15_q3",
+        question: "has a different view from the others on the effect of memorising on weaker students?",
+        answer: "C",
+        explanation: "A, B and D all mention distress or humiliation. C says that \"it is often these very children who shine\"."
+      },
+      {
+        id: "p6_s15_q4",
+        question: "shares writer B's opinion of examinations, but not of learning by heart?",
+        answer: "A",
+        explanation: "A would like to find \"something better\" than exams, but strongly supports memorising."
+      }
+    ]
+  },
+  {
+    title: "Text 16: Who Owns the Past?",
+    text_preview: "Four writers consider whether museums should return objects to the countries they came from...",
+    texts: [
+      {
+        id: "A",
+        title: "Text A",
+        content: "The great museums of Europe were built to tell the story of the whole world under one roof, and it is an idea that I still find moving. In a single afternoon, one can walk from Egypt to China by way of Peru, and see what they have in common. Nevertheless, I cannot see how we can go on telling that story with objects that were taken at the point of a gun. Where the historical record shows theft, the object ought to go home, and the sooner the better. I am unimpressed by the suggestion that it will not be safe there. Quite apart from being insulting, it is not supported by the facts: some of the most advanced museums that I have visited in recent years have been in Africa. And those who fear that our own galleries will be left empty should take a look in the basement, where nine-tenths of the collection has been sitting in the dark for a century."
+      },
+      {
+        id: "B",
+        title: "Text B",
+        content: "Every few months another campaign is launched for the return of some statue or other, and each one is presented as a simple matter of justice. It is nothing of the kind. The kingdoms from which these things came have in many cases ceased to exist, and it is far from obvious that a modern government has a better claim than anybody else. In the meantime, there is a practical question that no one likes to raise. Conservation is expensive, and there are places where a change of regime or a cut in the budget could mean the loss of something irreplaceable. I would sooner be thought impolite than see that happen. What is truly precious about the great international collections is that they allow us to see one civilisation beside another. Take away a piece here and a piece there, and before long there will be nothing left but a row of national museums, each one admiring itself in the mirror."
+      },
+      {
+        id: "C",
+        title: "Text C",
+        content: "I have heard it said that a mask from Benin 'belongs to humanity', and I have noticed that humanity always seems to live in London, Paris or New York. A young person in Benin City who wants to see the finest works of her own ancestors has to apply for a visa, and will quite possibly be refused. The notion of the universal museum is an attractive one only to those who live within reach of it. The objects should be returned, without conditions, and without lectures about humidity. If a country chooses to put a mask back into the hands of the people who once danced in it, that is no concern of ours. I do not accept, either, that visitors here would be the losers. Modern copies are so good that experts have been fooled by them, and a gallery that explained honestly why the original had gone home would be a great deal more interesting than the one that we have now."
+      },
+      {
+        id: "D",
+        title: "Text D",
+        content: "My own view has changed over the years, largely as a result of working with colleagues in Nigeria and Cambodia. I used to worry about whether objects would be properly cared for. I now think that the question was one that I had no business asking, and the laboratories that I have seen there would put some of ours to shame. That said, I am not in favour of emptying the shelves in one grand gesture. I would be sorry to see the end of places where a child can discover, in the space of a few rooms, that people everywhere have made beautiful things. Long-term loans, travelling exhibitions and shared ownership seem to me to offer a way forward in which nobody has to lose. It is slow, unglamorous work, and it makes poor headlines. But a museum that lends generously and borrows humbly will be of more use to the world than one that has been either stripped bare or locked up tight."
+      }
+    ],
+    questions: [
+      {
+        id: "p6_s16_q1",
+        question: "has a different opinion from the others about whether objects would be well looked after if they were returned?",
+        answer: "B",
+        explanation: "A, C and D all reject this worry. B says that there are places where something irreplaceable could be lost."
+      },
+      {
+        id: "p6_s16_q2",
+        question: "has a different view from the others on the value of museums that bring together objects from many cultures?",
+        answer: "C",
+        explanation: "A, B and D all value them. C says that the idea is attractive \"only to those who live within reach of it\"."
+      },
+      {
+        id: "p6_s16_q3",
+        question: "shares writer A's view that museums in Europe would still have plenty to offer if objects were returned?",
+        answer: "C",
+        explanation: "A points to what is kept in the basement, and C to modern copies and a more interesting gallery. B and D fear that something would be lost."
+      },
+      {
+        id: "p6_s16_q4",
+        question: "proposes a compromise rather than a clear position for or against returning objects?",
+        answer: "D",
+        explanation: "D suggests \"long-term loans, travelling exhibitions and shared ownership\". A and C are for returning objects, and B is against."
+      }
+    ]
+  },
+  {
+    title: "Text 17: Life Without a Car",
+    text_preview: "Four writers discuss whether private cars should be banned from city centres...",
+    texts: [
+      {
+        id: "A",
+        title: "Text A",
+        content: "I have lived in the centre of a large city for thirty years and have never owned a car, so you might expect me to welcome a ban. I do, but not without some misgivings. The benefits to our lungs are beyond dispute: wherever traffic has been removed, the air has improved within weeks, and so have the figures for childhood asthma. Shopkeepers always predict disaster, and it never comes, because people on foot stop and look in windows, and people in cars do not. What troubles me is the speed with which some councils have acted. My neighbour is eighty-three and cannot walk to the tram. She was not consulted, and she has scarcely left her flat since the barriers went up. A policy that makes the city pleasant for the young and fit while imprisoning the old is one that has been only half thought out."
+      },
+      {
+        id: "B",
+        title: "Text B",
+        content: "The campaign against the car is led by people who live within walking distance of everything that they need. I would invite them to spend a week with a plumber, who has to carry a boiler across a city with his tools, or with a nurse whose shift ends at three in the morning. For those who are less mobile, moreover, a car is not a luxury but a pair of legs. I will not pretend that exhaust fumes are good for anybody, and a centre without cars would certainly have cleaner air. But engines are changing fast, and in ten years' time the problem will have solved itself, without the need for barriers. What will not recover so easily is the high street. I have spoken to dozens of small traders whose customers simply went elsewhere when the parking disappeared, and several of them have closed for good."
+      },
+      {
+        id: "C",
+        title: "Text C",
+        content: "When my own city closed its centre to traffic, I was among those who signed the petition against it. I had visions of boarded-up shops and angry crowds. I was wrong, and I am happy to say so in print. The bakery on my corner has taken on two more staff. There are tables where there used to be taxis, and you can hear people's voices. It is sometimes objected that such schemes are hard on the disabled and the elderly. In our case they were asked first, they were given permits and a free minibus, and a friend of mine who uses a wheelchair tells me that she can cross the square on her own for the first time. The one claim that I would treat with some caution is the one that is made most often. The dirty air hasn't vanished. It has moved to the ring road, where the rents are lower and people complain less."
+      },
+      {
+        id: "D",
+        title: "Text D",
+        content: "Cities are for people, and the car has had them for quite long enough. In the space that is taken up by one parked vehicle, you could put ten bicycles, or a tree. I find the arguments about trade particularly weak, since study after study has shown that spending goes up when the traffic is taken away. The health benefits are, if anything, even better documented, and I can only suppose that those who doubt them have not read the evidence. I'm often told that I am forgetting the elderly. On the contrary, I am thinking of them. It is the old who cannot cross a six-lane road in the time that the lights allow, and the old who suffer most from the fumes. Nothing would do more for their independence than wide, flat pavements with plenty of benches. We should stop holding consultations and start digging."
+      }
+    ],
+    questions: [
+      {
+        id: "p6_s17_q1",
+        question: "has a different opinion from the others on the effect of car bans on local businesses?",
+        answer: "B",
+        explanation: "A, C and D all say that trade has not suffered or has improved. B has spoken to traders who have closed."
+      },
+      {
+        id: "p6_s17_q2",
+        question: "has a different view from the others about the effect on air quality?",
+        answer: "C",
+        explanation: "A, B and D accept that removing cars makes the air cleaner. C says that the pollution \"has moved to the ring road\"."
+      },
+      {
+        id: "p6_s17_q3",
+        question: "shares writer B's concern about the effect of a ban on people who have difficulty walking?",
+        answer: "A",
+        explanation: "A describes a neighbour who \"has scarcely left her flat\". C and D believe that such people can benefit."
+      },
+      {
+        id: "p6_s17_q4",
+        question: "shares writer C's view that older people can gain from the removal of traffic?",
+        answer: "D",
+        explanation: "C's city gave them permits and a minibus, and a friend can now cross the square. D says that \"nothing would do more for their independence\"."
+      }
+    ]
   }
 ];

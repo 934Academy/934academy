@@ -1,8 +1,6 @@
 import { saveResult } from '../auth.js';
 import { audioscript } from './audioscript.js';
-
-// Para comparar: sin mayúsculas, espacios de más, símbolo £ ni punto final
-const clean = (t) => String(t || '').toLowerCase().replace(/[’`´]/g, "'").replace(/£/g, '').replace(/\s+/g, ' ').trim().replace(/\.$/, '');
+import { clean } from './clean.js';
 
 let exercise = null;
 let answers = {};

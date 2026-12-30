@@ -1042,5 +1042,418 @@ export const EXERCISES_C1_READING_P5 = [
         explanation: "'Buildings are never neutral. Every design decision... carries assumptions... and those assumptions shape behaviour.' Architects 'have always known this intuitively'."
       }
     ]
+  },
+  {
+    title: " Set 13: The Tyranny of the To-Do List",
+    text_preview: "A journalist reflects on our obsession with ticking things off...",
+    reading_text: `<h2>The Tyranny of the To-Do List</h2>
+<p>I keep a list on my kitchen table, and I am not proud to say that I have been known to add to it a task that I have already completed, purely for the satisfaction of crossing it out. When I confessed this to a room of three hundred people at a conference last spring, I expected to be laughed at. Instead there was a pause, then a murmur, and then, one after another, the hands went up. I have since come to think of it as a kind of secret handshake. We are the people of the list, and we are legion.</p>
+<p>The to-do list has an impressive pedigree. Leonardo da Vinci left notes to himself in which 'describe the tongue of the woodpecker' appears alongside instructions to buy eels. Benjamin Franklin drew up a timetable for each day, beginning at five in the morning with the question 'What good shall I do this day?' It is tempting to conclude that the list was the secret of their success, and there is no shortage of books that will tell you precisely that. What such books tend to overlook is that Franklin admitted that he hardly ever stuck to his timetable, and that Leonardo died with the greater part of his projects unfinished.</p>
+<p>Psychologists have a name for the mechanism that gives the list its power over us. In the 1920s Bluma Zeigarnik, sitting in a café in Berlin, noticed that the waiters could remember the most complicated orders as long as the bill had not been paid. Once it had, everything vanished. Interrupted tasks, she went on to show, nag at us; finished ones let us go. More recently it has been found that we needn't actually finish anything in order to silence the nagging. It is enough to make a specific plan. Writing 'call the plumber on Tuesday' brings much the same relief as calling the plumber, which goes some way towards explaining both why lists make us feel so much better and why my tap was still dripping in November.</p>
+<p>And here, I think, we come to the difficulty. A list is supposed to be a servant, but it has a servant's talent for quietly taking charge of the household. It favours what can be ticked. 'Reply to Karen' will always defeat 'be a better friend to Karen', since nobody has ever managed to cross out the latter. The result is that the small and the urgent march past us in an endless parade, while the things that we would say, if asked, matter most to us never even make it onto the page. I once looked through a year's worth of my old lists, which I had kept for reasons that I'd rather not go into. I had renewed, collected, returned and confirmed. There was no mention of my father, who had been ill for most of that time.</p>
+<p>I don't wish to suggest that we should throw our lists away. The movement that urges us to do just that, and to 'live in the moment', seems to me to be largely composed of people who have somebody else to remember their dentist's appointments. A friend of mine, a surgeon, was scathing when I raised the idea with her. In her operating theatre a simple checklist, nineteen items long, had cut the number of deaths by almost half. 'You want to live in the moment?' she said. 'Then make sure that somebody's counted the instruments.'</p>
+<p>What I have done instead is rather modest. Each Sunday evening I draw a line down the middle of the page. On the left go the tasks, in all their tedious glory. On the right I write no more than three things, and the only rule is that it must be impossible to tick them off. This week's say 'Dad', 'the garden' and 'read something difficult'. I look at that column every morning. I couldn't tell you that it has made me more productive, and I rather hope that it hasn't. But last Thursday I found myself sitting on a bench with my father, eating chips out of the paper and arguing about a football match that took place in 1974, and it occurred to me that at that very moment there were eleven things on the left-hand side of the page that I had failed to do. I waited for the familiar tug of guilt. My father stole one of my chips. The tug, if it came at all, was too faint for me to be certain.</p>`,
+    questions: [
+      {
+        id: "p5_s13_q1",
+        question: "What does the reaction of the audience at the conference reveal to the writer?",
+        options: [
+          "The habit is more common than the writer had supposed.",
+          "People find it embarrassing to talk about their habits.",
+          "The point had not been made clearly.",
+          "Others had developed better methods."
+        ],
+        answer: 0,
+        explanation: "The hands \"went up\" one after another, and the writer concludes that \"we are legion\", i.e. very numerous."
+      },
+      {
+        id: "p5_s13_q2",
+        question: "What point is made about Leonardo and Franklin?",
+        options: [
+          "They would have achieved more without making lists.",
+          "They exaggerated the usefulness of planning.",
+          "Their lists were more ambitious than those of today.",
+          "Their example does not prove what it is often said to prove."
+        ],
+        answer: 3,
+        explanation: "Books claim that lists explain their success, but Franklin rarely followed his and Leonardo left most projects unfinished."
+      },
+      {
+        id: "p5_s13_q3",
+        question: "The writer mentions the plumber in order to illustrate",
+        options: [
+          "why some tasks are more difficult to remember than others.",
+          "how interruptions prevent us from finishing what we begin.",
+          "why it is important to set a date for each task.",
+          "how planning a task can become a substitute for doing it."
+        ],
+        answer: 3,
+        explanation: "Writing the plan brought the same relief as calling, so the tap \"was still dripping in November\"."
+      },
+      {
+        id: "p5_s13_q4",
+        question: "What is the writer's main criticism of lists in the fourth paragraph?",
+        options: [
+          "They encourage us to take on too many responsibilities.",
+          "They become more complicated as time goes by.",
+          "They draw our attention away from what we truly value.",
+          "They make us feel guilty about our relationships."
+        ],
+        answer: 2,
+        explanation: "Lists favour \"what can be ticked\", so what matters most \"never even make[s] it onto the page\"."
+      },
+      {
+        id: "p5_s13_q5",
+        question: "What is suggested about people who advise us to 'live in the moment'?",
+        options: [
+          "They misunderstand scientific research.",
+          "They are more relaxed than other people.",
+          "They are in a privileged position.",
+          "They fail to follow their own advice."
+        ],
+        answer: 2,
+        explanation: "The writer says that they mostly \"have somebody else to remember their dentist's appointments\"."
+      },
+      {
+        id: "p5_s13_q6",
+        question: "What does the final scene suggest about the writer?",
+        options: [
+          "The writer has finally managed to complete every task.",
+          "The writer is becoming less controlled by a sense of duty.",
+          "The writer regrets having neglected work for family.",
+          "The writer now thinks that lists are useless."
+        ],
+        answer: 1,
+        explanation: "With eleven tasks undone, the writer waits for \"the familiar tug of guilt\", but it is hardly there."
+      }
+    ]
+  },
+  {
+    title: " Set 14: The Apprentice",
+    text_preview: "An extract from a novel about a young woman who goes to work for a famous restorer of paintings...",
+    reading_text: `<h2>The Apprentice</h2>
+<p>The first thing that Matteo Ricci taught me was how to do nothing. I had come to him with a first-class degree, a letter from a professor whose name I had been told would open doors, and a set of brushes that had cost me a month's rent. He looked at the brushes with some interest, as one might look at a child's drawing, and put them away in a drawer. Then he led me to a chair in front of a small, dark painting of a woman with a dog. 'Tell me about her at five o'clock,' he said. It was a quarter past nine.</p>
+<p>By ten I had identified the period, the probable school and three areas of later repainting. By eleven I had composed a short speech on the subject. By noon I hated her. It was only in the middle of the afternoon, when the light had moved round and I had long since given up trying to be clever, that I saw that the dog was not looking at the woman, as I had assumed, but past her, at something outside the frame; and that the woman knew it, and was afraid. At five I made my speech. Matteo listened with his eyes closed. 'And?' he said. So I told him about the dog. He opened the drawer, gave me back one of my brushes, the smallest, and told me to come at eight the next day.</p>
+<p>People have always been ready to tell me what a privilege it must have been. It was, though I would have given a good deal at the time for a privilege with better heating. The workshop occupied the ground floor of what had been a stable, and in January we worked in our coats. Matteo spoke little and praised less. If I had done something well, he would merely fail to mention it, and I learned to read these silences as a sailor reads the sky. When I had done something badly, he would tell me a story, which was invariably about some other apprentice, long ago, a boy of remarkable stupidity to whom he gave a different name each time. It was years before it dawned on me who that boy had been.</p>
+<p>What we did there is often misunderstood. Visitors would talk of 'bringing a picture back to life', and he would wince. We were not bringing anything back. Our business was with damage: slowing it down, making peace with it, now and then disguising it, and always, always leaving evidence of what we had done, so that whoever came after us could undo it. That was the rule he cared about most. Every pigment that we used could be removed with a damp cloth. 'You must work as if you were wrong,' he used to say, and I wrote it down, thinking that I understood it.</p>
+<p>I put it to the test in my third year, with a landscape that belonged to a bank. A patch of sky, perhaps the size of my hand, had been lost altogether. There was no photograph and no copy. One was supposed to fill such a gap with a neutral tone, so that no one would be deceived. But I had lived with that sky for four months, and I knew what belonged there; I could have sworn to it. One evening, after Matteo had gone home, I painted a bird. It was tiny, two strokes and a touch of grey, and it was the best thing that I had ever done. The whole picture seemed to breathe out.</p>
+<p>He saw it at once, of course. He stood in front of it for so long that I heard the bells go twice. I had prepared my defence, and it was a good one. But he didn't ask for it. 'It is beautiful,' he said at last, and I realised that in three years I had never heard him use the word. 'That is what is the matter with it. In a hundred years, somebody will stand here and love this painting, and it will be your bird that they love.' He fetched a cloth, dampened it, and laid it on the table between us. Then he put on his coat and went out into the rain, although it was only four o'clock, leaving me alone with the two of them, the cloth and the bird.</p>
+<p>I am sometimes asked what became of it. The painting hangs in the lobby of the bank, and you may go and look for yourself. I tell people that I have learned a great deal since then, and that much of it I learned that afternoon. If they press me, I tell them a story about another apprentice.</p>`,
+    questions: [
+      {
+        id: "p5_s14_q1",
+        question: "How does the narrator feel that Matteo regarded her brushes?",
+        options: [
+          "as evidence that she came from a wealthy family",
+          "as something that did not deserve to be taken seriously",
+          "as unsuitable for the painting he had in mind",
+          "as a sign that she was better prepared than others"
+        ],
+        answer: 1,
+        explanation: "He looks at them \"as one might look at a child's drawing\", and puts them in a drawer."
+      },
+      {
+        id: "p5_s14_q2",
+        question: "What did the narrator learn on her first day?",
+        options: [
+          "Technical knowledge is of no value to a restorer.",
+          "Paintings should be examined in different kinds of light.",
+          "It is important to reach a conclusion quickly.",
+          "Real observation begins when one stops trying to impress."
+        ],
+        answer: 3,
+        explanation: "She only noticed the dog when she \"had long since given up trying to be clever\"."
+      },
+      {
+        id: "p5_s14_q3",
+        question: "What is implied about the apprentice in Matteo's stories?",
+        options: ["He had never really existed.", "He had been dismissed for his mistakes.", "He was Matteo himself.", "He represented the narrator."],
+        answer: 2,
+        explanation: "The boy had a different name each time, and \"it was years before it dawned on me who that boy had been\"."
+      },
+      {
+        id: "p5_s14_q4",
+        question: "Matteo disliked the phrase 'bringing a picture back to life' because it",
+        options: [
+          "gave a false idea of what restorers try to do.",
+          "suggested that the paintings were of little value.",
+          "was used by people who wanted to flatter him.",
+          "made the work sound easier than it was."
+        ],
+        answer: 0,
+        explanation: "\"We were not bringing anything back. Our business was with damage.\""
+      },
+      {
+        id: "p5_s14_q5",
+        question: "Why did the narrator paint the bird?",
+        options: [
+          "She wanted to find out whether Matteo would notice.",
+          "She had been unable to match the colour of the sky.",
+          "She believed that the bank would be pleased with it.",
+          "She was convinced that she knew what the artist had intended."
+        ],
+        answer: 3,
+        explanation: "\"I knew what belonged there; I could have sworn to it.\""
+      },
+      {
+        id: "p5_s14_q6",
+        question: "How does the narrator end her account?",
+        options: [
+          "by admitting that she regretted her decision",
+          "by avoiding a direct answer about what she did",
+          "by revealing that the bird was removed by someone else",
+          "by claiming that Matteo had been mistaken"
+        ],
+        answer: 1,
+        explanation: "Asked about the bird, she tells people to look for themselves, or tells \"a story about another apprentice\", as Matteo used to do."
+      }
+    ]
+  },
+  {
+    title: " Set 15: Against Authenticity",
+    text_preview: "A travel writer questions the search for 'real' experiences...",
+    reading_text: `<h2>Against Authenticity</h2>
+<p>Some years ago, in a village in the hills of northern Thailand, I drank tea with a man who had spent the morning dressed as his own grandfather. He wore an embroidered jacket, silver bracelets and a hat with a feather in it, and for two hours he had allowed himself to be photographed by a party of visitors from Frankfurt. When their bus had gone, he took off the hat, put on a Manchester United shirt and asked me whether I would like to see his motorbike. I had come a long way in search of something authentic, and it struck me, as he started the engine, that I had probably just found it.</p>
+<p>Of all the words that travellers use to feel superior to one another, 'authentic' must be the most exhausting. The tourist, we are given to understand, is satisfied with the surface; the traveller wants the real thing. He eats where the locals eat, though not, one notices, when the locals have chosen to eat at a well-known hamburger chain. He seeks out the market that has not yet been discovered, writes about it for four hundred thousand readers, and is grieved to find on his next visit that it has been spoilt.</p>
+<p>I say 'he', but I ought to say 'I'. For the better part of two decades I made my living in precisely this way. My editors had a horror of anything that smacked of the present day. I was once asked to remove a mobile phone from a description of a shepherd, on the grounds that it 'broke the spell'. I removed it. It did not occur to me to wonder whose spell it was, or what the shepherd, who had been using the phone to check the price of wool, might have thought about being returned to the fourteenth century for the benefit of people in departure lounges.</p>
+<p>There is, I have come to believe, something rather unpleasant at the heart of all this. When we ask that a place should be authentic, what we generally mean is that it should be poor, or old, or both, and that it should stay that way until we have been to see it. We would think it very odd if a visitor from Chiang Mai turned up in Birmingham and was disappointed to find no one in a bonnet. We take it for granted that our own culture is something that we are free to alter, borrow, mix and discard. Other people's, apparently, is something that they are supposed to look after for us.</p>
+<p>None of this should be taken as a defence of the souvenir shop, or of the sort of development that leaves every seafront in the world looking like every other. Things do get lost, and some of them are worth fighting for. But it is for the people who live with them to decide which. I have a friend in Oaxaca, a weaver, who was told by a collector that her use of a synthetic pink was 'not traditional'. She pointed out that the red which he so admired had caused exactly the same outrage when her great-great-grandmother adopted it. 'Tradition,' she told him, 'is just the name for the changes that we decided to keep.' He bought the pink one. She put the price up.</p>
+<p>I still travel, and I still write about it, though rather fewer people read me than used to. These days I try to describe what is in front of me, including the satellite dishes. It is harder than it sounds; the old habits die slowly, and my eye still slides past the plastic chairs in search of the wooden ones. But I've noticed that when I stop looking for what a place ought to be, I am more often surprised by what it is. The man with the motorbike, for instance, drove me at a terrifying speed to a small concrete building at the edge of the rice fields, where eleven of his friends were waiting with electric guitars. They were writing a song in a language that has perhaps nine thousand speakers. It was about a football match. It had never been heard before by anyone, and I have never been anywhere more authentic in my life.</p>`,
+    questions: [
+      {
+        id: "p5_s15_q1",
+        question: "What does the writer realise at the end of the first paragraph?",
+        options: [
+          "He should have arrived before the tourists did.",
+          "The man was ashamed of the job that he was doing.",
+          "The man's everyday life was as genuine as his costume.",
+          "He had been deceived by the villagers."
+        ],
+        answer: 2,
+        explanation: "He had come \"in search of something authentic\", and found it in the football shirt and the motorbike."
+      },
+      {
+        id: "p5_s15_q2",
+        question: "In the second paragraph, the writer's tone when describing 'the traveller' is",
+        options: ["sympathetic.", "mocking.", "puzzled.", "envious."],
+        answer: 1,
+        explanation: "He points out the contradictions: the traveller avoids places that locals really choose and spoils what he \"discovers\"."
+      },
+      {
+        id: "p5_s15_q3",
+        question: "What does the story about the shepherd illustrate?",
+        options: [
+          "how reality was altered to satisfy readers",
+          "how technology has changed life in the country",
+          "how the writer argued with his editors",
+          "how difficult it was to interview local people"
+        ],
+        answer: 0,
+        explanation: "The phone was removed because it \"broke the spell\" for readers."
+      },
+      {
+        id: "p5_s15_q4",
+        question: "What comparison does the writer make by mentioning Birmingham?",
+        options: [
+          "Visitors to Britain have equally unrealistic expectations.",
+          "Cities change more quickly than villages.",
+          "We apply different standards to our own culture and to others.",
+          "British traditions have disappeared more completely than Thai ones."
+        ],
+        answer: 2,
+        explanation: "We are \"free to alter\" our own culture, but expect other people to look after theirs for us."
+      },
+      {
+        id: "p5_s15_q5",
+        question: "What does the weaver's remark about tradition suggest?",
+        options: [
+          "What is considered traditional was once new.",
+          "Collectors know little about how cloth is made.",
+          "Older colours are superior to modern ones.",
+          "Traditions should be protected from outsiders."
+        ],
+        answer: 0,
+        explanation: "The red that he admired had caused \"the same outrage\" when it was first used."
+      },
+      {
+        id: "p5_s15_q6",
+        question: "How has the writer's approach changed?",
+        options: [
+          "He avoids places that have been affected by tourism.",
+          "He writes for a wider audience than before.",
+          "He prefers to write about music rather than places.",
+          "He makes an effort to record what he actually sees."
+        ],
+        answer: 3,
+        explanation: "He now tries \"to describe what is in front of me, including the satellite dishes\"."
+      }
+    ]
+  },
+  {
+    title: " Set 16: The Quiet Carriage",
+    text_preview: "An essay on silence, noise and other people...",
+    reading_text: `<h2>The Quiet Carriage</h2>
+<p>On the 7.42 to Edinburgh there is a carriage in which one is requested not to speak. A small sign, showing a finger pressed to a pair of lips, is fixed to every window, and there is a second sign, showing a telephone with a line through it, for those who might otherwise claim a misunderstanding. I have travelled in this carriage twice a week for eleven years, and I can report that it is the least peaceful place in Scotland.</p>
+<p>It isn't that people make a noise. It is that everybody is listening for one. In an ordinary carriage, a child singing the same line of a song forty times is a mild misfortune, like drizzle. In the quiet carriage, the opening of a packet of crisps is an event. Heads rise. Somebody sighs through the nose. I have seen a man in an expensive coat stand up, walk the length of the train and return with a member of staff in order to have a woman spoken to about her knitting needles. We came for the silence, and we spend the journey standing guard over it.</p>
+<p>I had always counted myself among the reasonable passengers, until the morning when I heard the voice. It was low, and it came from the seats behind mine, and it did not stop. It went on through Newcastle. It went on along the coast, where the line runs so close to the sea that on a rough day there is salt on the glass. I tried my book. I tried the sort of cough that is meant to be understood. By Berwick I had written, rehearsed and polished a sentence so courteous and so devastating that I was almost looking forward to using it, and I stood up and turned round.</p>
+<p>There were two of them, a man and a woman, both well over eighty. She was sitting by the window with her face turned to the glass and her eyes, which were quite white, wide open. He was leaning towards her, with his lips an inch from her ear. 'Now there's a boat,' he was saying. 'Red one. Two men in it, and one of them's standing up, the fool. Now it's just the water. It's grey, but it's got that light on it. You know the one.' And she nodded, as if she did.</p>
+<p>I sat down again. I should like to be able to say that I was ashamed, but what I chiefly remember is having closed my own eyes. I had made that journey, by my reckoning, more than a thousand times, and I'd have told you that I knew the coast by heart. I had never seen the fool in the boat. For forty minutes I was shown the cliffs, the cormorants, a farmhouse with a blue door, a dog on a beach running at the waves and running back. When at last we came into the city, he told her that we had arrived, and she said, in a clear voice that must have carried to both ends of the carriage, 'That was a good one, Jim.' Nobody sighed. I looked round, and it came to me that no one had turned a page for some time.</p>
+<p>I have thought a good deal since then about what it is that we want when we say that we want quiet. I used to suppose that it was the absence of something. We speak of silence as if it were a sheet of white paper, and of each sound as a mark that spoils it. But the silences that I have loved, and there have been a few, were never empty: snow, a library, the moment after the last note when nobody quite dares to clap. They were full of other people's attention. What we had been doing in that carriage, all those years, was something else. We had simply been refusing to hear one another, and had mistaken the effort for peace.</p>
+<p>I still take the 7.42. I still sit in the same seat, and I'm sorry to say that I still can't abide crisps. But when the train comes out above the sea I put my book away, and I look, and I try to find the words that I would use if there were somebody beside me who needed them.</p>`,
+    questions: [
+      {
+        id: "p5_s16_q1",
+        question: "What does the writer find ironic about the quiet carriage?",
+        options: [
+          "The signs are ignored by most of the passengers.",
+          "It is noisier than the other parts of the train.",
+          "The staff are the ones who disturb people.",
+          "The desire for silence makes the passengers tense."
+        ],
+        answer: 3,
+        explanation: "It is \"the least peaceful place in Scotland\" because \"everybody is listening for\" a noise."
+      },
+      {
+        id: "p5_s16_q2",
+        question: "The writer compares a child's singing to drizzle in order to show that",
+        options: [
+          "children should not be expected to be quiet.",
+          "some annoyances are easily accepted in a different setting.",
+          "bad weather makes journeys more unpleasant.",
+          "repetition is what makes a noise unbearable."
+        ],
+        answer: 1,
+        explanation: "In an ordinary carriage it is only \"a mild misfortune\", while in the quiet one a packet of crisps is \"an event\"."
+      },
+      {
+        id: "p5_s16_q3",
+        question: "How did the writer feel just before turning round?",
+        options: [
+          "rather pleased with the sentence that had been prepared",
+          "anxious about causing a scene",
+          "sorry for the people in the seats behind",
+          "uncertain about having the right to complain"
+        ],
+        answer: 0,
+        explanation: "The sentence had been polished, and the writer \"was almost looking forward to using it\"."
+      },
+      {
+        id: "p5_s16_q4",
+        question: "Why was the man speaking?",
+        options: [
+          "He was describing the view to somebody who couldn't see it.",
+          "He was trying to calm a nervous passenger.",
+          "He was remembering a journey that they had made before.",
+          "He wanted the other passengers to look at the sea."
+        ],
+        answer: 0,
+        explanation: "The woman's eyes \"were quite white\", and he tells her what is outside the window."
+      },
+      {
+        id: "p5_s16_q5",
+        question: "What effect did the man's words have on the writer?",
+        options: [
+          "They brought back the memory of a lost friend.",
+          "They proved that the rules should be changed.",
+          "They gave the impression of intruding on something private.",
+          "They showed how much had gone unnoticed before."
+        ],
+        answer: 3,
+        explanation: "The writer claimed to know the coast \"by heart\", but \"had never seen the fool in the boat\"."
+      },
+      {
+        id: "p5_s16_q6",
+        question: "What conclusion does the writer come to about silence?",
+        options: [
+          "It can only be found when one is alone.",
+          "It has become impossible in modern life.",
+          "At its best, it involves being attentive to others.",
+          "It is spoilt by even the smallest sound."
+        ],
+        answer: 2,
+        explanation: "The silences that the writer loved \"were full of other people's attention\"."
+      }
+    ]
+  },
+  {
+    title: " Set 17: The Collector of Smells",
+    text_preview: "A profile of a scientist with an unusual ambition...",
+    reading_text: `<h2>The Collector of Smells</h2>
+<p>In a refrigerated room on the outskirts of Berlin, there are seven thousand small aluminium cans, each with a handwritten label. 'Wet dog, Oslo.' 'School corridor, 1st September.' 'Inside of my mother's handbag.' Their owner, Dr Ingrid Holm, unscrews one, waves it beneath her nose, and is silent for a moment. 'Lisbon,' she says, 'the morning after a fire.' She closes it again with the care of somebody putting a baby down to sleep.</p>
+<p>Holm trained as a chemist, and for nine years was employed by one of the great perfume houses, where she was paid handsomely to make washing powder smell of mountains. 'Which don't smell of anything, by the way,' she remarks. 'Or of sheep.' She does not speak bitterly of those years; they taught her everything that she knows about technique. What wore her down was the assumption, never questioned by anyone in the building, that there were good smells and bad ones, and that their job was to hide the second behind the first. She began to take the bad ones home.</p>
+<p>Her argument is a simple one, and she makes it well. We photograph our streets, we record our voices, and we store in museums at the right temperature the shoes of people who have been dead for two thousand years. Yet the sense that is wired more directly than any other to memory is allowed to vanish without a trace. Nobody knows what a Roman kitchen smelled like. Within a generation, she points out, nobody will know the smell of a newspaper office, or of a telephone box. She is quick to forestall the obvious objection. 'People say, thank goodness! But you don't burn a photograph because the person in it was ugly.'</p>
+<p>The method is laborious. A device not unlike a small vacuum cleaner draws in the air around an object; the molecules are trapped, taken to the laboratory and identified; and then, compound by compound, the smell is rebuilt. A simple one may require twenty ingredients, and a complicated one three hundred. She has been known to spend two months on a single staircase. Not surprisingly, there are those who wonder whether it is worth the trouble. A fellow chemist, who asked not to be named, told me that he regarded the whole enterprise as 'poetry with a grant'. When I repeated this to Holm, she was delighted, and asked me to write it down for her.</p>
+<p>The collection might have remained a private eccentricity had it not been for an invitation from a hospital in Bergen. The staff on a ward for elderly people with memory loss had heard about her, and asked whether she might bring a few of her cans. She was sceptical. She has a scientist's dislike of miracles, and she'd turned down several requests from journalists who wanted to film one. But she went, and among other things she took 'Fishing boat, diesel and herring, 1950s', which she had reconstructed with the help of a retired sailor. One man on the ward had not uttered a word for five months. He smelled it, and began to give orders. He told her to mind the rope.</p>
+<p>She is careful, when she tells this story, to tell all of it. The man did not recover, and the following day he did not know her. The studies that have been done since then are small, and their results are mixed. 'I didn't give him his memory back,' she says. 'I opened a window for ten minutes. Then it closed.' She has visited forty hospitals since then, for which she accepts no payment, and she no longer apologises to her colleagues for the time that it takes.</p>
+<p>Before I leave, she asks whether there is anything that I should like her to keep. It is something that she asks all her visitors, and most of them, she says, answer at once: a grandfather's tobacco, a particular summer. I find to my surprise that I can't. I say that I'll think about it. On the train home I go through them, one after another, the houses and the people, and discover that I can see them all perfectly well and that not one of them smells of anything. By the time we reach the border, I have written to her. It is only a short message. I've asked her how much time I have.</p>`,
+    questions: [
+      {
+        id: "p5_s17_q1",
+        question: "What do the labels in the first paragraph suggest about the collection?",
+        options: [
+          "It is organised according to place.",
+          "It consists mainly of unpleasant smells.",
+          "It includes the personal as well as the public.",
+          "It was put together by several people."
+        ],
+        answer: 2,
+        explanation: "There are places and occasions, but also the \"inside of my mother's handbag\"."
+      },
+      {
+        id: "p5_s17_q2",
+        question: "Why did Holm become dissatisfied with her job?",
+        options: [
+          "She felt that she was not learning anything new.",
+          "She thought that the products were of poor quality.",
+          "She disagreed with the way in which smells were judged.",
+          "She was not paid enough for her work."
+        ],
+        answer: 2,
+        explanation: "She was worn down by the unquestioned idea \"that there were good smells and bad ones\"."
+      },
+      {
+        id: "p5_s17_q3",
+        question: "Holm mentions burning a photograph in order to argue that",
+        options: [
+          "smells are more fragile than images.",
+          "unpleasant things may still deserve to be preserved.",
+          "people are often dishonest about the past.",
+          "photographs do not tell the whole truth."
+        ],
+        answer: 1,
+        explanation: "She is answering those who are glad that some smells will disappear."
+      },
+      {
+        id: "p5_s17_q4",
+        question: "How did Holm react to the comment made by the other chemist?",
+        options: ["She was hurt by it.", "She thought that it was unfair.", "She pretended not to have heard it.", "She was amused by it."],
+        answer: 3,
+        explanation: "She \"was delighted, and asked me to write it down for her\"."
+      },
+      {
+        id: "p5_s17_q5",
+        question: "When she talks about the man in the hospital, Holm is anxious",
+        options: [
+          "not to exaggerate what she achieved.",
+          "not to reveal any private information.",
+          "to obtain more money for research.",
+          "to defend herself against criticism."
+        ],
+        answer: 0,
+        explanation: "She is careful \"to tell all of it\": he did not recover, and the studies have mixed results."
+      },
+      {
+        id: "p5_s17_q6",
+        question: "How does the writer feel at the end of the article?",
+        options: [
+          "worried about what may already be disappearing",
+          "relieved to have found an answer",
+          "doubtful about the value of Holm's work",
+          "guilty about not having been honest with Holm"
+        ],
+        answer: 0,
+        explanation: "The writer realises that none of these memories \"smells of anything\", and asks Holm how much time is left."
+      }
+    ]
   }
 ];

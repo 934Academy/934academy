@@ -92,5 +92,276 @@ export const EXERCISES_A2_READING_P5 = [
       { id: "a2_r_p5_e5_q29", number: 29, text: "I don't know (29) ___ to buy him as a present.", answer: "what", explanation: "'I don't know what to buy' means that he hasn't got an idea for the present." },
       { id: "a2_r_p5_e5_q30", number: 30, text: "Have you got (30) ___ ideas?", answer: "any/some", explanation: "We usually use 'any' with plural nouns in questions. 'Some' is also possible." }
     ]
+  },
+  {
+    title: "A day at the beach",
+    text_preview: "An email from Emma to her friend Lucía about a trip. Write one word in each gap",
+    reading_text: `<p><strong>From:</strong> Emma<br><strong>To:</strong> Lucía</p>
+<p>Hi Lucía,</p>
+<p>Thanks for your email. How (25)___ you? I'm very happy because we have a holiday next Monday!</p>
+<p>My family is going to the beach. Would you like (26)___ come with us? There is one more place (27)___ our car. We'll leave at nine o'clock and come back at (28)___ seven in the evening.</p>
+<p>You don't need to bring (29)___ food because my mum is making sandwiches for everyone. Just bring your swimming things and a hat. It's going to (30)___ really hot!</p>
+<p>Write soon,<br>Emma</p>`,
+    questions: [
+      {
+        id: "a2_r_p5_e6_q25",
+        number: 25,
+        text: "How (25) ___ you?",
+        answer: "are",
+        explanation: "\"How are you?\" is the usual question at the start of an email."
+      },
+      {
+        id: "a2_r_p5_e6_q26",
+        number: 26,
+        text: "Would you like (26) ___ come with us?",
+        answer: "to",
+        explanation: "\"Would you like to\" + verb is used for invitations."
+      },
+      {
+        id: "a2_r_p5_e6_q27",
+        number: 27,
+        text: "There is one more place (27) ___ our car.",
+        answer: "in",
+        explanation: "We say \"in the car\" / \"in our car\"."
+      },
+      {
+        id: "a2_r_p5_e6_q28",
+        number: 28,
+        text: "We'll leave at nine o'clock and come back at (28) ___ seven in the evening.",
+        answer: "about/around",
+        explanation: "\"At about seven\" = more or less at seven."
+      },
+      {
+        id: "a2_r_p5_e6_q29",
+        number: 29,
+        text: "You don't need to bring (29) ___ food because my mum is making sandwiches for everyone.",
+        answer: "any/much",
+        explanation: "We use \"any\" with a negative verb: \"You don't need to bring any food\". \"Much\" is also possible."
+      },
+      {
+        id: "a2_r_p5_e6_q30",
+        number: 30,
+        text: "It's going to (30) ___ really hot!",
+        answer: "be",
+        explanation: "\"Going to\" + infinitive: \"It's going to be hot\"."
+      }
+    ]
+  },
+  {
+    title: "My new neighbour",
+    text_preview: "A message from Tim to his cousin about a new friend. Write one word in each gap",
+    reading_text: `<p><strong>From:</strong> Tim<br><strong>To:</strong> Oscar</p>
+<p>Hi Oscar,</p>
+<p>Guess what! A new family has moved into the house next (25)___ ours. They've got a son called Milo, and he's the same age (26)___ me. He's really friendly.</p>
+<p>They're from Canada, and they (27)___ only been here for two weeks. Milo doesn't know many people, so I'm going to take (28)___ to our football club on Saturday. He's (29)___ played football in his life, but he's great at ice hockey!</p>
+<p>Do you want to meet him? (30)___ you're free on Sunday, come to my house and we can play video games.</p>
+<p>See you,<br>Tim</p>`,
+    questions: [
+      {
+        id: "a2_r_p5_e7_q25",
+        number: 25,
+        text: "A new family has moved into the house next (25) ___ ours.",
+        answer: "to",
+        explanation: "\"Next to\" = beside."
+      },
+      {
+        id: "a2_r_p5_e7_q26",
+        number: 26,
+        text: "They've got a son called Milo, and he's the same age (26) ___ me.",
+        answer: "as",
+        explanation: "We say \"the same age as\"."
+      },
+      {
+        id: "a2_r_p5_e7_q27",
+        number: 27,
+        text: "They're from Canada, and they (27) ___ only been here for two weeks.",
+        answer: "have",
+        explanation: "Present perfect: \"they have only been here for two weeks\"."
+      },
+      {
+        id: "a2_r_p5_e7_q28",
+        number: 28,
+        text: "Milo doesn't know many people, so I'm going to take (28) ___ to our football club on Saturday.",
+        answer: "him",
+        explanation: "We need an object pronoun for Milo: \"him\"."
+      },
+      {
+        id: "a2_r_p5_e7_q29",
+        number: 29,
+        text: "He's (29) ___ played football in his life, but he's great at ice hockey!",
+        answer: "never",
+        explanation: "\"He's never played\" = he hasn't played at any time."
+      },
+      {
+        id: "a2_r_p5_e7_q30",
+        number: 30,
+        text: "(30) ___ you're free on Sunday, come to my house and we can play video games.",
+        answer: "If",
+        explanation: "\"If you're free...\" gives a condition."
+      }
+    ]
+  },
+  {
+    title: "Lost at the airport",
+    text_preview: "An email from Kate to a friend about her journey. Write one word in each gap",
+    reading_text: `<p><strong>From:</strong> Kate<br><strong>To:</strong> Megan</p>
+<p>Dear Megan,</p>
+<p>We're in New York! But the journey (25)___ terrible. When we arrived at the airport, my dad couldn't find (26)___ passport. We looked in all the bags, but it wasn't (27)___.</p>
+<p>Then a woman came to us and asked, 'Is this yours?' My dad had left it in the taxi! She was (28)___ taxi driver's sister, and she worked at the airport. We were (29)___ happy that my mum gave her a big box of chocolates.</p>
+<p>Tomorrow we're going to see the Statue of Liberty. I'll send you (30)___ photos!</p>
+<p>Love,<br>Kate</p>`,
+    questions: [
+      {
+        id: "a2_r_p5_e8_q25",
+        number: 25,
+        text: "But the journey (25) ___ terrible.",
+        answer: "was",
+        explanation: "Past simple of \"be\" with a singular subject: \"the journey was\"."
+      },
+      {
+        id: "a2_r_p5_e8_q26",
+        number: 26,
+        text: "When we arrived at the airport, my dad couldn't find (26) ___ passport.",
+        answer: "his",
+        explanation: "The passport belongs to her dad: \"his passport\"."
+      },
+      {
+        id: "a2_r_p5_e8_q27",
+        number: 27,
+        text: "We looked in all the bags, but it wasn't (27) ___.",
+        answer: "there",
+        explanation: "\"It wasn't there\" = it wasn't in that place."
+      },
+      {
+        id: "a2_r_p5_e8_q28",
+        number: 28,
+        text: "She was (28) ___ taxi driver's sister, and she worked at the airport.",
+        answer: "the/our",
+        explanation: "We use \"the\" because we know which driver: the one who took them."
+      },
+      {
+        id: "a2_r_p5_e8_q29",
+        number: 29,
+        text: "We were (29) ___ happy that my mum gave her a big box of chocolates.",
+        answer: "so/very/really",
+        explanation: "\"So happy that...\" shows the result. \"Very\" and \"really\" are also accepted."
+      },
+      {
+        id: "a2_r_p5_e8_q30",
+        number: 30,
+        text: "I'll send you (30) ___ photos!",
+        answer: "some",
+        explanation: "We use \"some\" with plural nouns in positive sentences."
+      }
+    ]
+  },
+  {
+    title: "A cooking problem",
+    text_preview: "Two messages between friends about a school dinner. Write one word in each gap",
+    reading_text: `<p><strong>From:</strong> Hugo<br><strong>To:</strong> Bea</p>
+<p>Hi Bea,</p>
+<p>I need your help! I (25)___ to make a dish from another country for the school food festival, and I don't know (26)___ to cook! Is there anything easy that I can make? It's (27)___ Friday!</p>
+<p>Hugo</p>
+<p><strong>From:</strong> Bea<br><strong>To:</strong> Hugo</p>
+<p>Don't worry! Why don't (28)___ make guacamole? It's from Mexico and it's easier (29)___ making a sandwich. You only need avocados, onion, tomato and a lemon. I can show you what to (30)___ tomorrow after school. Bring the avocados!</p>
+<p>Bea</p>`,
+    questions: [
+      {
+        id: "a2_r_p5_e9_q25",
+        number: 25,
+        text: "I (25) ___ to make a dish from another country for the school food festival, and I don't know (26)___ to cook!",
+        answer: "have",
+        explanation: "\"Have to\" + verb = it is necessary."
+      },
+      {
+        id: "a2_r_p5_e9_q26",
+        number: 26,
+        text: "I (25) ___ to make a dish from another country for the school food festival, and I don't know (26)___ to cook!",
+        answer: "how",
+        explanation: "\"I don't know how to cook\" = I am not able to cook."
+      },
+      {
+        id: "a2_r_p5_e9_q27",
+        number: 27,
+        text: "It's (27) ___ Friday!",
+        answer: "on",
+        explanation: "We use \"on\" with days."
+      },
+      {
+        id: "a2_r_p5_e9_q28",
+        number: 28,
+        text: "Why don't (28) ___ make guacamole?",
+        answer: "you",
+        explanation: "\"Why don't you...?\" is used to give an idea."
+      },
+      {
+        id: "a2_r_p5_e9_q29",
+        number: 29,
+        text: "It's from Mexico and it's easier (29) ___ making a sandwich.",
+        answer: "than",
+        explanation: "Comparative + \"than\": \"easier than\"."
+      },
+      {
+        id: "a2_r_p5_e9_q30",
+        number: 30,
+        text: "I can show you what to (30) ___ tomorrow after school.",
+        answer: "do",
+        explanation: "\"What to do\" = the things that you have to do."
+      }
+    ]
+  },
+  {
+    title: "Back from summer camp",
+    text_preview: "An email from Alex to his grandmother about his summer. Write one word in each gap",
+    reading_text: `<p><strong>From:</strong> Alex<br><strong>To:</strong> Grandma</p>
+<p>Hi Grandma,</p>
+<p>I got back (25)___ summer camp yesterday. It was fantastic! There (26)___ forty children, and I shared a room with three boys. We got up (27)___ seven every morning, but I wasn't tired because there was so (28)___ to do.</p>
+<p>My favourite activity was sailing. I (29)___ never been on a boat before, and I fell into the water twice! I also learned to cook pasta, so I can make lunch (30)___ you next Sunday.</p>
+<p>Thank you for the torch. I used it every night!</p>
+<p>Lots of love,<br>Alex</p>`,
+    questions: [
+      {
+        id: "a2_r_p5_e10_q25",
+        number: 25,
+        text: "I got back (25) ___ summer camp yesterday.",
+        answer: "from",
+        explanation: "We say \"get back from\" a place."
+      },
+      {
+        id: "a2_r_p5_e10_q26",
+        number: 26,
+        text: "There (26) ___ forty children, and I shared a room with three boys.",
+        answer: "were",
+        explanation: "\"There were\" + plural noun in the past."
+      },
+      {
+        id: "a2_r_p5_e10_q27",
+        number: 27,
+        text: "We got up (27) ___ seven every morning, but I wasn't tired because there was so (28)___ to do.",
+        answer: "at",
+        explanation: "We use \"at\" with times."
+      },
+      {
+        id: "a2_r_p5_e10_q28",
+        number: 28,
+        text: "We got up (27) ___ seven every morning, but I wasn't tired because there was so (28)___ to do.",
+        answer: "much",
+        explanation: "\"So much to do\" = a lot of things to do."
+      },
+      {
+        id: "a2_r_p5_e10_q29",
+        number: 29,
+        text: "I (29) ___ never been on a boat before, and I fell into the water twice!",
+        answer: "had",
+        explanation: "Past perfect: \"I had never been on a boat before\"."
+      },
+      {
+        id: "a2_r_p5_e10_q30",
+        number: 30,
+        text: "I also learned to cook pasta, so I can make lunch (30) ___ you next Sunday.",
+        answer: "for/with",
+        explanation: "\"Make lunch for you\" = you will eat it. \"With you\" = we will make it together."
+      }
+    ]
   }
 ];

@@ -1,4 +1,5 @@
 import { saveResult } from '../auth.js';
+import { audioscript } from './audioscript.js';
 
 let exercise = null;
 let answers = {};
@@ -43,7 +44,7 @@ function renderExercise(exercises) {
     
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; margin-bottom: 1.5rem;">
       <div class="card">
-        <h3 style="margin-top:0; color:var(--color-primary);">TASK ONE: Reason for changing</h3>
+        <h3 style="margin-top:0; color:var(--color-primary);">TASK ONE: ${exercise.task1 || 'Reason for changing'}</h3>
         <div style="margin-bottom: 1rem; font-size: 0.9rem; line-height: 1.6; padding-bottom: 1rem; border-bottom: 1px dashed var(--color-border);">
           ${renderOptions(exercise.optionsTask1)}
         </div>
@@ -56,7 +57,7 @@ function renderExercise(exercises) {
       </div>
 
       <div class="card">
-        <h3 style="margin-top:0; color:var(--color-primary);">TASK TWO: Feeling about new job</h3>
+        <h3 style="margin-top:0; color:var(--color-primary);">TASK TWO: ${exercise.task2 || 'Feeling about new job'}</h3>
         <div style="margin-bottom: 1rem; font-size: 0.9rem; line-height: 1.6; padding-bottom: 1rem; border-bottom: 1px dashed var(--color-border);">
           ${renderOptions(exercise.optionsTask2)}
         </div>
@@ -115,6 +116,8 @@ function showReview(exercises) {
   const c = document.getElementById('ejercicio-content');
   let reviewHtml = `<div class="page-header"><h1 class="page-title">Review</h1></div><button class="btn" id="btn-back" style="margin-bottom:1.5rem">← Return</button>`;
   
+  const optionText = (options, letter) => { const o = options.find(x => x.letter === letter); return o ? `${o.letter} — ${o.text}` : '-'; };
+
   exercise.questions.forEach(q => {
     const ok1 = answers[q.t1_id] === q.t1_ans;
     const ok2 = answers[q.t2_id] === q.t2_ans;
@@ -124,14 +127,17 @@ function showReview(exercises) {
         <h4 style="margin-top:0;">Speaker ${q.speaker}</h4>
         
         <div style="margin-bottom: 1rem;">
-          <strong>Task 1:</strong> ${ok1 ? '✅' : '❌'} Your answer: ${answers[q.t1_id] || '-'} | Correct: <span style="color:#22c55e;font-weight:bold">${q.t1_ans}</span>
+          <strong>Task 1:</strong> ${ok1 ? '✅' : '❌'} Your answer: ${optionText(exercise.optionsTask1, answers[q.t1_id])}
+          <br>Correct: <span style="color:#22c55e;font-weight:bold">${optionText(exercise.optionsTask1, q.t1_ans)}</span>
           <br><span style="font-size:0.85rem;color:var(--color-text-muted)">${q.exp1}</span>
         </div>
         
         <div>
-          <strong>Task 2:</strong> ${ok2 ? '✅' : '❌'} Your answer: ${answers[q.t2_id] || '-'} | Correct: <span style="color:#22c55e;font-weight:bold">${q.t2_ans}</span>
+          <strong>Task 2:</strong> ${ok2 ? '✅' : '❌'} Your answer: ${optionText(exercise.optionsTask2, answers[q.t2_id])}
+          <br>Correct: <span style="color:#22c55e;font-weight:bold">${optionText(exercise.optionsTask2, q.t2_ans)}</span>
           <br><span style="font-size:0.85rem;color:var(--color-text-muted)">${q.exp2}</span>
         </div>
+        ${audioscript(q.script)}
       </div>`;
   });
 

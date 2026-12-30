@@ -206,6 +206,294 @@ export const EXERCISES_B2_UOE_P2 = [
       { "id": "b2_uoe_p2_e12_q15", "text": "...replace a negative behavior with a positive (15) ____.", "answer": "ONE", "explanation": "Pronoun 'one' is used to replace and avoid repeating the singular countable noun 'behavior'." },
       { "id": "b2_uoe_p2_e12_q16", "text": "...gives you the power to take control (16) ____ your lifestyle...", "answer": "OF", "explanation": "'Take control of' is a fixed phrase meaning to gain power or command over something." }
     ]
+  },
+  {
+    title: "The First Crossword",
+    text_preview: "It is estimated that millions of people do a crossword every day, but few of them know who invented it...",
+    reading_text: `<h2>The First Crossword</h2>
+<p>It is estimated that millions of people do a crossword every day, but few of them know (9) ____ invented it. The answer is Arthur Wynne, a journalist from Liverpool (10) ____ had moved to the United States as a young man. In December 1913, he was asked to create a new game (11) ____ the Christmas edition of his newspaper. He remembered a word puzzle that he (12) ____ played as a child, and drew a diamond shape full of empty squares.</p>
+<p>Readers loved it. (13) ____ it was so popular, the newspaper decided to print a new one every week. Not everybody was impressed, though. One serious newspaper described the crossword (14) ____ a waste of time, and predicted that people would soon get tired (15) ____ it. They could not have been (16) ____ wrong! That same newspaper now publishes one of the most famous crosswords in the world.</p>`,
+    questions: [
+      {
+        id: "b2_uoe_p2_e13_q9",
+        text: "It is estimated that millions of people do a crossword every day, but few of them know (9) ____ invented it.",
+        answer: "WHO",
+        explanation: "Indirect question about a person: \"know who invented it\"."
+      },
+      {
+        id: "b2_uoe_p2_e13_q10",
+        text: "The answer is Arthur Wynne, a journalist from Liverpool (10) ____ had moved to the United States as a young man.",
+        answer: "WHO/THAT",
+        explanation: "A relative pronoun for a person is needed. \"That\" is also possible in this defining clause."
+      },
+      {
+        id: "b2_uoe_p2_e13_q11",
+        text: "In December 1913, he was asked to create a new game (11) ____ the Christmas edition of his newspaper.",
+        answer: "FOR",
+        explanation: "\"A game for the Christmas edition\" = intended for it."
+      },
+      {
+        id: "b2_uoe_p2_e13_q12",
+        text: "He remembered a word puzzle that he (12) ____ played as a child, and drew a diamond shape full of empty squares.",
+        answer: "HAD/'D",
+        explanation: "Past perfect: he played it before the moment in the story."
+      },
+      {
+        id: "b2_uoe_p2_e13_q13",
+        text: "(13) ____ it was so popular, the newspaper decided to print a new one every week.",
+        answer: "AS/BECAUSE/SINCE",
+        explanation: "A linker of reason is needed: \"as\", \"because\" or \"since\"."
+      },
+      {
+        id: "b2_uoe_p2_e13_q14",
+        text: "One serious newspaper described the crossword (14) ____ a waste of time, and predicted that people would soon get tired (15) ____ it.",
+        answer: "AS",
+        explanation: "\"Describe something as\"."
+      },
+      {
+        id: "b2_uoe_p2_e13_q15",
+        text: "One serious newspaper described the crossword (14) ____ a waste of time, and predicted that people would soon get tired (15) ____ it.",
+        answer: "OF",
+        explanation: "\"Get tired of\" something."
+      },
+      {
+        id: "b2_uoe_p2_e13_q16",
+        text: "They could not have been (16) ____ wrong!",
+        answer: "MORE",
+        explanation: "\"They could not have been more wrong\" = they were completely wrong."
+      }
+    ]
+  },
+  {
+    title: "Cold-Water Swimming",
+    text_preview: "At seven o'clock on a January morning, most people would rather be in bed than in a freezing lake...",
+    reading_text: `<h2>Cold-Water Swimming</h2>
+<p>At seven o'clock on a January morning, most people would (9) ____ be in bed than in a freezing lake. Yet the number of people taking up cold-water swimming has grown dramatically (10) ____ recent years. What makes them do it?</p>
+<p>Many swimmers say that they feel full of energy afterwards, and (11) ____ even claim that it has changed their lives. Doctors agree that there may be benefits, but they warn beginners (12) ____ to jump straight into very cold water. It is far better to start in summer and carry (13) ____ swimming as the temperature slowly falls, so that the body has time to get used (14) ____ it.</p>
+<p>It is also important never to swim alone, no (15) ____ how experienced you are. And you should get dressed as quickly as possible when you come out, (16) ____ your body goes on losing heat for up to half an hour.</p>`,
+    questions: [
+      {
+        id: "b2_uoe_p2_e14_q9",
+        text: "At seven o'clock on a January morning, most people would (9) ____ be in bed than in a freezing lake.",
+        answer: "RATHER/SOONER",
+        explanation: "\"Would rather be... than\" expresses preference."
+      },
+      {
+        id: "b2_uoe_p2_e14_q10",
+        text: "Yet the number of people taking up cold-water swimming has grown dramatically (10) ____ recent years.",
+        answer: "IN/OVER/DURING",
+        explanation: "\"In/over/during recent years\" are all correct with the present perfect."
+      },
+      {
+        id: "b2_uoe_p2_e14_q11",
+        text: "Many swimmers say that they feel full of energy afterwards, and (11) ____ even claim that it has changed their lives.",
+        answer: "SOME/SEVERAL/MANY/MOST/OTHERS",
+        explanation: "We need a pronoun meaning a number of the swimmers."
+      },
+      {
+        id: "b2_uoe_p2_e14_q12",
+        text: "Doctors agree that there may be benefits, but they warn beginners (12) ____ to jump straight into very cold water.",
+        answer: "NOT",
+        explanation: "\"Warn somebody not to do something\"."
+      },
+      {
+        id: "b2_uoe_p2_e14_q13",
+        text: "It is far better to start in summer and carry (13) ____ swimming as the temperature slowly falls, so that the body has time to get used (14) ____ it.",
+        answer: "ON",
+        explanation: "\"Carry on doing something\" = continue."
+      },
+      {
+        id: "b2_uoe_p2_e14_q14",
+        text: "It is far better to start in summer and carry (13) ____ swimming as the temperature slowly falls, so that the body has time to get used (14) ____ it.",
+        answer: "TO",
+        explanation: "\"Get used to\" something = become familiar with it."
+      },
+      {
+        id: "b2_uoe_p2_e14_q15",
+        text: "It is also important never to swim alone, no (15) ____ how experienced you are.",
+        answer: "MATTER",
+        explanation: "\"No matter how experienced you are\" = even if you are very experienced."
+      },
+      {
+        id: "b2_uoe_p2_e14_q16",
+        text: "And you should get dressed as quickly as possible when you come out, (16) ____ your body goes on losing heat for up to half an hour.",
+        answer: "SINCE/BECAUSE/AS/FOR",
+        explanation: "A linker of reason is needed."
+      }
+    ]
+  },
+  {
+    title: "The Story of Traffic Lights",
+    text_preview: "The world's first traffic light was installed in London in 1868, long before there were any cars...",
+    reading_text: `<h2>The Story of Traffic Lights</h2>
+<p>The world's first traffic light was installed in London in 1868, long (9) ____ there were any cars on the roads. It stood outside the Houses of Parliament, (10) ____ so many horses and carriages passed that crossing the street had become extremely dangerous.</p>
+<p>The machine used gas lamps, red and green, and a policeman had (11) ____ turn them by hand. Unfortunately, only a month later it exploded, and the idea was given (12) ____ for almost fifty years.</p>
+<p>(13) ____ was not until 1914 that electric traffic lights appeared in the American city of Cleveland. The yellow light was added a (14) ____ years later by a policeman in Detroit, who had noticed that drivers needed (15) ____ time to stop. Since then the basic design has hardly changed at (16) ____, and red, yellow and green are now understood in every country on Earth.</p>`,
+    questions: [
+      {
+        id: "b2_uoe_p2_e15_q9",
+        text: "The world's first traffic light was installed in London in 1868, long (9) ____ there were any cars on the roads.",
+        answer: "BEFORE",
+        explanation: "\"Long before\" = a long time before."
+      },
+      {
+        id: "b2_uoe_p2_e15_q10",
+        text: "It stood outside the Houses of Parliament, (10) ____ so many horses and carriages passed that crossing the street had become extremely dangerous.",
+        answer: "WHERE",
+        explanation: "A relative adverb of place is needed."
+      },
+      {
+        id: "b2_uoe_p2_e15_q11",
+        text: "The machine used gas lamps, red and green, and a policeman had (11) ____ turn them by hand.",
+        answer: "TO",
+        explanation: "\"Had to\" = it was necessary."
+      },
+      {
+        id: "b2_uoe_p2_e15_q12",
+        text: "Unfortunately, only a month later it exploded, and the idea was given (12) ____ for almost fifty years.",
+        answer: "UP",
+        explanation: "\"Give up an idea\" = abandon it."
+      },
+      {
+        id: "b2_uoe_p2_e15_q13",
+        text: "(13) ____ was not until 1914 that electric traffic lights appeared in the American city of Cleveland.",
+        answer: "IT",
+        explanation: "\"It was not until... that\" emphasises when something finally happened."
+      },
+      {
+        id: "b2_uoe_p2_e15_q14",
+        text: "The yellow light was added a (14) ____ years later by a policeman in Detroit, who had noticed that drivers needed (15) ____ time to stop.",
+        answer: "FEW",
+        explanation: "\"A few years later\" = some years later."
+      },
+      {
+        id: "b2_uoe_p2_e15_q15",
+        text: "The yellow light was added a (14) ____ years later by a policeman in Detroit, who had noticed that drivers needed (15) ____ time to stop.",
+        answer: "MORE/EXTRA/SOME/ENOUGH",
+        explanation: "Drivers needed additional time: \"more\", \"extra\", \"some\" or \"enough\" are possible."
+      },
+      {
+        id: "b2_uoe_p2_e15_q16",
+        text: "Since then the basic design has hardly changed at (16) ____, and red, yellow and green are now understood in every country on Earth.",
+        answer: "ALL",
+        explanation: "\"Hardly... at all\" = almost not."
+      }
+    ]
+  },
+  {
+    title: "Learning to Juggle",
+    text_preview: "Juggling looks impossible until somebody explains the secret, which is that you should never look at your hands...",
+    reading_text: `<h2>Learning to Juggle</h2>
+<p>Juggling looks impossible until somebody explains the secret, (9) ____ is that you should never look at your hands. Instead, you keep your eyes on the highest point that each ball reaches. Most people are able to keep three balls in the air after practising (10) ____ just a few hours.</p>
+<p>It is worth making the effort, and not only (11) ____ it will impress your friends. Scientists in Germany found that people who learned to juggle (12) ____ developed more grey matter in certain areas of the brain after only three months. The same was true (13) ____ older adults, although they needed a little more time.</p>
+<p>If you would like to try, begin with a single ball and throw it from one hand to the (14) ____. Once you can do this (15) ____ thinking, add a second ball. You will drop them hundreds of times, so stand in front of a bed. That way, you won't have to keep bending down to pick them (16) ____!</p>`,
+    questions: [
+      {
+        id: "b2_uoe_p2_e16_q9",
+        text: "Juggling looks impossible until somebody explains the secret, (9) ____ is that you should never look at your hands.",
+        answer: "WHICH",
+        explanation: "Non-defining relative clause: \"which\" refers to \"the secret\"."
+      },
+      {
+        id: "b2_uoe_p2_e16_q10",
+        text: "Most people are able to keep three balls in the air after practising (10) ____ just a few hours.",
+        answer: "FOR",
+        explanation: "\"For\" + a period of time."
+      },
+      {
+        id: "b2_uoe_p2_e16_q11",
+        text: "It is worth making the effort, and not only (11) ____ it will impress your friends.",
+        answer: "BECAUSE",
+        explanation: "\"Not only because...\" gives one of the reasons."
+      },
+      {
+        id: "b2_uoe_p2_e16_q12",
+        text: "Scientists in Germany found that people who learned to juggle (12) ____ developed more grey matter in certain areas of the brain after only three months.",
+        answer: "HAD",
+        explanation: "Past perfect: the change happened before the scientists' discovery."
+      },
+      {
+        id: "b2_uoe_p2_e16_q13",
+        text: "The same was true (13) ____ older adults, although they needed a little more time.",
+        answer: "OF/FOR",
+        explanation: "\"The same is true of/for\" somebody."
+      },
+      {
+        id: "b2_uoe_p2_e16_q14",
+        text: "If you would like to try, begin with a single ball and throw it from one hand to the (14) ____.",
+        answer: "OTHER",
+        explanation: "\"From one hand to the other\": there are only two."
+      },
+      {
+        id: "b2_uoe_p2_e16_q15",
+        text: "Once you can do this (15) ____ thinking, add a second ball.",
+        answer: "WITHOUT",
+        explanation: "\"Without thinking\" = automatically."
+      },
+      {
+        id: "b2_uoe_p2_e16_q16",
+        text: "That way, you won't have to keep bending down to pick them (16) ____!",
+        answer: "UP",
+        explanation: "\"Pick something up\" from the floor."
+      }
+    ]
+  },
+  {
+    title: "The Library of Things",
+    text_preview: "How often do you use your electric drill? If you are like most people, the answer is hardly ever...",
+    reading_text: `<h2>The Library of Things</h2>
+<p>How often do you use your electric drill? If you are (9) ____ most people, the answer is hardly ever. According (10) ____ one study, the average drill is used for a total of thirteen minutes in its entire life. That is why a new kind of library is becoming popular.</p>
+<p>A 'library of things' works in exactly the same way (11) ____ an ordinary library, except that you can borrow tools, tents, musical instruments (12) ____ even a chocolate fountain. Members pay a small fee, and everything must (13) ____ returned within a week. Not (14) ____ does the system save people money, but it also reduces the number of objects that end (15) ____ in the rubbish.</p>
+<p>The first libraries of this kind were run by volunteers in Canada, but the idea has spread quickly. In some cities (16) ____ are now more than a dozen of them, and local people say that they have got to know their neighbours better as a result.</p>`,
+    questions: [
+      {
+        id: "b2_uoe_p2_e17_q9",
+        text: "If you are (9) ____ most people, the answer is hardly ever.",
+        answer: "LIKE",
+        explanation: "\"Like most people\" = similar to most people."
+      },
+      {
+        id: "b2_uoe_p2_e17_q10",
+        text: "According (10) ____ one study, the average drill is used for a total of thirteen minutes in its entire life.",
+        answer: "TO",
+        explanation: "\"According to\" a source."
+      },
+      {
+        id: "b2_uoe_p2_e17_q11",
+        text: "A 'library of things' works in exactly the same way (11) ____ an ordinary library, except that you can borrow tools, tents, musical instruments (12) ____ even a chocolate fountain.",
+        answer: "AS",
+        explanation: "\"The same way as\"."
+      },
+      {
+        id: "b2_uoe_p2_e17_q12",
+        text: "A 'library of things' works in exactly the same way (11) ____ an ordinary library, except that you can borrow tools, tents, musical instruments (12) ____ even a chocolate fountain.",
+        answer: "OR/AND",
+        explanation: "The last item of a list needs \"or\" (or \"and\")."
+      },
+      {
+        id: "b2_uoe_p2_e17_q13",
+        text: "Members pay a small fee, and everything must (13) ____ returned within a week.",
+        answer: "BE",
+        explanation: "Passive after a modal: \"must be returned\"."
+      },
+      {
+        id: "b2_uoe_p2_e17_q14",
+        text: "Not (14) ____ does the system save people money, but it also reduces the number of objects that end (15) ____ in the rubbish.",
+        answer: "ONLY",
+        explanation: "\"Not only does... but it also\" is an inversion used for emphasis."
+      },
+      {
+        id: "b2_uoe_p2_e17_q15",
+        text: "Not (14) ____ does the system save people money, but it also reduces the number of objects that end (15) ____ in the rubbish.",
+        answer: "UP",
+        explanation: "\"End up in\" = finally be in a place."
+      },
+      {
+        id: "b2_uoe_p2_e17_q16",
+        text: "In some cities (16) ____ are now more than a dozen of them, and local people say that they have got to know their neighbours better as a result.",
+        answer: "THERE",
+        explanation: "\"There are\" introduces what exists."
+      }
+    ]
   }
-
 ];

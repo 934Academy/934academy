@@ -1043,5 +1043,400 @@ export const EXERCISES_B1_READING_P2 = [
       b1_r_p2_e19_p9: "F — rhythm/music game (musical game, EDM soundtracks), high-energy workout (intense physical cardio workout), cut/hit targets (slash glowing blocks).",
       b1_r_p2_e19_p10: "A — racing car (Formula Speed), compete online (race in real-time against online opponents), steering wheel controller (real leather force-feedback steering wheel and pedals)."
     }
+  },
+  {
+    title: "Choosing a Podcast",
+    text_preview: "Five people are looking for a podcast to listen to. Eight podcasts are described. Match each person to the most suitable one...",
+    people: [
+      {
+        id: "b1_r_p2_e20_p6",
+        number: 6,
+        description: "Katya travels to work by train and has exactly fifteen minutes each way. She wants to improve her English and is interested in what is happening in the world."
+      },
+      {
+        id: "b1_r_p2_e20_p7",
+        number: 7,
+        description: "Marcus loves history but finds most programmes about it too serious. He likes listening to two people chatting and wants something he can enjoy while he is running for an hour."
+      },
+      {
+        id: "b1_r_p2_e20_p8",
+        number: 8,
+        description: "Ingrid has two children aged six and eight. She wants something the whole family can listen to in the car before bedtime, with no frightening parts."
+      },
+      {
+        id: "b1_r_p2_e20_p9",
+        number: 9,
+        description: "Tom wants to start his own small business. He would like to hear about real people's experiences, including the things that went wrong."
+      },
+      {
+        id: "b1_r_p2_e20_p10",
+        number: 10,
+        description: "Sofia enjoys solving puzzles and following a story over several weeks. She likes to discuss her ideas with other listeners."
+      }
+    ],
+    options: [
+      {
+        id: "A",
+        text: "The Lockwood Case: Who took the painting? One story, ten episodes, and a clue in every one. Join thousands of listeners in our online group and share your theories."
+      },
+      {
+        id: "B",
+        text: "Morning Minute: The day's most important stories explained in slow, clear English. Each programme lasts a quarter of an hour and comes with a list of useful words. New every weekday."
+      },
+      {
+        id: "C",
+        text: "From Zero: Every week a different shop owner, baker or designer talks honestly about how they began, the money they lost and what they would do differently now."
+      },
+      {
+        id: "D",
+        text: "Pillow Tales: Gentle stories about animals, forests and friendly giants, read by well-known actors. Ideal for ages five to nine, with calm music at the end to help little ones sleep."
+      },
+      {
+        id: "E",
+        text: "Past Mistakes: Friends Lou and Dev laugh their way through the silliest decisions kings, queens and generals ever made. You'll learn a lot without noticing! Sixty minutes, every Thursday."
+      },
+      {
+        id: "F",
+        text: "Midnight Stories: Turn off the lights, if you dare! New ghost stories from around the world, with terrifying sound effects. Not suitable for children under twelve."
+      },
+      {
+        id: "G",
+        text: "Big Business Today: Company directors and professors discuss international markets and the latest financial figures. For listeners who already work in the industry. Ninety minutes."
+      },
+      {
+        id: "H",
+        text: "Empire: A university professor examines ancient Rome in detail. Each two-hour talk includes a reading list for students. New programme on the first of every month."
+      }
+    ],
+    answers: {
+      b1_r_p2_e20_p6: "B",
+      b1_r_p2_e20_p7: "E",
+      b1_r_p2_e20_p8: "D",
+      b1_r_p2_e20_p9: "C",
+      b1_r_p2_e20_p10: "A"
+    },
+    explanations: {
+      b1_r_p2_e20_p6: "B — short journeys (fifteen minutes), learning English (slow, clear, list of words), world events (the day's most important stories).",
+      b1_r_p2_e20_p7: "E — history, funny rather than serious, two friends chatting, sixty minutes long.",
+      b1_r_p2_e20_p8: "D — right age (five to nine), gentle and not frightening, good before bedtime.",
+      b1_r_p2_e20_p9: "C — real people who started businesses, and honest about their problems.",
+      b1_r_p2_e20_p10: "A — a story over ten episodes, clues to solve, and an online group for discussion."
+    }
+  },
+  {
+    title: "Choosing a Campsite",
+    text_preview: "Five people or groups want to go camping. Eight campsites are described. Match each to the most suitable campsite...",
+    people: [
+      {
+        id: "b1_r_p2_e21_p6",
+        number: 6,
+        description: "The Bauer family don't have a tent. They want to be near the beach and need activities for their teenage children, who enjoy water sports."
+      },
+      {
+        id: "b1_r_p2_e21_p7",
+        number: 7,
+        description: "Piotr is cycling across the country alone and wants to stop for one night. He needs a cheap place near the road where he can cook and wash his clothes."
+      },
+      {
+        id: "b1_r_p2_e21_p8",
+        number: 8,
+        description: "Amelia and Joe want complete peace and quiet. They love walking and looking at the stars, and they don't mind having no electricity."
+      },
+      {
+        id: "b1_r_p2_e21_p9",
+        number: 9,
+        description: "Dan is organising a weekend for twenty friends. They want to play music around a fire until late, without disturbing anyone."
+      },
+      {
+        id: "b1_r_p2_e21_p10",
+        number: 10,
+        description: "Mrs Costa is travelling with her elderly mother, who can't walk far. They want good food without cooking and a town they can easily visit."
+      }
+    ],
+    options: [
+      {
+        id: "A",
+        text: "Silent Valley: Only ten places, no cars, no lights and no phone signal. Follow the paths into the hills by day and enjoy the darkest skies in the country at night."
+      },
+      {
+        id: "B",
+        text: "Happy Forest: Our playground, mini-zoo and puppet theatre make this the perfect place for families with children under eight. Quiet time begins at 8 p.m."
+      },
+      {
+        id: "C",
+        text: "Mountain Camp: For experienced climbers. The site is a three-hour walk from the car park, so bring everything you need. No shop or restaurant."
+      },
+      {
+        id: "D",
+        text: "Blue Bay: Sleep in one of our wooden cabins or ready-made tents, two minutes from the sand. Sailing, surfing and diving lessons every day for ages twelve and over."
+      },
+      {
+        id: "E",
+        text: "Halfway Field: A simple, low-cost stop just off the main route north. Shared kitchen, washing machines and a tool box for repairs. No need to stay longer than a night."
+      },
+      {
+        id: "F",
+        text: "Riverside Park: Flat, modern site with a highly praised restaurant and a free minibus into the town centre every half hour. All buildings are easy to reach on foot."
+      },
+      {
+        id: "G",
+        text: "Sandy Point: Bring your own tent and wake up to the sound of the waves. A peaceful beach site for adults only. No swimming because of strong currents."
+      },
+      {
+        id: "H",
+        text: "Oak Farm: Rent the whole field for your group! We're miles from the nearest village, so nobody will complain about the noise. Firewood is included in the price."
+      }
+    ],
+    answers: {
+      b1_r_p2_e21_p6: "D",
+      b1_r_p2_e21_p7: "E",
+      b1_r_p2_e21_p8: "A",
+      b1_r_p2_e21_p9: "H",
+      b1_r_p2_e21_p10: "F"
+    },
+    explanations: {
+      b1_r_p2_e21_p6: "D — no tent needed (cabins and ready-made tents), near the beach, water sports for teenagers.",
+      b1_r_p2_e21_p7: "E — cheap, near the road, kitchen, washing machines and one-night stays.",
+      b1_r_p2_e21_p8: "A — quiet, walking paths, dark skies for stars, no electricity.",
+      b1_r_p2_e21_p9: "H — whole field for a group, nobody to disturb, fires allowed.",
+      b1_r_p2_e21_p10: "F — flat and easy to walk around, restaurant, minibus to town."
+    }
+  },
+  {
+    title: "Choosing a Theatre Show",
+    text_preview: "Five people want to go to the theatre. Eight shows are described. Match each person to the most suitable show...",
+    people: [
+      {
+        id: "b1_r_p2_e22_p6",
+        number: 6,
+        description: "Leila is taking a group of international students who don't speak much English. She wants something exciting that is easy to understand."
+      },
+      {
+        id: "b1_r_p2_e22_p7",
+        number: 7,
+        description: "George is studying Shakespeare at school. He wants to see a traditional production and learn about how the actors prepare."
+      },
+      {
+        id: "b1_r_p2_e22_p8",
+        number: 8,
+        description: "Hannah has had a hard week and wants to laugh. She finishes work at 8 p.m. and doesn't want to get home too late."
+      },
+      {
+        id: "b1_r_p2_e22_p9",
+        number: 9,
+        description: "Raj loves pop music from the 1980s and wants to celebrate his fiftieth birthday with friends. They like to dance."
+      },
+      {
+        id: "b1_r_p2_e22_p10",
+        number: 10,
+        description: "Elena likes true stories. She is interested in science and enjoys discussing serious subjects after a play."
+      }
+    ],
+    options: [
+      {
+        id: "A",
+        text: "The Long Goodbye: A slow and beautiful four-hour drama about three sisters and the house they have to sell. In Russian, with English subtitles."
+      },
+      {
+        id: "B",
+        text: "The Three Little Pigs: Songs and puppets for children aged three to six. Mornings only. Parents can sit on the floor with their little ones."
+      },
+      {
+        id: "C",
+        text: "Neon Nights: All your favourite songs from the decade of big hair and bright colours. Audience members are invited to get up and join in! Group discounts available."
+      },
+      {
+        id: "D",
+        text: "Hamlet: Shakespeare's most famous play, performed in sixteenth-century costume. After the show, stay to ask the cast about their work."
+      },
+      {
+        id: "E",
+        text: "Romeo.com: Shakespeare's love story moves to a modern office, where the characters communicate by email and text. Loud music and strong language."
+      },
+      {
+        id: "F",
+        text: "The Invisible Light: The real life of Marie Curie, from her difficult early years to her two Nobel Prizes. Each performance is followed by a debate with a scientist."
+      },
+      {
+        id: "G",
+        text: "Mind the Cat!: One flat, five neighbours and a missing pet. The funniest seventy-five minutes in town. Starts at 8.45 p.m."
+      },
+      {
+        id: "H",
+        text: "Without a Word: Acrobats, dancers and drummers from ten countries tell an amazing adventure story using only movement and music. You won't believe your eyes!"
+      }
+    ],
+    answers: {
+      b1_r_p2_e22_p6: "H",
+      b1_r_p2_e22_p7: "D",
+      b1_r_p2_e22_p8: "G",
+      b1_r_p2_e22_p9: "C",
+      b1_r_p2_e22_p10: "F"
+    },
+    explanations: {
+      b1_r_p2_e22_p6: "H — no language needed (only movement and music) and exciting.",
+      b1_r_p2_e22_p7: "D — Shakespeare, traditional costume, and a chance to ask the actors questions.",
+      b1_r_p2_e22_p8: "G — a comedy, starts after she finishes work, and is short.",
+      b1_r_p2_e22_p9: "C — music from the 1980s, dancing, and good for groups.",
+      b1_r_p2_e22_p10: "F — a true story about a scientist, with a debate afterwards."
+    }
+  },
+  {
+    title: "Choosing a Café to Study In",
+    text_preview: "Five students want to find a café where they can work. Eight cafés are described. Match each student to the most suitable café...",
+    people: [
+      {
+        id: "b1_r_p2_e23_p6",
+        number: 6,
+        description: "Ben needs to be online all day and always runs out of battery. He gets hungry and wants a proper hot lunch."
+      },
+      {
+        id: "b1_r_p2_e23_p7",
+        number: 7,
+        description: "Clara can't concentrate if people are talking. She only drinks tea and likes to study early in the morning."
+      },
+      {
+        id: "b1_r_p2_e23_p8",
+        number: 8,
+        description: "Dimitri and three classmates are preparing a presentation. They need space to talk and practise without disturbing others."
+      },
+      {
+        id: "b1_r_p2_e23_p9",
+        number: 9,
+        description: "Yasmin studies at night and doesn't have much money. She wants somewhere safe near the university."
+      },
+      {
+        id: "b1_r_p2_e23_p10",
+        number: 10,
+        description: "Will likes to sit outside with his dog while he reads. He is vegetarian and enjoys home-made cakes."
+      }
+    ],
+    options: [
+      {
+        id: "A",
+        text: "Meet & Eat: Book one of our private rooms free of charge if everyone in your group buys a drink. Each room has a large screen and seats up to six."
+      },
+      {
+        id: "B",
+        text: "Night Owl: On the campus, with security staff at the door. Open until 4 a.m. during exam time. Coffee is only £1 with a student card."
+      },
+      {
+        id: "C",
+        text: "Garden Gate: Sunny tables under the apple trees. Pets are welcome! Everything on our menu is made here every day without meat, including eight different cakes."
+      },
+      {
+        id: "D",
+        text: "The Terrace: Elegant rooftop café with views over the river. Smart clothes please. No animals. Afternoon tea from £25 per person."
+      },
+      {
+        id: "E",
+        text: "Leaf: Over fifty kinds of tea. The back room is a no-talking area with comfortable armchairs. Open from 6.30 a.m."
+      },
+      {
+        id: "F",
+        text: "Bean Street: Prize-winning coffee in the busiest part of town. No laptops at weekends, and a one-hour limit when we are full."
+      },
+      {
+        id: "G",
+        text: "Rock Café: Live bands every afternoon and the loudest milkshakes in the city! Burgers, hot dogs and good times until midnight."
+      },
+      {
+        id: "H",
+        text: "The Hub: Fast wi-fi and a socket at every table. Our soups, curries and pasta dishes are served from twelve until three. Stay as long as you like."
+      }
+    ],
+    answers: {
+      b1_r_p2_e23_p6: "H",
+      b1_r_p2_e23_p7: "E",
+      b1_r_p2_e23_p8: "A",
+      b1_r_p2_e23_p9: "B",
+      b1_r_p2_e23_p10: "C"
+    },
+    explanations: {
+      b1_r_p2_e23_p6: "H — internet, sockets at every table, and hot lunches.",
+      b1_r_p2_e23_p7: "E — fifty kinds of tea, a no-talking room, and early opening.",
+      b1_r_p2_e23_p8: "A — a private room for a group, where they can talk and use a screen.",
+      b1_r_p2_e23_p9: "B — open at night, safe and near the university, and cheap for students.",
+      b1_r_p2_e23_p10: "C — outdoor tables, pets welcome, vegetarian food and home-made cakes."
+    }
+  },
+  {
+    title: "Choosing a Market",
+    text_preview: "Five people want to visit a market. Eight markets are described. Match each person to the most suitable market...",
+    people: [
+      {
+        id: "b1_r_p2_e24_p6",
+        number: 6,
+        description: "Rosa has just moved into an empty flat. She wants old furniture that she can repair and paint herself, and she needs someone to deliver it."
+      },
+      {
+        id: "b1_r_p2_e24_p7",
+        number: 7,
+        description: "Henrik is a chef. He wants to buy fish straight from the boats, and he has to be back at his restaurant by nine in the morning."
+      },
+      {
+        id: "b1_r_p2_e24_p8",
+        number: 8,
+        description: "Mina makes her own clothes. She is looking for unusual materials and would like to get advice from other people who sew."
+      },
+      {
+        id: "b1_r_p2_e24_p9",
+        number: 9,
+        description: "Paul is visiting the city for one evening. He wants to try lots of different local dishes and listen to music."
+      },
+      {
+        id: "b1_r_p2_e24_p10",
+        number: 10,
+        description: "Greta wants to buy presents that nobody else will have. She likes meeting the people who made them, and she is only free on Sundays."
+      }
+    ],
+    options: [
+      {
+        id: "A",
+        text: "The Book Barn: Thousands of second-hand books and old maps under one roof. Open every afternoon except Sunday. We also buy books."
+      },
+      {
+        id: "B",
+        text: "Thread & Button: Cotton, silk and wool from all over the world. Bring your project and our experts will help you choose. Free sewing demonstrations at noon."
+      },
+      {
+        id: "C",
+        text: "Station Yard: Tables, chairs and cupboards from the last hundred years. Most need a little love, so prices are low! Our van can bring them to your door."
+      },
+      {
+        id: "D",
+        text: "Mega Mart: Two hundred stalls selling phones, bags and sunglasses at the lowest prices in town. The same great goods every day of the week!"
+      },
+      {
+        id: "E",
+        text: "Lantern Street: Over sixty food stalls serving small plates of the region's favourite recipes. Musicians play on every corner. Open from sunset to midnight."
+      },
+      {
+        id: "F",
+        text: "Green Fields: Fruit, vegetables, eggs and cheese from farms less than thirty kilometres away. Tuesdays and Fridays, eight until one."
+      },
+      {
+        id: "G",
+        text: "The Makers: Jewellery, pottery and pictures, all created by local artists who are happy to talk about their work. No two things are the same. Sundays, ten to four."
+      },
+      {
+        id: "H",
+        text: "Harbour Market: The day's catch, sold by the people who caught it. Opens at 5 a.m. and is usually over by eight."
+      }
+    ],
+    answers: {
+      b1_r_p2_e24_p6: "C",
+      b1_r_p2_e24_p7: "H",
+      b1_r_p2_e24_p8: "B",
+      b1_r_p2_e24_p9: "E",
+      b1_r_p2_e24_p10: "G"
+    },
+    explanations: {
+      b1_r_p2_e24_p6: "C — old furniture that needs work, low prices, and delivery.",
+      b1_r_p2_e24_p7: "H — fresh fish from the fishermen, very early in the morning.",
+      b1_r_p2_e24_p8: "B — materials from all over the world, and advice from experts.",
+      b1_r_p2_e24_p9: "E — evening opening, many local dishes in small plates, and music.",
+      b1_r_p2_e24_p10: "G — unique things, sold by the artists, on Sundays."
+    }
   }
 ];

@@ -104,5 +104,285 @@ export const EXERCISES_A2_LISTENING_P2 = [
       ["F", "Guide", "The tour starts here, at the station. The first stop is the market, where you can try some of our famous cheese. After that, the bus goes up the hill to the castle."],
       ["F", "Guide", "Tickets are fifteen pounds for adults and seven pounds fifty for children. When you buy your ticket, we'll give you a free map. There are umbrellas in the shop too, but you have to pay for those! Any questions?"]
     ]
+  },
+  {
+    title: "A school trip to a farm",
+    text_preview: "You will hear a teacher telling students about a trip to a farm",
+    audio: "js/data/A2/listening/audio/p2_6.mp3",
+    context: "You will hear a teacher telling students about a trip to a farm. For each question, write the correct answer in the gap. Write one word or a number or a date or a time.",
+    questions: [
+      {
+        id: "a2_l_p2_e6_q6",
+        num: 6,
+        text_before: "Name of the farm:",
+        text_after: "Farm",
+        answers: ["Greenhill", "Green Hill"],
+        explanation: "She spells the name: G, R, double E, N, H, I, double L."
+      },
+      {
+        id: "a2_l_p2_e6_q7",
+        num: 7,
+        text_before: "Bus leaves at:",
+        text_after: "a.m.",
+        answers: ["8.15", "8:15", "quarter past eight", "eight fifteen"],
+        explanation: "The bus leaves at a quarter past eight. Half past eight is too late!"
+      },
+      {
+        id: "a2_l_p2_e6_q8",
+        num: 8,
+        text_before: "Students will make:",
+        text_after: "",
+        answers: ["cheese"],
+        explanation: "They will learn to make cheese. They made bread last year."
+      },
+      {
+        id: "a2_l_p2_e6_q9",
+        num: 9,
+        text_before: "Wear old:",
+        text_after: "",
+        answers: ["boots"],
+        explanation: "She says that they must wear old boots because the ground is wet."
+      },
+      {
+        id: "a2_l_p2_e6_q10",
+        num: 10,
+        text_before: "Bring money to buy:",
+        text_after: "",
+        answers: ["honey"],
+        explanation: "They can buy honey from the farm to take home."
+      }
+    ],
+    script: [
+      ["W", "Teacher", "Listen, everybody. I want to tell you about our trip next Tuesday."],
+      ["W", "Teacher", "We're going to visit a farm. It's called Greenhill Farm. That's G, R, double E, N, H, I, double L. You can look at its website tonight."],
+      ["W", "Teacher", "The bus will leave from the school gate at a quarter past eight. Please don't be late. If you get here at half past eight, the bus won't be here!"],
+      ["W", "Teacher", "In the morning we'll see the animals. Then, after lunch, the farmer is going to show us how to make cheese. Last year we made bread, but this year it's something new."],
+      ["W", "Teacher", "It rained a lot last week, and the ground at the farm is very wet, so don't wear your best trainers. You need to wear old boots."],
+      ["W", "Teacher", "You don't have to pay for anything, but the farm has a small shop. They make their own honey, and it's delicious, so bring some money if you want to buy some for your family."]
+    ]
+  },
+  {
+    title: "A talk about a museum",
+    text_preview: "You will hear a man telling visitors about a toy museum",
+    audio: "js/data/A2/listening/audio/p2_7.mp3",
+    context: "You will hear a man telling visitors about a toy museum. For each question, write the correct answer in the gap. Write one word or a number or a date or a time.",
+    questions: [
+      {
+        id: "a2_l_p2_e7_q6",
+        num: 6,
+        text_before: "Museum opened in:",
+        text_after: "",
+        answers: ["1987"],
+        explanation: "It opened in 1987. The building was made in 1920."
+      },
+      {
+        id: "a2_l_p2_e7_q7",
+        num: 7,
+        text_before: "Oldest toy: a wooden",
+        text_after: "",
+        answers: ["horse"],
+        explanation: "The oldest toy is a wooden horse. The oldest teddy bear is not as old."
+      },
+      {
+        id: "a2_l_p2_e7_q8",
+        num: 8,
+        text_before: "Room for video games: number",
+        text_after: "",
+        answers: ["7", "seven"],
+        explanation: "The video games are in room seven. Room six is closed."
+      },
+      {
+        id: "a2_l_p2_e7_q9",
+        num: 9,
+        text_before: "Don't:",
+        text_after: "",
+        answers: ["run"],
+        explanation: "You can take photos and touch some toys, but you can't run on the stairs."
+      },
+      {
+        id: "a2_l_p2_e7_q10",
+        num: 10,
+        text_before: "Café is near the:",
+        text_after: "",
+        answers: ["garden"],
+        explanation: "The café is downstairs, near the garden."
+      }
+    ],
+    script: [
+      ["M", "Guide", "Good morning, and welcome to the Toy Museum! Before you start, let me give you some information."],
+      ["M", "Guide", "This building is very old. It was made in 1920, and at first it was a hospital. The museum opened in 1987, with only two rooms. Now we have twelve!"],
+      ["M", "Guide", "The oldest toy in the museum is in room one. People often think it's the teddy bear, but it's the wooden horse next to it. A father made it for his daughter more than two hundred years ago."],
+      ["M", "Guide", "If you like video games, you'll love room seven. You can play with games from the nineteen eighties. Room six is closed today, I'm afraid."],
+      ["M", "Guide", "You can take photos, and you can touch the toys with a green card next to them. But please don't run. The stairs are old, and last month a boy fell and hurt his arm."],
+      ["M", "Guide", "If you're hungry, there's a café downstairs, near the garden. They make great sandwiches. Enjoy your visit!"]
+    ]
+  },
+  {
+    title: "A message about a job",
+    text_preview: "You will hear a woman leaving a phone message about a summer job",
+    audio: "js/data/A2/listening/audio/p2_8.mp3",
+    context: "You will hear a woman leaving a phone message about a summer job. For each question, write the correct answer in the gap. Write one word or a number or a date or a time.",
+    questions: [
+      {
+        id: "a2_l_p2_e8_q6",
+        num: 6,
+        text_before: "Job is in a:",
+        text_after: "",
+        answers: ["bookshop", "book shop"],
+        explanation: "The job is in her bookshop. The café next door is her brother's."
+      },
+      {
+        id: "a2_l_p2_e8_q7",
+        num: 7,
+        text_before: "Days: Monday to",
+        text_after: "",
+        answers: ["Thursday"],
+        explanation: "He will work from Monday to Thursday. The shop is closed on Friday."
+      },
+      {
+        id: "a2_l_p2_e8_q8",
+        num: 8,
+        text_before: "Start work at:",
+        text_after: "a.m.",
+        answers: ["9.30", "9:30", "half past nine", "nine thirty"],
+        explanation: "He starts at half past nine, and the shop opens at ten."
+      },
+      {
+        id: "a2_l_p2_e8_q9",
+        num: 9,
+        text_before: "Money for one hour: £",
+        text_after: "",
+        answers: ["8", "eight"],
+        explanation: "She will pay him eight pounds an hour."
+      },
+      {
+        id: "a2_l_p2_e8_q10",
+        num: 10,
+        text_before: "Woman's surname:",
+        text_after: "",
+        answers: ["Wells"],
+        explanation: "She spells it: W, E, double L, S."
+      }
+    ],
+    script: [
+      ["F", "Woman", "Hello, this is a message for Daniel. Thanks for your email about the summer job."],
+      ["F", "Woman", "You asked about the café, but that's my brother's, and he doesn't need anyone. The job is in my bookshop, next door. I need someone to help customers and put the new books on the shelves."],
+      ["F", "Woman", "I'd like you to work four days a week, from Monday to Thursday. The shop is closed on Friday, and my daughter helps me on Saturday."],
+      ["F", "Woman", "We open at ten, but you should start at half past nine, because there's always a lot to do before the first customers come. You can go home at two."],
+      ["F", "Woman", "I can pay you eight pounds an hour. After the first month, it will be nine."],
+      ["F", "Woman", "If you want the job, please phone me tonight. My name is Julia Wells. That's W, E, double L, S. My number is on the website. Thank you, Daniel. Goodbye."]
+    ]
+  },
+  {
+    title: "A dance show",
+    text_preview: "You will hear a boy telling his class about a dance show",
+    audio: "js/data/A2/listening/audio/p2_9.mp3",
+    context: "You will hear a boy telling his class about a dance show. For each question, write the correct answer in the gap. Write one word or a number or a date or a time.",
+    questions: [
+      {
+        id: "a2_l_p2_e9_q6",
+        num: 6,
+        text_before: "Show is on:",
+        text_after: "",
+        answers: ["Friday"],
+        explanation: "The show is on Friday. Thursday is the last practice."
+      },
+      {
+        id: "a2_l_p2_e9_q7",
+        num: 7,
+        text_before: "Place: the",
+        text_after: "",
+        answers: ["sports hall", "hall"],
+        explanation: "It is in the sports hall, because the theatre is too small."
+      },
+      {
+        id: "a2_l_p2_e9_q8",
+        num: 8,
+        text_before: "Number of dancers:",
+        text_after: "",
+        answers: ["35", "thirty-five", "thirty five"],
+        explanation: "There are thirty-five dancers. Last year there were twenty."
+      },
+      {
+        id: "a2_l_p2_e9_q9",
+        num: 9,
+        text_before: "Price of student ticket: £",
+        text_after: "",
+        answers: ["2.50", "2,50", "two fifty", "two pounds fifty"],
+        explanation: "Tickets are four pounds for adults and £2.50 for students."
+      },
+      {
+        id: "a2_l_p2_e9_q10",
+        num: 10,
+        text_before: "Money will help to buy a new:",
+        text_after: "",
+        answers: ["piano"],
+        explanation: "The school needs a new piano for the music room."
+      }
+    ],
+    script: [
+      ["B", "Boy", "Hi, everyone. My name's Leon, and I'm in the school dance club. I want to invite you all to our show."],
+      ["B", "Boy", "It's this Friday at seven o'clock. We're practising every day this week, and Thursday is our last practice, so I'm a bit nervous!"],
+      ["B", "Boy", "Last year we did the show in the theatre, but it was too small and some people couldn't come in. So this year it's in the sports hall. There will be lots of chairs."],
+      ["B", "Boy", "Last year there were only twenty dancers. Now there are thirty-five of us, from all the classes. We're going to do hip hop, salsa and even some ballet."],
+      ["B", "Boy", "Tickets are four pounds for adults. If you're a student, you only pay two pounds fifty. You can buy them from me or at the school office."],
+      ["B", "Boy", "We're not keeping the money. The music room needs a new piano, because the old one sounds terrible. So please come, and bring your parents too!"]
+    ]
+  },
+  {
+    title: "A walking holiday",
+    text_preview: "You will hear a woman telling a group about a walking holiday",
+    audio: "js/data/A2/listening/audio/p2_10.mp3",
+    context: "You will hear a woman telling a group about a walking holiday. For each question, write the correct answer in the gap. Write one word or a number or a date or a time.",
+    questions: [
+      {
+        id: "a2_l_p2_e10_q6",
+        num: 6,
+        text_before: "First walk is:",
+        text_after: "kilometres long",
+        answers: ["12", "twelve"],
+        explanation: "The first walk is twelve kilometres. The longest one is twenty."
+      },
+      {
+        id: "a2_l_p2_e10_q7",
+        num: 7,
+        text_before: "Lunch every day will be by the:",
+        text_after: "",
+        answers: ["river"],
+        explanation: "They will stop by the river, not in the village."
+      },
+      {
+        id: "a2_l_p2_e10_q8",
+        num: 8,
+        text_before: "Everybody must carry two bottles of:",
+        text_after: "",
+        answers: ["water"],
+        explanation: "She says that everybody must carry two bottles of water."
+      },
+      {
+        id: "a2_l_p2_e10_q9",
+        num: 9,
+        text_before: "On Wednesday the group will visit a:",
+        text_after: "",
+        answers: ["castle"],
+        explanation: "On Wednesday they will rest and visit a castle."
+      },
+      {
+        id: "a2_l_p2_e10_q10",
+        num: 10,
+        text_before: "Dinner is at:",
+        text_after: "p.m.",
+        answers: ["7.45", "7:45", "quarter to eight", "seven forty-five"],
+        explanation: "Dinner is at a quarter to eight."
+      }
+    ],
+    script: [
+      ["F", "Guide", "Hello, and welcome to your walking holiday! My name's Rita, and I'm your guide this week."],
+      ["F", "Guide", "Tomorrow we'll start with an easy walk. It's twelve kilometres long, and it isn't difficult. On the last day we'll walk twenty kilometres, but don't worry, you'll be stronger then!"],
+      ["F", "Guide", "We'll have a picnic for lunch every day. There's a village with a nice restaurant, but it's always full, so we'll stop by the river. You can swim there, if you like cold water."],
+      ["F", "Guide", "It's going to be hot this week, so there is one important rule. Everybody must carry two bottles of water. You can get them from the hotel kitchen in the morning."],
+      ["F", "Guide", "On Wednesday we won't walk. Your legs will need a rest! We'll take a bus and visit a castle. It's six hundred years old, and you can see the sea from the top."],
+      ["F", "Guide", "In the evening we'll all eat together at the hotel. Dinner is at a quarter to eight, so you'll have time for a shower. Are there any questions?"]
+    ]
   }
 ];
